@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-11-27T23:11:11.709199+00:00",
+  "generated_at": "2026-11-28T22:57:31.064504+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,17 @@
     }
   ],
   "items": [
+    {
+      "id": "e219b9e7141fb3cb",
+      "topic": "Google News / creator economy",
+      "title": "YouTube、広告収益化の条件を大幅引き上げ 視聴時間8000時間、ショートは2000万回に - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HUTdKTzlhMEx1TTFnNEYxVnkwY0FLZFc1cUdIVmp4UlFZTzJ0dDlsZHJsanhPajlKTlJCTGNNYzhtYUJ6WlFZLUctTkJsdlEyYU1XYzRUT3J2Znk1?oc=5",
+      "published": "2026-08-11T07:00:00+00:00",
+      "summary": "YouTube、広告収益化の条件を大幅引き上げ 視聴時間8000時間、ショートは2000万回に &nbsp;&nbsp; マイナビニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-28T22:57:31.064504+00:00"
+    },
     {
       "id": "f5f79553079d81a3",
       "topic": "Google News / AI automation",
@@ -162,7 +173,7 @@
       "topic": "Google News / digital products",
       "title": "福井県のプレミアム商品券「ふく＋」最終販売 売れ行き半分…低調につき12月15日まで延長 利用期限は年末（福井テレビ） - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBadzczMW4xbU5OdXl6S09CWjh6LWlmTmdQczZxMEk0R0lvd3F1bEFIZXJNSTBBZEExcUNwXzFHUTdQOHIwUnpqaDNUWmFFSUwtdjFhVHJhdlJhd0dYVFg2NUR4c2J6bU9Wc21GY191VFd0aXdBM21fR1VQZ3ZGQTA?oc=5",
-      "published": "2026-11-19T00:33:00+00:00",
+      "published": "2026-11-19T08:00:00+00:00",
       "summary": "福井県のプレミアム商品券「ふく＋」最終販売 売れ行き半分…低調につき12月15日まで延長 利用期限は年末（福井テレビ） &nbsp;&nbsp; Yahoo!ニュース",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -173,7 +184,7 @@
       "topic": "Google News / digital products",
       "title": "【📣 昭島市プレミアム付デジタル商品券12月1日正午より販売開始！】 - 公明党",
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNaW1XNnZoM2FEY3dOTjZxV2pHdnRtWklSc0hzRmVHekhQak1WS0ZEdzJ2WVJQSWdTcjUtRVJNTjh0RmNkaFhydnN5dHlIdTkxeGlWOGlaejBNVmZEM244SnhGY1M0YXpLOHo5YjRvOUFWOTBLQlVCOEhxblh5dkxEZnFsWHZUNWMzby13andwcXFucUVEYjVISk94aTZXU1g5WURtMVR2bHFxME1FRThGdkpsOHZVa1kyR0pDMFdxbVBVXzFTeUdJeFVWeHpxaWdkRXZmbFhJUmowSDdhSEo1NllzSTlBZjFEdDJvUHEzNTVOaXIyZkFzcThlbE9GZ0E1a2p2UW5CcllmbjZSc2JHOFM3VHNpOEpmcGQ3eVc4T3hLUDFzVFNTNXV1V0JhVkhaM1ZUekdNOUtTTWRSUTV2Szc3Y2hFMDZiWnlvajA2RFRBbDZKLVNpVmYwaDY5R1VyRlZnOWNCdUhIbmI0NmJ5U1JWeDJGek9u?oc=5",
-      "published": "2026-11-13T12:52:56+00:00",
+      "published": "2026-11-13T08:00:00+00:00",
       "summary": "【📣 昭島市プレミアム付デジタル商品券12月1日正午より販売開始！】 &nbsp;&nbsp; 公明党",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -413,10 +424,10 @@
     {
       "id": "9ede645670f9dfed",
       "topic": "Google News / AI automation",
-      "title": "セカンドサイトアナリティカ、ＳＢＩ証券にＡＩ業務自動化基盤を提供、複数業務で実運用 - kabu-ir.com",
+      "title": "セカンドサイトアナリティカ、ＳＢＩ証券にＡＩ業務自動化基盤を提供、複数業務で実運用 - https://kabu-ir.com/",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SaUtLTE9WcFNGaFllS1cwa2NRRHBHQnNiWS1BR2o0aGhNS2dIQmhESkxlNF9SV3NTeURPZkRVTzhTTXc0Q1Z5VzVPcHdXMWx1anRxTA?oc=5",
-      "published": "2026-11-10T00:11:54+00:00",
-      "summary": "セカンドサイトアナリティカ、ＳＢＩ証券にＡＩ業務自動化基盤を提供、複数業務で実運用 &nbsp;&nbsp; kabu-ir.com",
+      "published": "2026-11-10T08:00:00+00:00",
+      "summary": "セカンドサイトアナリティカ、ＳＢＩ証券にＡＩ業務自動化基盤を提供、複数業務で実運用 &nbsp;&nbsp; https://kabu-ir.com/",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-19T23:00:01.600557+00:00"
@@ -481,7 +492,7 @@
       "topic": "Google News / digital products",
       "title": "≪対象者限定≫令和8年度【25％プレミアム付き「ふれあい商品券」】追加販売のご案内 - 淡路市商工会",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfSkhVeF9qdTBuZEU5d2ZRamF3dFJvUkppalBSQkdmSi0yc21lYVNRVUhaWk5KT20tNWNuZHZyRG15eEpONDNBc0dtUEFHdUY1Znk0LWpOaXZEaFlQMGg3Q0lYRW52WUhVQWlnQ2Q1NA?oc=5",
-      "published": "2026-11-19T01:09:21+00:00",
+      "published": "2026-11-19T08:00:00+00:00",
       "summary": "≪対象者限定≫令和8年度【25％プレミアム付き「ふれあい商品券」】追加販売のご案内 &nbsp;&nbsp; 淡路市商工会",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -492,7 +503,7 @@
       "topic": "Google News / digital products",
       "title": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 - すみだ経済新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPcWZyQS02bTVOUEJXRjhXM24zcWZVYW4yX1ZyYWNweFgyaTlLNUJ5RExBLVJIR3dPXzFGd1I3QmYyTWtoelIzcVQtTm0za2RLUlE?oc=5",
-      "published": "2026-11-16T09:51:58+00:00",
+      "published": "2026-11-16T08:00:00+00:00",
       "summary": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 &nbsp;&nbsp; すみだ経済新聞",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -723,7 +734,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-11-27T13:31:55+00:00",
+      "published": "2026-11-27T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -800,7 +811,7 @@
       "topic": "Google News / digital products",
       "title": "スクラム高槻「地元のお店応援券」第8弾について - 高槻市ホームページ",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQnZYQmRaYnlncmc3NEh0VW53Zzl0UEM0Y0NNdjhkbUVnajYwUy12WGVWamxfSXkxMEQ0VkV6M2gtMUY4dm5kSVdoWXU2QW5ibmZVZ29wdWR2ZWRaOGdQR2tueXlJd1FHSlE?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
+      "published": "2026-11-28T08:17:37+00:00",
       "summary": "スクラム高槻「地元のお店応援券」第8弾について &nbsp;&nbsp; 高槻市ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
