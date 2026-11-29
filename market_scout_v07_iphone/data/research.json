@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-11-28T22:57:31.064504+00:00",
+  "generated_at": "2026-11-29T23:00:42.241149+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "40e20627faecefcc",
+      "topic": "Google News / small business",
+      "title": "北海道のDX人材不足に挑む｜クウカンが札幌・富良野・ニセコで中小企業のデジタル化を支援 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAycWRlMUxlWElYZy1aMU9YNldZR1ZNXzJOeHhZNFJSUHJUY2Q1aTFia2hEQTNrV09JSWpxNktMZVRvWmNmbm1N?oc=5",
+      "published": "2025-10-18T07:00:00+00:00",
+      "summary": "北海道のDX人材不足に挑む｜クウカンが札幌・富良野・ニセコで中小企業のデジタル化を支援 &nbsp;&nbsp; Newscast.jp",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-29T23:00:42.241149+00:00"
+    },
+    {
+      "id": "65eeb894dc06b468",
+      "topic": "Google News / small business",
+      "title": "デジタルガレージと建設DXのWIREBASEが連携、潜在需要の大きい建設B2B決済市場へ参入 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Nckk0RTFBV04xTlNOWlJIQzR5bEhQQXlOS0hodUFYYXdpdHJUaENWYU9KOFpPV05QeTZ1c1VqT2NPNUpzSWlZdk1xWEFOTThCMHJqV1gtc0dkVzRzVlFuS1NtTlYzMUFzZFE?oc=5",
+      "published": "2026-10-08T07:00:00+00:00",
+      "summary": "デジタルガレージと建設DXのWIREBASEが連携、潜在需要の大きい建設B2B決済市場へ参入 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-29T23:00:42.241149+00:00"
+    },
     {
       "id": "e219b9e7141fb3cb",
       "topic": "Google News / creator economy",
@@ -811,7 +833,7 @@
       "topic": "Google News / digital products",
       "title": "スクラム高槻「地元のお店応援券」第8弾について - 高槻市ホームページ",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQnZYQmRaYnlncmc3NEh0VW53Zzl0UEM0Y0NNdjhkbUVnajYwUy12WGVWamxfSXkxMEQ0VkV6M2gtMUY4dm5kSVdoWXU2QW5ibmZVZ29wdWR2ZWRaOGdQR2tueXlJd1FHSlE?oc=5",
-      "published": "2026-11-28T08:17:37+00:00",
+      "published": "2026-11-27T08:00:00+00:00",
       "summary": "スクラム高槻「地元のお店応援券」第8弾について &nbsp;&nbsp; 高槻市ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
