@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-11-29T23:00:42.241149+00:00",
+  "generated_at": "2026-11-30T23:24:45.426626+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "71d3035330639d5c",
+      "topic": "Google News / AI automation",
+      "title": "ココナラ、サービスカテゴリを1,000種類以上に拡大！ 補助金申請やAI業務自動化など30カテゴリを新設 - AppBank",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02ZmZJcHRENWhBUHZmNWdTZHdvR0lDX0VLaVFuQm16eFVfbThSbFNLWklzM0FXakVRZkVHRWk0R3RPTjJOV29USnRWZW5Ta0RBMkNtY2hBc25WT00xZVh4MTVMN1VFSWh5cUE?oc=5",
+      "published": "2026-11-30T12:36:55+00:00",
+      "summary": "ココナラ、サービスカテゴリを1,000種類以上に拡大！ 補助金申請やAI業務自動化など30カテゴリを新設 &nbsp;&nbsp; AppBank",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-30T23:24:45.426626+00:00"
+    },
+    {
+      "id": "4e4a7f7e16804d9c",
+      "topic": "Google News / AI automation",
+      "title": "エージェンティックAI市場、2035年に3,149億米ドルへ拡大予測 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2QTZsTkQ4dzFpYzd0Zmg2c05LQVZ1TFdtendWSXpCX1E3VDA4RGNQaU1zZ25lSFlwM0o3Q1N3RDNYQm43NHE4MFN2OGxzOVNtbzV0NWl5bzJWbzE3cnVVZUxEekxVZFpn?oc=5",
+      "published": "2026-11-30T00:09:18+00:00",
+      "summary": "エージェンティックAI市場、2035年に3,149億米ドルへ拡大予測 &nbsp;&nbsp; ニコニコニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-30T23:24:45.426626+00:00"
+    },
+    {
+      "id": "7c7ff48ae49c941b",
+      "topic": "Google News / AI automation",
+      "title": "【新刊案内】プログラミング不要、日本語の指示だけでGoogle Workspaceの業務を自動化する『Google Workspace Studioではじめる業務自動化入門』発刊。 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKQVQ0dDg5Zmt6NHBhNGxGbFl4MEY1WU1XR1dSWElrQlNWM1VsWmRxbFRRdW9qaGx4ME1nTG5kVnVDRmlHbEhIT2YtOEFpYmliU0pyczJFSEhWcVpNbUE5V2VrWnRYcm0tclE?oc=5",
+      "published": "2026-11-29T21:00:02+00:00",
+      "summary": "【新刊案内】プログラミング不要、日本語の指示だけでGoogle Workspaceの業務を自動化する『Google Workspace Studioではじめる業務自動化入門』発刊。 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-30T23:24:45.426626+00:00"
+    },
+    {
+      "id": "6d3e669c13ea364b",
+      "topic": "Google News / digital products",
+      "title": "住んでいなくても買える！12月販売開始、プレミアム率30％の首都圏「デジタル商品券」3選 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sQ3hBVFYwU3Z0WnBSaWhNRWxPTEJfTEo2Umt0T1FoTkVObVF5VXA5NkhESTlaajAxSEdRLW5BTG1vSERJelRRMHJ6OWJUMVVfQldWV2t2R0s2V2NBUjdTc2Y0d0JVSlNsSUxZSDVn?oc=5",
+      "published": "2026-11-30T03:00:25+00:00",
+      "summary": "住んでいなくても買える！12月販売開始、プレミアム率30％の首都圏「デジタル商品券」3選 &nbsp;&nbsp; au Webポータル",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-11-30T23:24:45.426626+00:00"
+    },
     {
       "id": "40e20627faecefcc",
       "topic": "Google News / small business",
@@ -756,7 +800,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
+      "published": "2026-11-30T17:49:11+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
