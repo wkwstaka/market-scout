@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-11-30T23:24:45.426626+00:00",
+  "generated_at": "2026-12-01T23:56:54.343881+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "471ae300aa4fe1d4",
+      "topic": "Google News / AI automation",
+      "title": "生成AIを活用した査定業務自動化システム ニッセイプラス少短が引受査定への業務適用をスタート - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FN0NBR3dKVUlWN3NVb3JMdGJWQUJWdE1FQW5PeVFCd24zWHVMaFZoQUYyaWdQRS1KOGNoSjhheUpocFNsYW90SnNqcFR6TF9NRWJORw?oc=5",
+      "published": "2026-11-30T01:11:11+00:00",
+      "summary": "生成AIを活用した査定業務自動化システム ニッセイプラス少短が引受査定への業務適用をスタート &nbsp;&nbsp; 財経新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-01T23:56:54.343881+00:00"
+    },
+    {
+      "id": "1f3544924b733b06",
+      "topic": "Google News / AI automation",
+      "title": "SBCメディカルグループが「バクラク」のAI申請レビュー・AI申請承認で複数クリニックにまたがる経費精算業務を自動化。月間6000件の明細をAI承認 - RBB TODAY",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3VFJjbFpkN2dxd0RURW9xa3VmUGxESFpldlNmbjhwbkhwMDJGeHFodHl1c0hYcDlIX3lOZEQ1cUhfQzFzcDFaU3kxWGl5cVJpUk12TEhuSXBRbGUwbEJoVWhWdDREY2ZpOHlUdUNmVEtHNFM2UFBWQg?oc=5",
+      "published": "2026-12-01T12:10:02+00:00",
+      "summary": "SBCメディカルグループが「バクラク」のAI申請レビュー・AI申請承認で複数クリニックにまたがる経費精算業務を自動化。月間6000件の明細をAI承認 &nbsp;&nbsp; RBB TODAY",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-01T23:56:54.343881+00:00"
+    },
+    {
+      "id": "926a98df9dfa5495",
+      "topic": "Google News / AI automation",
+      "title": "【「答えるAI」から「働くAI」へ】プログラミング不要で資料作成から自動化まで完結！『AIエージェントで業務を劇的に変える! ChatGPT Work活用術』11月30日発売 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ia0ZqNDY2dVdKMi1qdkJtaS1STW5YaVVHSXBhWTJzZzJIaDdJOERiR2RXOTYteEZMVWZ3UnV0ZVQzT29STENaNGxaZFE5OXhyR3R5NW8yWDBvc0ZIUjNDY0VaTXNRTEhOTmc?oc=5",
+      "published": "2026-11-30T02:00:02+00:00",
+      "summary": "【「答えるAI」から「働くAI」へ】プログラミング不要で資料作成から自動化まで完結！『AIエージェントで業務を劇的に変える! ChatGPT Work活用術』11月30日発売 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-01T23:56:54.343881+00:00"
+    },
+    {
+      "id": "86bb4bd9a459cab3",
+      "topic": "Google News / AI automation",
+      "title": "グーグルが新ＡＩモデル、コーディング・業務自動化向け - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMOTA4cU5DVGprVzBjMHNYVWpMNnZLSkZPaGlIS09xcjc2Y3pBbmp2cjdSX0UxRWNrOEhPY2VHNkk1cFRKcjExcmZ0Rlo1VzhDa1ZTbkI3NGFaaG9lODZNR1lzRE1KWXlKU1VPdE9mVk9GWUVReHF0d1RSbDl0QQ?oc=5",
+      "published": "2026-08-13T07:00:00+00:00",
+      "summary": "グーグルが新ＡＩモデル、コーディング・業務自動化向け &nbsp;&nbsp; Reuters",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-01T23:56:54.343881+00:00"
+    },
     {
       "id": "71d3035330639d5c",
       "topic": "Google News / AI automation",
@@ -127,10 +171,10 @@
     {
       "id": "50a315968c395a5d",
       "topic": "Google News / creator economy",
-      "title": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ｜note株式会社 - note株式会社",
+      "title": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ - note株式会社",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tOWppNV9lTlFsazhFLVlJVVVqTnotQWpWcjd0WHhTb1J0NTEzNkZGWGhmb2o5THhUeU1pRHNvY281bFBkZFE?oc=5",
       "published": "2026-01-30T08:00:00+00:00",
-      "summary": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ｜note株式会社 &nbsp;&nbsp; note株式会社",
+      "summary": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ &nbsp;&nbsp; note株式会社",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-27T23:11:11.709199+00:00"
@@ -800,7 +844,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-11-30T17:49:11+00:00",
+      "published": "2026-12-01T21:07:55+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1128,10 +1172,10 @@
     {
       "id": "edc97efc15805db7",
       "topic": "Google News / creator economy",
-      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - blog.youtube",
+      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - YouTube Official Blog",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3poTWFmMHJkTVNfTFU5WXctRHQtcHVxV1pNcndVWmVMbTFJNTV0ZDRoVVRTcEhJSnRJVmlWNWdtc3dPTXNETWUyRVVVRmlSeVdkMThfb2dvR1JmMmNSQk4wNXNPeG9XdW9Eb1FlbWJGbHR5a1l2YU9OTG1LSUhOOENLZHR1WnRScERrOXNhOHNyMFpubjBmcGVxRTRVZm81Z0lreU1UcmhneEFs?oc=5",
       "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; blog.youtube",
+      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; YouTube Official Blog",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
