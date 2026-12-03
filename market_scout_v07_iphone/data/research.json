@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-03T00:11:24.495930+00:00",
+  "generated_at": "2026-12-03T23:59:05.130105+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "eaba0f8091507f92",
+      "topic": "Google News / AI automation",
+      "title": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5",
+      "published": "2026-12-03T18:41:41+00:00",
+      "summary": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 &nbsp;&nbsp; ビジネス+IT",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-03T23:59:05.130105+00:00"
+    },
+    {
+      "id": "ef85cda03e924df2",
+      "topic": "Google News / AI automation",
+      "title": "SC Mediaが医療AIの特集を掲載、業務自動化に伴うリスクを検証 - remio",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2Z0TmRLQUctYVA2Q3E0ZDFKcUdDS0xHdUlQWjhtR3hLejRrdTVqQkpUNEZ4dVNSUXM4a25xMXQxYjJVa0wxOVlxaEliU0NEb2VLWFBfNV9LSTVVcHZYYjloQXVzNjdsbGQtTGZwck9nTWtTcnZZMUVLa3pNQ1Qzei1JT050ZVVYeDFmZGlvSQ?oc=5",
+      "published": "2026-12-03T11:23:55+00:00",
+      "summary": "SC Mediaが医療AIの特集を掲載、業務自動化に伴うリスクを検証 &nbsp;&nbsp; remio",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-03T23:59:05.130105+00:00"
+    },
+    {
+      "id": "983e7d498bbcbcce",
+      "topic": "Google News / AI automation",
+      "title": "安川電、協働AIロボ投入 両手で複雑作業自動化 - 日刊工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpc0w4UUsxc002M0o1M0V2ZWlwWk5aREV2dHE4ODRFbS1vT3p6MjZEQVVONGp0Wlh5djBsS0J1WHJmT0xCTUwwUkUzWl9xVGdNT1dvZ0xMa1c?oc=5",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "安川電、協働AIロボ投入 両手で複雑作業自動化 &nbsp;&nbsp; 日刊工業新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-03T23:59:05.130105+00:00"
+    },
+    {
+      "id": "1153b2942d25f463",
+      "topic": "Google News / small business",
+      "title": "【単独】DXは禁句、紙も残す…福岡の運送会社が見つけた、中小企業DXの「意外な正解」 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VZmhScWdfQ0dmOTRmNUd3WWlMUTc0OF9TLUxMYXY5TWppQ2dqNklOTjMwN1NWXy14RklHRU1YTVc5VWo1d3Y5d3Iza05HNjQ?oc=5",
+      "published": "2026-09-04T07:00:00+00:00",
+      "summary": "【単独】DXは禁句、紙も残す…福岡の運送会社が見つけた、中小企業DXの「意外な正解」 &nbsp;&nbsp; ビジネス+IT",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-03T23:59:05.130105+00:00"
+    },
     {
       "id": "cfe0a48fcbf6b5e3",
       "topic": "Google News / AI automation",
@@ -855,7 +899,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
+      "published": "2026-12-03T14:11:34+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -954,7 +998,7 @@
       "topic": "Google News / digital products",
       "title": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- - 飯能市",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkNTX3I3TUE0c0duM1ltQlJudTlzTEdkWFNKWGlzQV81SENCSlNDcU00OUFRZmIxa1lXaFhBVHF6OTdQcHZ4Tk1YbDNyaVo1Z2VhaUxtWEJmLWJ3VDBYN2pJUEgzWWRsUjhETXZPX3FUaDdkQWJFY0JaUFZpQjBHLUUxZExwOG5XdXRBZVQ1UGQ?oc=5",
-      "published": "2026-05-12T13:58:02+00:00",
+      "published": "2026-12-01T08:00:00+00:00",
       "summary": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- &nbsp;&nbsp; 飯能市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -974,10 +1018,10 @@
     {
       "id": "cae3292284ac5f4b",
       "topic": "Google News / digital products",
-      "title": "令和8年度「すみだプレミアム付デジタル商品券」の発行について - 墨田区",
+      "title": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について - 墨田区",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YeG1nSmwtR2VwSTZpUzE5bW5UdnhtNWwwQWVpMTBGbTNVbDNNZnQ3MTRsNDhocVJHcXpfTmZPZUdGRi1BYjNQM0hucHdOdkRtVjRoWDAyWmdLYy1QUEZGakhSVGtUcERSVEtELS1iZzJvMWtaNjFoajF3NmM1Zw?oc=5",
-      "published": "2026-09-28T07:00:00+00:00",
-      "summary": "令和8年度「すみだプレミアム付デジタル商品券」の発行について &nbsp;&nbsp; 墨田区",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について &nbsp;&nbsp; 墨田区",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
