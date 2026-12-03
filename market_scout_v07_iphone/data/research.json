@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-01T23:56:54.343881+00:00",
+  "generated_at": "2026-12-03T00:11:24.495930+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,17 @@
     }
   ],
   "items": [
+    {
+      "id": "cfe0a48fcbf6b5e3",
+      "topic": "Google News / AI automation",
+      "title": "NTTデータGSL、AIエージェントによる基幹業務自動化を伴走支援 - IT Leaders",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NXlhV2Jqb0tUWXNXdEIxc0FKLWhJd2oySy1wOVpLZWsxNzZPanAta21ScXVjMkg5cFlCMkFPa0c5dnhxTzVTWk55V3ctbC1fUXJn?oc=5",
+      "published": "2026-07-23T07:00:00+00:00",
+      "summary": "NTTデータGSL、AIエージェントによる基幹業務自動化を伴走支援 &nbsp;&nbsp; IT Leaders",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-03T00:11:24.495930+00:00"
+    },
     {
       "id": "471ae300aa4fe1d4",
       "topic": "Google News / AI automation",
@@ -591,7 +602,7 @@
       "topic": "Google News / AI automation",
       "title": "ブループリズム、業務フロー全体を自動化 既存AI・RPA活用 - ニッキンONLINE",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yNy1NbmZlRnJSZG9VM05EQVlPYVB2V2VTQ05qbGFBb3kyU0hNUFk1amJMa0JXOTZXeWMtaDg0N3FmVmx5a21ldzdMYkpOa3c3aEVSa293?oc=5",
-      "published": "2026-11-11T20:15:00+00:00",
+      "published": "2026-11-12T08:00:00+00:00",
       "summary": "ブループリズム、業務フロー全体を自動化 既存AI・RPA活用 &nbsp;&nbsp; ニッキンONLINE",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -844,7 +855,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-01T21:07:55+00:00",
+      "published": "2026-12-01T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -943,7 +954,7 @@
       "topic": "Google News / digital products",
       "title": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- - 飯能市",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkNTX3I3TUE0c0duM1ltQlJudTlzTEdkWFNKWGlzQV81SENCSlNDcU00OUFRZmIxa1lXaFhBVHF6OTdQcHZ4Tk1YbDNyaVo1Z2VhaUxtWEJmLWJ3VDBYN2pJUEgzWWRsUjhETXZPX3FUaDdkQWJFY0JaUFZpQjBHLUUxZExwOG5XdXRBZVQ1UGQ?oc=5",
-      "published": "2026-10-21T07:00:00+00:00",
+      "published": "2026-05-12T13:58:02+00:00",
       "summary": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- &nbsp;&nbsp; 飯能市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1172,10 +1183,10 @@
     {
       "id": "edc97efc15805db7",
       "topic": "Google News / creator economy",
-      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - YouTube Official Blog",
+      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - blog.youtube",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3poTWFmMHJkTVNfTFU5WXctRHQtcHVxV1pNcndVWmVMbTFJNTV0ZDRoVVRTcEhJSnRJVmlWNWdtc3dPTXNETWUyRVVVRmlSeVdkMThfb2dvR1JmMmNSQk4wNXNPeG9XdW9Eb1FlbWJGbHR5a1l2YU9OTG1LSUhOOENLZHR1WnRScERrOXNhOHNyMFpubjBmcGVxRTRVZm81Z0lreU1UcmhneEFs?oc=5",
       "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; YouTube Official Blog",
+      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; blog.youtube",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
