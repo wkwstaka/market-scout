@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-03T23:59:05.130105+00:00",
+  "generated_at": "2026-12-04T23:10:08.467071+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "1d9159aa19904c86",
+      "topic": "Google News / creator economy",
+      "title": "YouTubeが収益化を厳格化 ― パートナープログラムの新ルールを解説 - CineD",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMmx6eHowWkFPbktxUTZXVVNlVXZLR01veVBJaUJjWlA4MHg5QnJDcFNpOGNUcVFWcmYzUWpYMlphZFVaeVcxZmQ2N0s0b1ozTEVHdjhzNlM0d29kVndGVUFqU0VnVjZRclpfNTRlNHhoY25TeGMxeTl0Y1ZGWjFqUDB0dnhfZXFzS2g2bUtvMUNLU2pBSjVTbjVCRQ?oc=5",
+      "published": "2026-12-02T05:47:20+00:00",
+      "summary": "YouTubeが収益化を厳格化 ― パートナープログラムの新ルールを解説 &nbsp;&nbsp; CineD",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-04T23:10:08.467071+00:00"
+    },
+    {
+      "id": "8b302211546c115e",
+      "topic": "Google News / creator economy",
+      "title": "The Sandbox Studioが始動、クリエイターがプロトタイプを収益化可能なマルチプレイヤーゲームに変えることを可能に - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQU5PSlpuMXV5Yng1ZkZGcmJTd3oyWHFYUUp5UGZOTmRCbmt5S1k0cUs5MWdPRUlDTTVnalRYY25jcWVFaHgtNWk0eGhuTC02XzRwVmFhSWxYZWV4b3Y2YmI2SmRhMGhtZllubnJxZjZjbFBhdTlkU1VxRlk3QmdQaUJPZ2ozTFQxenpWRUhBVU45WUpFQzFCMngxc2hxeG03bnR6c2p2WTRuQXhxWFgzNGM2YXAtcnFsTUFSNlVMbkdMb3c2b01DSWZn?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "The Sandbox Studioが始動、クリエイターがプロトタイプを収益化可能なマルチプレイヤーゲームに変えることを可能に &nbsp;&nbsp; HackerNoon",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-04T23:10:08.467071+00:00"
+    },
     {
       "id": "eaba0f8091507f92",
       "topic": "Google News / AI automation",
@@ -899,7 +921,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-03T14:11:34+00:00",
+      "published": "2026-12-04T11:48:33+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
