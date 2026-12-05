@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-04T23:10:08.467071+00:00",
+  "generated_at": "2026-12-05T22:58:26.982078+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,17 @@
     }
   ],
   "items": [
+    {
+      "id": "1d9b33a02b0a89aa",
+      "topic": "Google News / AI automation",
+      "title": "AI自動化が進まない理由の1位は「詳しい人がいない」 従業員300人調査：「完全自動」を目指すと失敗する？ - TechTargetジャパン",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GMHFBYlV3NTFvYnBKWXE1aXhoRVpRVkxxeG9yWVdTZ2RTby00RGZLdF90c3hDLXAwTlpSMjhoWFRQRklnLWNjaS1aSERHMExFMUtobVp0Umx5bW54NHpMN2h4dXJHbjhqd0x3ckQtOHY?oc=5",
+      "published": "2026-09-25T07:00:00+00:00",
+      "summary": "AI自動化が進まない理由の1位は「詳しい人がいない」 従業員300人調査：「完全自動」を目指すと失敗する？ &nbsp;&nbsp; TechTargetジャパン",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-05T22:58:26.982078+00:00"
+    },
     {
       "id": "1d9159aa19904c86",
       "topic": "Google News / creator economy",
@@ -63,7 +74,7 @@
       "topic": "Google News / AI automation",
       "title": "SC Mediaが医療AIの特集を掲載、業務自動化に伴うリスクを検証 - remio",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2Z0TmRLQUctYVA2Q3E0ZDFKcUdDS0xHdUlQWjhtR3hLejRrdTVqQkpUNEZ4dVNSUXM4a25xMXQxYjJVa0wxOVlxaEliU0NEb2VLWFBfNV9LSTVVcHZYYjloQXVzNjdsbGQtTGZwck9nTWtTcnZZMUVLa3pNQ1Qzei1JT050ZVVYeDFmZGlvSQ?oc=5",
-      "published": "2026-12-03T11:23:55+00:00",
+      "published": "2026-12-03T05:52:03+00:00",
       "summary": "SC Mediaが医療AIの特集を掲載、業務自動化に伴うリスクを検証 &nbsp;&nbsp; remio",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -921,7 +932,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-04T11:48:33+00:00",
+      "published": "2026-12-03T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1020,7 +1031,7 @@
       "topic": "Google News / digital products",
       "title": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- - 飯能市",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkNTX3I3TUE0c0duM1ltQlJudTlzTEdkWFNKWGlzQV81SENCSlNDcU00OUFRZmIxa1lXaFhBVHF6OTdQcHZ4Tk1YbDNyaVo1Z2VhaUxtWEJmLWJ3VDBYN2pJUEgzWWRsUjhETXZPX3FUaDdkQWJFY0JaUFZpQjBHLUUxZExwOG5XdXRBZVQ1UGQ?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
+      "published": "2026-12-04T08:00:00+00:00",
       "summary": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- &nbsp;&nbsp; 飯能市",
       "source_type": "news_aggregation",
       "verification": "unverified",
