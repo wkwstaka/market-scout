@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-05T22:58:26.982078+00:00",
+  "generated_at": "2026-12-06T22:59:38.144597+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "c2d034bfc6227856",
+      "topic": "Google News / AI automation",
+      "title": "生成AIによる業務自動化、本当に任せて大丈夫？ 〜モデル更新による品質変化と、ユーザーが主導権... - 選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3N1lmSmRBMTBRM3ZPbS12c2hZT2hybXVOQWtoN01iUDdMT2ZjLUQ4SXBGaXoyNjJSSF9HUWxyeExmRkRNUW1vTkxvTVRHMkszR3A2MmhxUlQwenhUOGc?oc=5",
+      "published": "2026-12-06T06:24:04+00:00",
+      "summary": "生成AIによる業務自動化、本当に任せて大丈夫？ 〜モデル更新による品質変化と、ユーザーが主導権... &nbsp;&nbsp; 選挙ドットコム",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-06T22:59:38.144597+00:00"
+    },
+    {
+      "id": "1a1ab8004a599226",
+      "topic": "Google News / AI automation",
+      "title": "～AI活用の課題を5分で可視化、「AI・DX診断」を実施～ Japan DX & AX Week 秋に出展、AIエージェント「つなぎAI」の実機デモで、業務活用を体験 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJUkxNdXNReGRXbnVNQVhzdWFuaWJ4NXJBaEpuTlJNamhVUVpQMDZLUnZYMnVvVmxWV3NNZUlCVWRkeHl0VExkNzdsVVQ3ZXVaV0pUOGJWMU5tbThR?oc=5",
+      "published": "2026-12-06T08:03:00+00:00",
+      "summary": "～AI活用の課題を5分で可視化、「AI・DX診断」を実施～ Japan DX & AX Week 秋に出展、AIエージェント「つなぎAI」の実機デモで、業務活用を体験 &nbsp;&nbsp; 山陽新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-06T22:59:38.144597+00:00"
+    },
+    {
+      "id": "9403710081cb24b2",
+      "topic": "Google News / digital products",
+      "title": "60万口余り『新潟市プレミアム付デジタル商品券』3次販売 15日午前中で上限に達し受付終了 使い方のハードルめぐり新潟市「デジタル化が要因とは捉えず」 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93b1dROS1qS3I3VkZjTzRXcUYtUmRvdjB3djVwMXFXRTFfSXhzYTBGTkVfWExacmkzdEJaemtEVkNMOWtUdmNQeHl0YXdfb3RtUHY2dlhYOW9JWTFxbWo4?oc=5",
+      "published": "2026-12-05T22:00:00+00:00",
+      "summary": "60万口余り『新潟市プレミアム付デジタル商品券』3次販売 15日午前中で上限に達し受付終了 使い方のハードルめぐり新潟市「デジタル化が要因とは捉えず」 &nbsp;&nbsp; TBS NEWS DIG",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-06T22:59:38.144597+00:00"
+    },
     {
       "id": "1d9b33a02b0a89aa",
       "topic": "Google News / AI automation",
@@ -1308,17 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xUWdhOE9vZ2xPSnZaNzlqOUZmNEdwLWRIR3otWmhxVjhpY2tkQ25ueHZHSU1OUFlCTXBBSFBRSGNnR0xUOVpDNXF6dGpvY0FHNTRtbjdhN1NRN3U2dUhRbUtFck5yMnQ4eGJjWmkxYUZMQVRzS1VJS0tB?oc=5",
       "published": "2026-08-08T07:00:00+00:00",
       "summary": "Xが「クリエイター収益分配」を終了し「オリジナルコンテンツ報酬プログラム」開始へ &nbsp;&nbsp; GIGAZINE",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "5e0deee52eae3566",
-      "topic": "Google News / creator economy",
-      "title": "YouTubeの“収益化”条件が2027年2月から変更。新規クリエイターは長尺動画の総再生時間「4000時間→8000時間」またはShortsの視聴回数「1000万→2000万」が必要に - 電ファミニコゲーマー",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FVWxvV3lFVkV2Q19yZ09nb1VzVTYtVy1GY3VTS3JYQzg5ejNTZGFSUUlTbWVvYkF6UDJIVXI5NzZpMXdWQWg1S2cxTTBYelBzZHlMMUJNYUt1dw?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTubeの“収益化”条件が2027年2月から変更。新規クリエイターは長尺動画の総再生時間「4000時間→8000時間」またはShortsの視聴回数「1000万→2000万」が必要に &nbsp;&nbsp; 電ファミニコゲーマー",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
