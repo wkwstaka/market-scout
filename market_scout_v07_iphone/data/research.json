@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-06T22:59:38.144597+00:00",
+  "generated_at": "2026-12-07T23:19:39.164623+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "8c4f1acbfcbeb275",
+      "topic": "Google News / AI automation",
+      "title": "自治体DXの現場で高まるAI活用ニーズを確認 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nYWc5S0RtdE5ZYnFSQW1MbGhOYWcxenN1clFIcl93NjUya1dwR2llTUtVdjlab0R6dWRuTEpRTjRWTGpjVkRxN0JPMlk3b28?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "自治体DXの現場で高まるAI活用ニーズを確認 &nbsp;&nbsp; Newscast.jp",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-07T23:19:39.164623+00:00"
+    },
+    {
+      "id": "a888e02929ed57d2",
+      "topic": "Google News / AI automation",
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iYTBRZEZwSXVrM3ZDWjF1SThlbEphWUpUWkF0alRDU0xPMUxYYjVYcHlOblJweEdwOUlWeXgzbF9IM1BubzBFNWV0Vm44dm15U3F4YnV2NDlyRE9pT1lXMkhRdHlNU19NSXc?oc=5",
+      "published": "2026-12-07T01:00:02+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-07T23:19:39.164623+00:00"
+    },
+    {
+      "id": "17b9bbb30cfbb3c5",
+      "topic": "Google News / AI automation",
+      "title": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94NmJyYjgzeW5GbHcwajNCMC15eklTbVI1c0NGSHlna2J2Q2FFR09STE1lVDM1c0Itb19OY0ZqeFl6QW80QlFoWUVpc3ZFc0lSNEpCbEdpSkx0RUlCSTR0YzN4YWdNYnRzZWxKQTFtb3JpaFVTa3NBbVVkX0NOdXc?oc=5",
+      "published": "2026-12-01T06:30:00+00:00",
+      "summary": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる &nbsp;&nbsp; Yahoo!ニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-07T23:19:39.164623+00:00"
+    },
     {
       "id": "c2d034bfc6227856",
       "topic": "Google News / AI automation",
@@ -1308,39 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUzd3elk2VWRUV3FlZmd1a0VFaGJybXdjVTNuNjhLRjlfQkt1VUZvWjQ5LU9aaE5RZ1lJV3hsMGdVLWRhd1NJU2l0RVlHTllKVzJ4dlN5b2pLOW01R0EyZVhXbnBjNnNCbUE?oc=5",
       "published": "2026-11-02T08:00:00+00:00",
       "summary": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 &nbsp;&nbsp; PR TIMES",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "9191f7ca864554cb",
-      "topic": "Google News / creator economy",
-      "title": "YouTube収益化はどう変わる？ 広告収益は2倍、ただ早期参加の入口は残る #エキスパートトピ（いしたにまさき） - エキスパート - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkdjZ1M4dGRmYTN1R0IyQUJRLUFzLTNielFwUnl5SkxWNG9YUXJqWlloTURvcUVhTHhQU0dlalI2dUtVU29pVnA2d3haakUtMXlycEJLcGxBa2tVNGFOZl80N01KS2dfcDNYU3BWdWs0OXJEVHlqZmx6d1E3ZGNsTlUzYldMS3M2?oc=5",
-      "published": "2026-08-14T07:00:00+00:00",
-      "summary": "YouTube収益化はどう変わる？ 広告収益は2倍、ただ早期参加の入口は残る #エキスパートトピ（いしたにまさき） - エキスパート &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "4e2be2fb87d25ee3",
-      "topic": "Google News / creator economy",
-      "title": "Xの収益配分プログラム終了へ オリジナルコンテンツ重視の新制度に移行 - KAI-YOU",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mbC0xNWdoTHpIV2tuQV9fblRJazhfSEZJeTdvcUJKUHNuOGFIeEM5ZEZWQXExeFhtVm5PT0ltdzZIeklhY1hLSw?oc=5",
-      "published": "2026-08-08T07:00:00+00:00",
-      "summary": "Xの収益配分プログラム終了へ オリジナルコンテンツ重視の新制度に移行 &nbsp;&nbsp; KAI-YOU",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "02ab92353a54cceb",
-      "topic": "Google News / creator economy",
-      "title": "Xが「クリエイター収益分配」を終了し「オリジナルコンテンツ報酬プログラム」開始へ - GIGAZINE",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xUWdhOE9vZ2xPSnZaNzlqOUZmNEdwLWRIR3otWmhxVjhpY2tkQ25ueHZHSU1OUFlCTXBBSFBRSGNnR0xUOVpDNXF6dGpvY0FHNTRtbjdhN1NRN3U2dUhRbUtFck5yMnQ4eGJjWmkxYUZMQVRzS1VJS0tB?oc=5",
-      "published": "2026-08-08T07:00:00+00:00",
-      "summary": "Xが「クリエイター収益分配」を終了し「オリジナルコンテンツ報酬プログラム」開始へ &nbsp;&nbsp; GIGAZINE",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
