@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-07T23:19:39.164623+00:00",
+  "generated_at": "2026-12-08T23:16:05.570370+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "dab1bc0883d1ea2f",
+      "topic": "Google News / AI automation",
+      "title": "反復業務はAIが、重要な決定は人が··· デッセンコリアが開く業務自動化の夜明け - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE42cVhMNGlqNHM3S0dscEowNlB0Sm5oTlRFM2U4UXhKQmd0Q1k3WmtqSlR3THQwdTNfdDRKTGJWZ3ZPR24zb3U4TkdaN1RHazhiZFVZ?oc=5",
+      "published": "2026-12-08T06:00:14+00:00",
+      "summary": "反復業務はAIが、重要な決定は人が··· デッセンコリアが開く業務自動化の夜明け &nbsp;&nbsp; 매일경제",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-08T23:16:05.570370+00:00"
+    },
+    {
+      "id": "1edad122a43a7426",
+      "topic": "Google News / AI automation",
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークシ - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZNGVRbF9UMTdGNTdmb01qaXpfS0MzN2NkcEQ3M0JEeVBUSWNMamNYaUVWNjQ3Tkc5QzE0VXQ2ZlRGbVQ5YVkzdmhaR0tHSXJsRjRCMw?oc=5",
+      "published": "2026-12-07T04:51:31+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークシ &nbsp;&nbsp; ニコニコニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-08T23:16:05.570370+00:00"
+    },
+    {
+      "id": "4e2be2fb87d25ee3",
+      "topic": "Google News / creator economy",
+      "title": "Xの収益配分プログラム終了へ オリジナルコンテンツ重視の新制度に移行 - KAI-YOU",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1mbC0xNWdoTHpIV2tuQV9fblRJazhfSEZJeTdvcUJKUHNuOGFIeEM5ZEZWQXExeFhtVm5PT0ltdzZIeklhY1hLSw?oc=5",
+      "published": "2026-08-08T07:00:00+00:00",
+      "summary": "Xの収益配分プログラム終了へ オリジナルコンテンツ重視の新制度に移行 &nbsp;&nbsp; KAI-YOU",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-08T23:16:05.570370+00:00"
+    },
     {
       "id": "8c4f1acbfcbeb275",
       "topic": "Google News / AI automation",
@@ -875,10 +908,10 @@
     {
       "id": "661200377cd03010",
       "topic": "Google News / AI automation",
-      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - ログミーFinance",
+      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - logmi Finance",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TmZrVVQ0MGZ6eDZwTFhvb3VnMXFBV1VPQUw5aU9kRXYtM3VvUGJRRGlmcFRzM1ZWeG1qOThzT3VRc1BvOXFnRllHZjlKNVBuY3c?oc=5",
       "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; ログミーFinance",
+      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; logmi Finance",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
@@ -1308,39 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UR1hMckdKaVFmS2pXUmhfbU45TVhaZkt3SzdkT244V05YMHFGNXRHcmFyenZxNHotYmw4UllqRkszcjFycDZYajZ5VWM2LV9RWjlNRTNEdDE?oc=5",
       "published": "2026-04-07T07:00:00+00:00",
       "summary": "視聴回数だけでは稼げない時代に：2026年版クリエイター収益化プラットフォーム7選 &nbsp;&nbsp; Forbes JAPAN",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "c2eab35cca9de2e7",
-      "topic": "Google News / creator economy",
-      "title": "X、収益化プログラムを一新 「オリジナル投稿」が基準に - Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02XzYwWnotemJHRFBiRFdIM0diR1E1UlBxZUVCUk84UTJtU0FVNUVwU0pTMXpaT2RWa1pFUXZLWHp1dEhWeEpMVWpCUUZodHVMTmdMNzl5UXRaYnFlUWV3Q1d4aEQ?oc=5",
-      "published": "2026-08-08T07:00:00+00:00",
-      "summary": "X、収益化プログラムを一新 「オリジナル投稿」が基準に &nbsp;&nbsp; Impress Watch",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "edc97efc15805db7",
-      "topic": "Google News / creator economy",
-      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - blog.youtube",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3poTWFmMHJkTVNfTFU5WXctRHQtcHVxV1pNcndVWmVMbTFJNTV0ZDRoVVRTcEhJSnRJVmlWNWdtc3dPTXNETWUyRVVVRmlSeVdkMThfb2dvR1JmMmNSQk4wNXNPeG9XdW9Eb1FlbWJGbHR5a1l2YU9OTG1LSUhOOENLZHR1WnRScERrOXNhOHNyMFpubjBmcGVxRTRVZm81Z0lreU1UcmhneEFs?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; blog.youtube",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "f7f171f3593bedf7",
-      "topic": "Google News / creator economy",
-      "title": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUzd3elk2VWRUV3FlZmd1a0VFaGJybXdjVTNuNjhLRjlfQkt1VUZvWjQ5LU9aaE5RZ1lJV3hsMGdVLWRhd1NJU2l0RVlHTllKVzJ4dlN5b2pLOW01R0EyZVhXbnBjNnNCbUE?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "summary": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 &nbsp;&nbsp; PR TIMES",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"

@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-07T23:19:39.164623+00:00",
+  "collected_at": "2026-12-08T23:16:05.570370+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -25,9 +25,9 @@
   ],
   "counts": {
     "total": 120,
-    "matched": 35,
-    "excluded": 84,
-    "duplicates": 1
+    "matched": 34,
+    "excluded": 86,
+    "duplicates": 0
   },
   "top_five": [
     {
