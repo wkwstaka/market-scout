@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-08T23:16:05.570370+00:00",
+  "generated_at": "2026-12-09T23:23:24.188842+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "ff185cec9665443f",
+      "topic": "Google News / AI automation",
+      "title": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rMmx2U29DZzRxa05kdlV0TGZrTEQtSVgwVkl3MTNPb1I5OGpYREFNbGFWN0hTVmVYc1lodm9TQTM4Q1FCZEFKNWRQOHdFbnFYbGxUTzJkSXpaM1U?oc=5",
+      "published": "2026-12-04T00:05:57+00:00",
+      "summary": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート &nbsp;&nbsp; 朝日新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-09T23:23:24.188842+00:00"
+    },
+    {
+      "id": "edc97efc15805db7",
+      "topic": "Google News / creator economy",
+      "title": "YouTube パートナー プログラムの新しい収益機会と変更点 - blog.youtube",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb3poTWFmMHJkTVNfTFU5WXctRHQtcHVxV1pNcndVWmVMbTFJNTV0ZDRoVVRTcEhJSnRJVmlWNWdtc3dPTXNETWUyRVVVRmlSeVdkMThfb2dvR1JmMmNSQk4wNXNPeG9XdW9Eb1FlbWJGbHR5a1l2YU9OTG1LSUhOOENLZHR1WnRScERrOXNhOHNyMFpubjBmcGVxRTRVZm81Z0lreU1UcmhneEFs?oc=5",
+      "published": "2026-08-11T07:00:00+00:00",
+      "summary": "YouTube パートナー プログラムの新しい収益機会と変更点 &nbsp;&nbsp; blog.youtube",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-09T23:23:24.188842+00:00"
+    },
+    {
+      "id": "02ab92353a54cceb",
+      "topic": "Google News / creator economy",
+      "title": "Xが「クリエイター収益分配」を終了し「オリジナルコンテンツ報酬プログラム」開始へ - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xUWdhOE9vZ2xPSnZaNzlqOUZmNEdwLWRIR3otWmhxVjhpY2tkQ25ueHZHSU1OUFlCTXBBSFBRSGNnR0xUOVpDNXF6dGpvY0FHNTRtbjdhN1NRN3U2dUhRbUtFck5yMnQ4eGJjWmkxYUZMQVRzS1VJS0tB?oc=5",
+      "published": "2026-08-08T07:00:00+00:00",
+      "summary": "Xが「クリエイター収益分配」を終了し「オリジナルコンテンツ報酬プログラム」開始へ &nbsp;&nbsp; GIGAZINE",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-09T23:23:24.188842+00:00"
+    },
     {
       "id": "dab1bc0883d1ea2f",
       "topic": "Google News / AI automation",
@@ -908,10 +941,10 @@
     {
       "id": "661200377cd03010",
       "topic": "Google News / AI automation",
-      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - logmi Finance",
+      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - ログミーFinance",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TmZrVVQ0MGZ6eDZwTFhvb3VnMXFBV1VPQUw5aU9kRXYtM3VvUGJRRGlmcFRzM1ZWeG1qOThzT3VRc1BvOXFnRllHZjlKNVBuY3c?oc=5",
       "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; logmi Finance",
+      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; ログミーFinance",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
@@ -1308,39 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TRThpVm5oUm9fVmcxazJLdl9JUHh2b1VPR3NaYjlBVC1zdnFQcVgxN0REMER6ZUt3RjZsREFuS18yNmFXRWFaWWxJNU5GZXg0SnhmMWtjWVQxVFBJYkNnUFhOejl2aUJZLUlYN3dyVXp4Y3RS?oc=5",
       "published": "2026-08-10T07:00:00+00:00",
       "summary": "YouTube、新規クリエイターの収益化基準を2倍に…ショート動画2,000万回・長編8,000時間 &nbsp;&nbsp; BigGo ファイナンス",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "4d8b97f28e2da145",
-      "topic": "Google News / creator economy",
-      "title": "X、クリエイター収益化「Revenue Sharing」を終了 新制度「Original Content Rewards」へ全面移行 - Media Innovation",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TUtDNGVzclhjcEJjS0xxYkhXbTRxUm9NbkVieC1laWZMUHgtOWlYVXc4SDBHN3F1R1F6azl4V0Z0YjV0amZMQUFaQnM5WmV5TlJBc0lSTmhYZXBuTFJSWVF4MktmT1lqbFE?oc=5",
-      "published": "2026-08-12T07:00:00+00:00",
-      "summary": "X、クリエイター収益化「Revenue Sharing」を終了 新制度「Original Content Rewards」へ全面移行 &nbsp;&nbsp; Media Innovation",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "d616091b3d3810bd",
-      "topic": "Google News / creator economy",
-      "title": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など - テクノエッジ TechnoEdge",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03c1BqemQ2SndKelNMcm5XYjNOaldTblAxQ3Y2Yi1ib1h1R0pFT2FtUk5NUjFsU1JHY19wQmxMaWcwOG1LaVFsbWxpYUVCeXZYbXNLOEJaTy1WWEFieWp3dUJWY1dBaEk?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など &nbsp;&nbsp; テクノエッジ TechnoEdge",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "c506789abcb16bb1",
-      "topic": "Google News / creator economy",
-      "title": "視聴回数だけでは稼げない時代に：2026年版クリエイター収益化プラットフォーム7選 - Forbes JAPAN",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UR1hMckdKaVFmS2pXUmhfbU45TVhaZkt3SzdkT244V05YMHFGNXRHcmFyenZxNHotYmw4UllqRkszcjFycDZYajZ5VWM2LV9RWjlNRTNEdDE?oc=5",
-      "published": "2026-04-07T07:00:00+00:00",
-      "summary": "視聴回数だけでは稼げない時代に：2026年版クリエイター収益化プラットフォーム7選 &nbsp;&nbsp; Forbes JAPAN",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
