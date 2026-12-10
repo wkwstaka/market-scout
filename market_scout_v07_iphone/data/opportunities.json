@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-09T23:23:24.188842+00:00",
+  "collected_at": "2026-12-10T23:39:03.900482+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -58,15 +58,15 @@
           "reason": "調査・公募への言及"
         },
         {
-          "title": "企業のDXへの取り組みに関する動向調査 - www.tdb.co.jp",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMVlMd1dRdC1Rb0ZTank1WjZlMzJ6d3BIQ0FLSFA4bE5xNXBDcTJ1MkRhUnpNTFltRjBRR3BKMmpLeWpKNzI0YzJESHdJemlNcHFUc1Nsb0NkNkE4ei1tZA?oc=5",
-          "published": "2023-06-21T07:00:00+00:00",
+          "title": "「手が回らない」地方中小企業のデジタル化を救う。クウカンが自社DX実績（ゴエン・リクルーティブ）を武器に仕掛ける伴走型Web・システム支援 - Newscast.jp",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zVVd3RjBMMDJJMHc2aUpUY3BMMWgxMFZWWkxKZElhWDJoQUx5dDY3eXllZ1QwcEJjZEFFOEVVUnFyekdWS1c0?oc=5",
+          "published": "2026-07-04T07:00:00+00:00",
           "relevance": [
-            "企業のdx",
-            "動向調査"
+            "中小企業",
+            "デジタル化"
           ],
-          "score": 3,
-          "reason": "調査・公募への言及"
+          "score": 1,
+          "reason": "関連する見出し"
         }
       ],
       "opportunity_score": null,
@@ -284,12 +284,12 @@
           "reason": "導入事例・提供・制度変更への言及"
         },
         {
-          "title": "X、「クリエイター収益分配プログラム」終了へ──「オリジナル投稿」に絞った新報酬制度に移行 - ITmedia",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtdDVjSnMybGJ5ck5nOFN1NU0zSWRzLVA1WDFuNVF5M3pRV1ZhX2pDdlQwaDRzOFhEdEdKbDRRVWM3M3hQXzYzZ0FRS042OXlqTXBCOFdBUWJSdU44NlRJR0hwcTNoRk9ZLVE?oc=5",
-          "published": "2026-08-09T07:00:00+00:00",
+          "title": "X、クリエイター収益化「Revenue Sharing」を終了 新制度「Original Content Rewards」へ全面移行 - Media Innovation",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TUtDNGVzclhjcEJjS0xxYkhXbTRxUm9NbkVieC1laWZMUHgtOWlYVXc4SDBHN3F1R1F6azl4V0Z0YjV0amZMQUFaQnM5WmV5TlJBc0lSTmhYZXBuTFJSWVF4MktmT1lqbFE?oc=5",
+          "published": "2026-08-12T07:00:00+00:00",
           "relevance": [
             "クリエイター",
-            "収益分配"
+            "収益化"
           ],
           "score": 2,
           "reason": "導入事例・提供・制度変更への言及"

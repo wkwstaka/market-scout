@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-09T23:23:24.188842+00:00",
+  "generated_at": "2026-12-10T23:39:03.900482+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "8ba7c7f33a026e35",
+      "topic": "Google News / AI automation",
+      "title": "＜製造業界における営業ツール・マーケティングツールの利用実態を調査＞ 生成AIが利用率（63.5％）・役立ち度（87.2％）で初の2冠達成！ MA利用者の約4割が抱える「一部機能のみ利用」の打開策とは - RBB TODAY",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NUzRGZ29VSVZQU0JsS2NaRGhLWlAxQV92czlQd3c5djJSc19oZmxtME1VbGJlRVBJOFpHd3NCZ2p6VGFpTnZtVWtzNURaZy05RGRfNjNkZG5BVng0dHIyUkFsTXJaZnRFWjc3Q1J2bFV6TVJ1azJWUQ?oc=5",
+      "published": "2026-12-10T20:10:02+00:00",
+      "summary": "＜製造業界における営業ツール・マーケティングツールの利用実態を調査＞ 生成AIが利用率（63.5％）・役立ち度（87.2％）で初の2冠達成！ MA利用者の約4割が抱える「一部機能のみ利用」の打開策とは &nbsp;&nbsp; RBB TODAY",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-10T23:39:03.900482+00:00"
+    },
+    {
+      "id": "4d8b97f28e2da145",
+      "topic": "Google News / creator economy",
+      "title": "X、クリエイター収益化「Revenue Sharing」を終了 新制度「Original Content Rewards」へ全面移行 - Media Innovation",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TUtDNGVzclhjcEJjS0xxYkhXbTRxUm9NbkVieC1laWZMUHgtOWlYVXc4SDBHN3F1R1F6azl4V0Z0YjV0amZMQUFaQnM5WmV5TlJBc0lSTmhYZXBuTFJSWVF4MktmT1lqbFE?oc=5",
+      "published": "2026-08-12T07:00:00+00:00",
+      "summary": "X、クリエイター収益化「Revenue Sharing」を終了 新制度「Original Content Rewards」へ全面移行 &nbsp;&nbsp; Media Innovation",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-10T23:39:03.900482+00:00"
+    },
+    {
+      "id": "d616091b3d3810bd",
+      "topic": "Google News / creator economy",
+      "title": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03c1BqemQ2SndKelNMcm5XYjNOaldTblAxQ3Y2Yi1ib1h1R0pFT2FtUk5NUjFsU1JHY19wQmxMaWcwOG1LaVFsbWxpYUVCeXZYbXNLOEJaTy1WWEFieWp3dUJWY1dBaEk?oc=5",
+      "published": "2026-08-11T07:00:00+00:00",
+      "summary": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など &nbsp;&nbsp; テクノエッジ TechnoEdge",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-10T23:39:03.900482+00:00"
+    },
+    {
+      "id": "c506789abcb16bb1",
+      "topic": "Google News / creator economy",
+      "title": "視聴回数だけでは稼げない時代に：2026年版クリエイター収益化プラットフォーム7選 - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UR1hMckdKaVFmS2pXUmhfbU45TVhaZkt3SzdkT244V05YMHFGNXRHcmFyenZxNHotYmw4UllqRkszcjFycDZYajZ5VWM2LV9RWjlNRTNEdDE?oc=5",
+      "published": "2026-04-07T07:00:00+00:00",
+      "summary": "視聴回数だけでは稼げない時代に：2026年版クリエイター収益化プラットフォーム7選 &nbsp;&nbsp; Forbes JAPAN",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-10T23:39:03.900482+00:00"
+    },
     {
       "id": "ff185cec9665443f",
       "topic": "Google News / AI automation",
@@ -1297,50 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zYzJ2S3kwUXZ4OXhKMU1vQUtPaEpMQ2xZSlBGTF9pUC1NLTU0NVhWU2x4MElqUWxVVW11MzJDVzJEUnF5RS04RVNuS3lvVER6cFFNMGlfOA?oc=5",
       "published": "2025-11-17T08:00:00+00:00",
       "summary": "需要旺盛なDX関連､コンサル型と中小企業向けの銘柄は？ &nbsp;&nbsp; 四季報オンライン",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "f38a1ef4cd8c9786",
-      "topic": "Google News / small business",
-      "title": "「情報サービス業」が好調 利益は5年間で1.8倍 DX・AI需要で業績が過去最高、大手寡占が進む - 東京商工リサーチ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50MjZxQkE4VUFtMVF0amxzWmZZQ0txU0kyc1dKMFN3MEw3WlNUQ19McTFfSkIxS1BkVnhWdVpTZmJxaVpjREJmdlFUYUd2ZExQakt2akJaVXl4SHhXZDdreGFnZ2FvUQ?oc=5",
-      "published": "2026-10-27T07:00:00+00:00",
-      "summary": "「情報サービス業」が好調 利益は5年間で1.8倍 DX・AI需要で業績が過去最高、大手寡占が進む &nbsp;&nbsp; 東京商工リサーチ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "66fe19e6bd8855b9",
-      "topic": "Google News / small business",
-      "title": "企業のDXへの取り組みに関する動向調査 - www.tdb.co.jp",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tMVlMd1dRdC1Rb0ZTank1WjZlMzJ6d3BIQ0FLSFA4bE5xNXBDcTJ1MkRhUnpNTFltRjBRR3BKMmpLeWpKNzI0YzJESHdJemlNcHFUc1Nsb0NkNkE4ei1tZA?oc=5",
-      "published": "2023-06-21T07:00:00+00:00",
-      "summary": "企業のDXへの取り組みに関する動向調査 &nbsp;&nbsp; www.tdb.co.jp",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "6b672f1e1172cc16",
-      "topic": "Google News / creator economy",
-      "title": "X、「クリエイター収益分配プログラム」終了へ──「オリジナル投稿」に絞った新報酬制度に移行 - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtdDVjSnMybGJ5ck5nOFN1NU0zSWRzLVA1WDFuNVF5M3pRV1ZhX2pDdlQwaDRzOFhEdEdKbDRRVWM3M3hQXzYzZ0FRS042OXlqTXBCOFdBUWJSdU44NlRJR0hwcTNoRk9ZLVE?oc=5",
-      "published": "2026-08-09T07:00:00+00:00",
-      "summary": "X、「クリエイター収益分配プログラム」終了へ──「オリジナル投稿」に絞った新報酬制度に移行 &nbsp;&nbsp; ITmedia",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "913edb0bd963b7b9",
-      "topic": "Google News / creator economy",
-      "title": "YouTube、新規クリエイターの収益化基準を2倍に…ショート動画2,000万回・長編8,000時間 - BigGo ファイナンス",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TRThpVm5oUm9fVmcxazJLdl9JUHh2b1VPR3NaYjlBVC1zdnFQcVgxN0REMER6ZUt3RjZsREFuS18yNmFXRWFaWWxJNU5GZXg0SnhmMWtjWVQxVFBJYkNnUFhOejl2aUJZLUlYN3dyVXp4Y3RS?oc=5",
-      "published": "2026-08-10T07:00:00+00:00",
-      "summary": "YouTube、新規クリエイターの収益化基準を2倍に…ショート動画2,000万回・長編8,000時間 &nbsp;&nbsp; BigGo ファイナンス",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
