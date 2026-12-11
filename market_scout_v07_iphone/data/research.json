@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-10T23:39:03.900482+00:00",
+  "generated_at": "2026-12-11T23:24:15.868018+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "5d3703b06228fbd9",
+      "topic": "Google News / AI automation",
+      "title": "【産廃業界向け業務自動化クラウド】 時短★ヒーロー(R)、ChatGPT・Claudeとつながる MCP連携機能を提供開始 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95NGI2R3pnQnJRd3RxV2I4SDJiRDZSWHFNT1BpUDk3Zk1mYXA0N3ZYWlhnRmdEX3IxdzVmTURwbWpFZG9LUmdfakZzREZ5YnM?oc=5",
+      "published": "2026-12-11T00:30:00+00:00",
+      "summary": "【産廃業界向け業務自動化クラウド】 時短★ヒーロー(R)、ChatGPT・Claudeとつながる MCP連携機能を提供開始 &nbsp;&nbsp; Newscast.jp",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-11T23:24:15.868018+00:00"
+    },
+    {
+      "id": "529449b51727657e",
+      "topic": "Google News / digital products",
+      "title": "新潟市デジタル商品券、12月25日の利用終了を控え残高や使える店を確認へ 保有残高の計画的な消化に - DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YN0MtRkM0ZENEbkF3ODEwMlhTR1g1c0pweFFVWU9XdEZXcFhkTzYzU0Jzb2h3aG1MTXI3d3RfaGNnaUEzOW5rNTNHNVRJYWs?oc=5",
+      "published": "2026-12-11T07:02:18+00:00",
+      "summary": "新潟市デジタル商品券、12月25日の利用終了を控え残高や使える店を確認へ 保有残高の計画的な消化に &nbsp;&nbsp; DXマガジン",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-11T23:24:15.868018+00:00"
+    },
+    {
+      "id": "913edb0bd963b7b9",
+      "topic": "Google News / creator economy",
+      "title": "YouTube、新規クリエイターの収益化基準を2倍に…ショート動画2,000万回・長編8,000時間 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TRThpVm5oUm9fVmcxazJLdl9JUHh2b1VPR3NaYjlBVC1zdnFQcVgxN0REMER6ZUt3RjZsREFuS18yNmFXRWFaWWxJNU5GZXg0SnhmMWtjWVQxVFBJYkNnUFhOejl2aUJZLUlYN3dyVXp4Y3RS?oc=5",
+      "published": "2026-08-10T07:00:00+00:00",
+      "summary": "YouTube、新規クリエイターの収益化基準を2倍に…ショート動画2,000万回・長編8,000時間 &nbsp;&nbsp; BigGo ファイナンス",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-11T23:24:15.868018+00:00"
+    },
+    {
+      "id": "cba0dd042ecb25e5",
+      "topic": "Google News / creator economy",
+      "title": "クラウドフレア、AI検索時代にクリエイター主導権と収益化を支援 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XREJBV3dmZ3ByUWJDMm50czk3UVhCTm8zRmRMRldZQ2hZNDA4cVBWMnc5TnJDZjRkR1VJellIWnB1VmNVcHZ1WmZWa2JJSmlaODhRV21DZnFoUERIWUFzOEdybjI?oc=5",
+      "published": "2026-07-03T07:00:00+00:00",
+      "summary": "クラウドフレア、AI検索時代にクリエイター主導権と収益化を支援 &nbsp;&nbsp; Impress Watch",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-11T23:24:15.868018+00:00"
+    },
     {
       "id": "8ba7c7f33a026e35",
       "topic": "Google News / AI automation",
@@ -1108,7 +1152,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
+      "published": "2026-12-11T09:29:46+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1297,50 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHOFd5Zkh5TTNBRDZzZ3JpUF9Pa0lXU0RCZUpKVWhVS2tNOUNTRFFFUnB0UnJtem9lLVZvbDJINHBKQzZCbE5tU1NQZHZvMVhjejRtZGZGczFMRGNfdXZLVTJmMkZSS2l4ZVE?oc=5",
       "published": "2026-04-24T07:00:00+00:00",
       "summary": "【質問への回答を掲載しました】令和8年度中小企業DX推進人材育成支援事業業務委託に係る企画提案の募集について &nbsp;&nbsp; 鹿児島県公式ホームページ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "b82c8fb6d044bc30",
-      "topic": "Google News / small business",
-      "title": "2025年版 中小企業白書（HTML版） 第5節 デジタル化・DX - 中小企業庁",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HMEpPTE9ZeE01bW9MVE5WbEtaT2dGUV9zT294c2pPY3ZPZWNrcDJmOWFILWZ1SGZfQ2o0cXJNNUVjc0ZKUzJNR0FsYkxkbDNSSEh6OWhOQjM1UmxBLXFKNlQ3QmlCbTZRWGNaZmZ3R0V0LW40TnBSdg?oc=5",
-      "published": "2025-07-29T10:46:00+00:00",
-      "summary": "2025年版 中小企業白書（HTML版） 第5節 デジタル化・DX &nbsp;&nbsp; 中小企業庁",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "3857f6aa70cc2e2f",
-      "topic": "Google News / small business",
-      "title": "DX人材育成の課題と最新事例を解説 - 公益財団法人日本生産性本部",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOFN4YVJyNk5LdW9SU0dxanVPT1pNRG9WSjdLSVh1Y2JjdDQ3b0d5VmZqRnBiZ0xMdUtlNlFjNks4RGFDQUQyMnhwY1F4VTk4YUptUkR0Sm1YQQ?oc=5",
-      "published": "2025-08-26T20:12:56+00:00",
-      "summary": "DX人材育成の課題と最新事例を解説 &nbsp;&nbsp; 公益財団法人日本生産性本部",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "479760b2d0652110",
-      "topic": "Google News / small business",
-      "title": "企業のDXを阻む「レガシーシステム」とは？ユーザー企業がモダン化を進めるために取るべき対策とは【レガシーシステムモダン化委員会総括レポート：前編】 - デジタル庁ニュース",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zMVVQZzdiRFhpWGU2bjE5TmUyaDBFcnVjUXMyWlJVcW5kZGMxOVhmNFV1c3NwSm5TWFl1UlNLbTAyMmotaS05Yk5fbVhrLVhsRlR6T2xrRmVCV3FmNVdKb1JWQm5KVEtnOXRsQ2g4b0I?oc=5",
-      "published": "2025-08-27T07:00:00+00:00",
-      "summary": "企業のDXを阻む「レガシーシステム」とは？ユーザー企業がモダン化を進めるために取るべき対策とは【レガシーシステムモダン化委員会総括レポート：前編】 &nbsp;&nbsp; デジタル庁ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "fab07c4d337226a3",
-      "topic": "Google News / small business",
-      "title": "需要旺盛なDX関連､コンサル型と中小企業向けの銘柄は？ - 四季報オンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zYzJ2S3kwUXZ4OXhKMU1vQUtPaEpMQ2xZSlBGTF9pUC1NLTU0NVhWU2x4MElqUWxVVW11MzJDVzJEUnF5RS04RVNuS3lvVER6cFFNMGlfOA?oc=5",
-      "published": "2025-11-17T08:00:00+00:00",
-      "summary": "需要旺盛なDX関連､コンサル型と中小企業向けの銘柄は？ &nbsp;&nbsp; 四季報オンライン",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"

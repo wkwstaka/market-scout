@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-10T23:39:03.900482+00:00",
+  "collected_at": "2026-12-11T23:24:15.868018+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -25,8 +25,8 @@
   ],
   "counts": {
     "total": 120,
-    "matched": 33,
-    "excluded": 87,
+    "matched": 32,
+    "excluded": 88,
     "duplicates": 0
   },
   "top_five": [
@@ -39,17 +39,6 @@
           "title": "2024年版「中小企業白書」 第7節 DX（デジタル・トランスフォーメーション） - 中小企業庁",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xdG9DM1JnVkw5UVRUeUVnUFdpZGZPU1V2S3VzY0hZMG5rbzY3QWcxMTZnd1J2cmFLX2kxOVFhcDJVVDFQeThpcm9jeFdvQ0syS19odWJJaFBRVjFZcG9USFpHZEZCd3BDNUNwaXotcjU5RkQxVVVjQQ?oc=5",
           "published": "2024-10-10T06:00:02+00:00",
-          "relevance": [
-            "中小企業",
-            "白書"
-          ],
-          "score": 3,
-          "reason": "調査・公募への言及"
-        },
-        {
-          "title": "2025年版 中小企業白書（HTML版） 第5節 デジタル化・DX - 中小企業庁",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HMEpPTE9ZeE01bW9MVE5WbEtaT2dGUV9zT294c2pPY3ZPZWNrcDJmOWFILWZ1SGZfQ2o0cXJNNUVjc0ZKUzJNR0FsYkxkbDNSSEh6OWhOQjM1UmxBLXFKNlQ3QmlCbTZRWGNaZmZ3R0V0LW40TnBSdg?oc=5",
-          "published": "2025-07-29T10:46:00+00:00",
           "relevance": [
             "中小企業",
             "白書"
@@ -137,9 +126,9 @@
           "reason": "調査・公募への言及"
         },
         {
-          "title": "DX人材育成の課題と最新事例を解説 - 公益財団法人日本生産性本部",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOFN4YVJyNk5LdW9SU0dxanVPT1pNRG9WSjdLSVh1Y2JjdDQ3b0d5VmZqRnBiZ0xMdUtlNlFjNks4RGFDQUQyMnhwY1F4VTk4YUptUkR0Sm1YQQ?oc=5",
-          "published": "2025-08-26T20:12:56+00:00",
+          "title": "事例から見る「DXを牽引するタスクと人材の姿」 - MRI 三菱総合研究所",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xZ3dhRmIyTWRwSEthY01qWDluc1lyRmU0c1psUW9NeG0wRVlXTUFaeEhla0FHVDg3RFNZNG8tQmExTzJNekkwOG9PWVViNjRZZnpfOEpFamEwNDI0cUVOSk1aQQ?oc=5",
+          "published": "2025-08-06T07:00:00+00:00",
           "relevance": [
             "dx",
             "人材"
