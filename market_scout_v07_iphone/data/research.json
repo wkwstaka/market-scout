@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-11T23:24:15.868018+00:00",
+  "generated_at": "2026-12-12T23:14:35.080406+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "2e5c68df0a112f03",
+      "topic": "Google News / AI automation",
+      "title": "産廃業務自動化サービス「時短★ヒーロー」が生成AIと連携開始 - South65",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxORm1xTG14RjVQSmxHLTNvVWxBcWlXUXZmSFRTRVNKdlJUMEwtSzlxQVhLbUd0NXh1RGlvSGxfcWlTRGtEYWplaWtKX2FVVHk4Yzcwa2UzNnZEYjdCZnZubHB5TGRWaDRuWDJfM3Z4cHdQZVBOUUgteFRteXZfMGhINmd4YWtwNHQyZkZvNkJmUkx0RWhKZmwweXdMVi1tbjZSRUtMbVBrZy1YamdZZFoxNzE5WHRaV05mR1g4U01Jb2NON1JwQjhPUS1hbEUybV9DOUR0eGVNd1d2X2hhYmZIeFhnWEExcXlyMlBNclJ5bUlzZlR3SndGbVJmU3lvQWZmQmY5SjNVX0VRYjhqZUlEMHBUVmEzSFpNRHQ4bEgtU2ZycVZja0N1WEpHUWRkZjNfOHZYZHg4UXNKdTFPdzhj0gHEAkFVX3lxTE5FM0pSSmNMZHF3N0Z0Zkl4LV90WWFHSUxjNW1lUjYtczdPMzZtWWkzZjFiUGJoLU5WUVpaUnlBbVYtMHlYZU1fTC1jSlQ3SGEzN3lvTzM2Uy1QUkF4cDh5Y3QtS1lqM3RtWW9USDBtVlZVZFVzV0YxQ1hwOU5Ra1lFNlZMOERQMmVLNnoxQWJIaktkSTRTOWMwMFNnbmwyR0lNTFpvbklWRGFxb0I3N1lONFEtTTlyRFVsOXF5S3l5OG5JSjc2QlBYODRWTmZuTzhIR2J0RUM3NlV2MTlRUEdubnYxbGVka05sQ3EtV0QzbEJwVTJ0LXlDZ1NWWXo5aGMzUjk3bmpLNVBqdm1LYnlOVE9QRndwN0diU0t2SXIyRE9USkkweUw1YXRyNklVUXcyNi1aNW5rdkxnMlBSV21aX08zWA?oc=5",
+      "published": "2026-12-12T05:43:46+00:00",
+      "summary": "産廃業務自動化サービス「時短★ヒーロー」が生成AIと連携開始 &nbsp;&nbsp; South65",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-12T23:14:35.080406+00:00"
+    },
+    {
+      "id": "fab07c4d337226a3",
+      "topic": "Google News / small business",
+      "title": "需要旺盛なDX関連､コンサル型と中小企業向けの銘柄は？ - 四季報オンライン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zYzJ2S3kwUXZ4OXhKMU1vQUtPaEpMQ2xZSlBGTF9pUC1NLTU0NVhWU2x4MElqUWxVVW11MzJDVzJEUnF5RS04RVNuS3lvVER6cFFNMGlfOA?oc=5",
+      "published": "2025-11-17T08:00:00+00:00",
+      "summary": "需要旺盛なDX関連､コンサル型と中小企業向けの銘柄は？ &nbsp;&nbsp; 四季報オンライン",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-12T23:14:35.080406+00:00"
+    },
     {
       "id": "5d3703b06228fbd9",
       "topic": "Google News / AI automation",
@@ -1152,7 +1174,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-11T09:29:46+00:00",
+      "published": "2026-12-11T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1319,28 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wTzVjLTVjUEJiMVVmNEdKd0VVem14V0xna2VfQmlQX3FEVzlDVnViQmNKSnJ5VW5HNjktbERaeTZKVUthSmVTRHpvQWR2QnV0ZU43a3M2bmd0cG91aHczWmRjV0otR0RhbGZQWWtmV3BoT21lbmVCU0o5ODR1UzA?oc=5",
       "published": "2025-12-22T08:00:00+00:00",
       "summary": "中小企業の7割超「社内にIT人材いない」採用難でDX推進に壁【最新調査で判明】（THE GOLD ONLINE（ゴールドオンライン）） &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "813e6a549dc4d483",
-      "topic": "Google News / small business",
-      "title": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ - リセマム",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4weDZTMjVGX2sxX3E4ME9qeklSTkxqZllIelQ5R29EdUJsX2FWc21GLTVKYU1zV0lhbzJYZVh0N3NvaDZUREN5cTZRa2hsNENDbVZPSDZ2Y2VBUW1TcW80bG5nV0ZMcVhzQWRQRVVB?oc=5",
-      "published": "2026-08-06T07:00:00+00:00",
-      "summary": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ &nbsp;&nbsp; リセマム",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "06ecc7a38face0cb",
-      "topic": "Google News / small business",
-      "title": "【質問への回答を掲載しました】令和8年度中小企業DX推進人材育成支援事業業務委託に係る企画提案の募集について - 鹿児島県公式ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHOFd5Zkh5TTNBRDZzZ3JpUF9Pa0lXU0RCZUpKVWhVS2tNOUNTRFFFUnB0UnJtem9lLVZvbDJINHBKQzZCbE5tU1NQZHZvMVhjejRtZGZGczFMRGNfdXZLVTJmMkZSS2l4ZVE?oc=5",
-      "published": "2026-04-24T07:00:00+00:00",
-      "summary": "【質問への回答を掲載しました】令和8年度中小企業DX推進人材育成支援事業業務委託に係る企画提案の募集について &nbsp;&nbsp; 鹿児島県公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
