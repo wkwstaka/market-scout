@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-12T23:14:35.080406+00:00",
+  "generated_at": "2026-12-13T23:16:25.486033+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,61 @@
     }
   ],
   "items": [
+    {
+      "id": "b21f5b5666fd045d",
+      "topic": "Google News / AI automation",
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催｜Infoseekニュース - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMSmFHaFdTV0k3N3FTU1dLYlhHRkF2QUctSEFYa2sxSVZONDZTeEx3enhXa0JYUDczRHB1UkhTOGtHOFVtd1k5ODJPM0xuczlVUWhfMW5lc3phR05CcThnaFpYZFBNQjRVR2NRN3NUZnVPQQ?oc=5",
+      "published": "2026-12-07T13:10:02+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催｜Infoseekニュース &nbsp;&nbsp; Infoseek",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-13T23:16:25.486033+00:00"
+    },
+    {
+      "id": "35dc32170c7a07dd",
+      "topic": "Google News / AI automation",
+      "title": "【12/18(金)11時開催ウェビナー】 データは「蓄積」から「AIで動かす」フェーズへ！ ～生成AI-OCR×AIエージェントによる業務効率化・自動化の最前線～ - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0anZCbWxrcS1pVndxc3ZWb2VxSnRRamVmTGhFR0xFT0V5NWQwelZsOGo4dWlXTzdMRTFES3JqcXozOVNLNEtBc0Z0N2pmakU?oc=5",
+      "published": "2026-12-09T01:20:00+00:00",
+      "summary": "【12/18(金)11時開催ウェビナー】 データは「蓄積」から「AIで動かす」フェーズへ！ ～生成AI-OCR×AIエージェントによる業務効率化・自動化の最前線～ &nbsp;&nbsp; アットプレス",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-13T23:16:25.486033+00:00"
+    },
+    {
+      "id": "813e6a549dc4d483",
+      "topic": "Google News / small business",
+      "title": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ - リセマム",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4weDZTMjVGX2sxX3E4ME9qeklSTkxqZllIelQ5R29EdUJsX2FWc21GLTVKYU1zV0lhbzJYZVh0N3NvaDZUREN5cTZRa2hsNENDbVZPSDZ2Y2VBUW1TcW80bG5nV0ZMcVhzQWRQRVVB?oc=5",
+      "published": "2026-08-06T07:00:00+00:00",
+      "summary": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ &nbsp;&nbsp; リセマム",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-13T23:16:25.486033+00:00"
+    },
+    {
+      "id": "b2b6745d7985cc68",
+      "topic": "Google News / creator economy",
+      "title": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など - Brand New Creativity",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xM0FBaVNvVU5tWk5kdW9TNmppN0JtZEJrdU53RDhORzIyVnlLRTByTDl0OEFFVV9yWWFGLUpoN0ZEQWNwczJyQWpXa2ZiYWppNzlTOXQ2cXg?oc=5",
+      "published": "2026-08-13T07:00:00+00:00",
+      "summary": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など &nbsp;&nbsp; Brand New Creativity",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-13T23:16:25.486033+00:00"
+    },
+    {
+      "id": "19e0bbc2c7980006",
+      "topic": "Google News / creator economy",
+      "title": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など 1枚目の写真・画像 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iVFlYVTc4ZjFtNEFkOXRhZG9aUzQ1OFVweVVEOTB0QlBlT1ZVci02WlNTRjBHMGN2UF9UX1RaWUxVSG9wUG1RTGV0VXVmWjlqNlRNSmRSVTVPRVg2QkxwTTZfV0xzcDY5NEJudE1RT2JkdWNS?oc=5",
+      "published": "2026-08-11T07:00:00+00:00",
+      "summary": "YouTubeクリエイター収益化ハードル引き上げへ。新規参加は過去1年で8000時間再生など 1枚目の写真・画像 &nbsp;&nbsp; テクノエッジ TechnoEdge",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-13T23:16:25.486033+00:00"
+    },
     {
       "id": "2e5c68df0a112f03",
       "topic": "Google News / AI automation",
@@ -228,7 +283,7 @@
       "topic": "Google News / AI automation",
       "title": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94NmJyYjgzeW5GbHcwajNCMC15eklTbVI1c0NGSHlna2J2Q2FFR09STE1lVDM1c0Itb19OY0ZqeFl6QW80QlFoWUVpc3ZFc0lSNEpCbEdpSkx0RUlCSTR0YzN4YWdNYnRzZWxKQTFtb3JpaFVTa3NBbVVkX0NOdXc?oc=5",
-      "published": "2026-12-01T06:30:00+00:00",
+      "published": "2026-12-01T08:00:00+00:00",
       "summary": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる &nbsp;&nbsp; Yahoo!ニュース",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1286,61 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94aVdRazU1UjVrbDJlZEFsZk1RUDR4YWF0Szg2SHNSV3dPa0JJbjdnM3NMXzJtYjZaTTAtaWFMRnVXZHhmZ3BuemFSdDRKbUUteWliSTJ3dE1UMW5lV1MyYnMtR2FNU3JkU0E?oc=5",
       "published": "2026-09-15T07:00:00+00:00",
       "summary": "新潟市デジタル商品券の発行について &nbsp;&nbsp; 新潟市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "cae3292284ac5f4b",
-      "topic": "Google News / digital products",
-      "title": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について - 墨田区",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YeG1nSmwtR2VwSTZpUzE5bW5UdnhtNWwwQWVpMTBGbTNVbDNNZnQ3MTRsNDhocVJHcXpfTmZPZUdGRi1BYjNQM0hucHdOdkRtVjRoWDAyWmdLYy1QUEZGakhSVGtUcERSVEtELS1iZzJvMWtaNjFoajF3NmM1Zw?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "summary": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について &nbsp;&nbsp; 墨田区",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "9762489c65f091ad",
-      "topic": "Google News / small business",
-      "title": "DXコンサルタント - J-Net21[中小企業ビジネス支援サイト]",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTRnc2RDJ6b0Q0N0xQS2VVb1FfT2JNUHNMUlkzU1RxUWUzcWJBTGlFTDYyNEhBMjlFLTNDSlVLdF9sTGhNcEt1WjZNZEgwUVpoQ2dQcjJMeEMzYWFzVkhRZHZPVlV2bllQYW50TTNiZw?oc=5",
-      "published": "2026-07-06T07:00:00+00:00",
-      "summary": "DXコンサルタント &nbsp;&nbsp; J-Net21[中小企業ビジネス支援サイト]",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "a691ee54d525a36f",
-      "topic": "Google News / small business",
-      "title": "2024年版「中小企業白書」 第7節 DX（デジタル・トランスフォーメーション） - 中小企業庁",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xdG9DM1JnVkw5UVRUeUVnUFdpZGZPU1V2S3VzY0hZMG5rbzY3QWcxMTZnd1J2cmFLX2kxOVFhcDJVVDFQeThpcm9jeFdvQ0syS19odWJJaFBRVjFZcG9USFpHZEZCd3BDNUNwaXotcjU5RkQxVVVjQQ?oc=5",
-      "published": "2024-10-10T06:00:02+00:00",
-      "summary": "2024年版「中小企業白書」 第7節 DX（デジタル・トランスフォーメーション） &nbsp;&nbsp; 中小企業庁",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "a35ba9a2f73fdd21",
-      "topic": "Google News / small business",
-      "title": "2030年問題とは？企業が抱えるリスクとDXによる解決策・導入事例 - NTTドコモビジネス",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YMHRaaEdxYW5DWTducl9pem15RGx0UnN1alA1Tng0N21WQTNCT2ZfVXUweVNfZ3VVa1BUSUVSSmFKR0Jzc3lidnM3Rm53aFcxZ0ZjbXpBUHlyMjRReEJ0WVl3?oc=5",
-      "published": "2026-01-30T12:56:24+00:00",
-      "summary": "2030年問題とは？企業が抱えるリスクとDXによる解決策・導入事例 &nbsp;&nbsp; NTTドコモビジネス",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "52e3bd6f42e2330e",
-      "topic": "Google News / small business",
-      "title": "中小企業の7割超「社内にIT人材いない」採用難でDX推進に壁【最新調査で判明】（THE GOLD ONLINE（ゴールドオンライン）） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wTzVjLTVjUEJiMVVmNEdKd0VVem14V0xna2VfQmlQX3FEVzlDVnViQmNKSnJ5VW5HNjktbERaeTZKVUthSmVTRHpvQWR2QnV0ZU43a3M2bmd0cG91aHczWmRjV0otR0RhbGZQWWtmV3BoT21lbmVCU0o5ODR1UzA?oc=5",
-      "published": "2025-12-22T08:00:00+00:00",
-      "summary": "中小企業の7割超「社内にIT人材いない」採用難でDX推進に壁【最新調査で判明】（THE GOLD ONLINE（ゴールドオンライン）） &nbsp;&nbsp; Yahoo!ニュース",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
