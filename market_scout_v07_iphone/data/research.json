@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-13T23:16:25.486033+00:00",
+  "generated_at": "2026-12-14T23:36:53.122751+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,116 @@
     }
   ],
   "items": [
+    {
+      "id": "c0e18b656b29d866",
+      "topic": "Google News / AI automation",
+      "title": "AIによる安全な自動化の実務ガイド、誤りを事故につなげない設計とは - 日経クロステック Active",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZnBzTkRTZFhHWUZLekEzbXM5OWRra2FESmVzSmdIdU1wVU9wMEswNmJVQ2RVRXRoa1I3Z2NDb0NmRWE1YmlhdmpIaURNRXNrNEhWZk5XeGVXbnlBcWcxbjhkSzFCdw?oc=5",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "AIによる安全な自動化の実務ガイド、誤りを事故につなげない設計とは &nbsp;&nbsp; 日経クロステック Active",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "b114f6d854be5869",
+      "topic": "Google News / AI automation",
+      "title": "【12/18(金)11時開催ウェビナー】 データは「蓄積」から「AIで動かす」フェーズへ！ ～生成AI-OCR×AIエージェントによる業務効率化・自動化の最前線 - Newscast.jp",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ndTU0SnFDM1BoWEhzVFBfWEhrRGZYdURVZWlPQ3o4S2QzMXN2Mlg2RmlCYkg4LTNGU2c4V3lVY3NxLUZCbS1DbDB3OEh5bnM?oc=5",
+      "published": "2026-12-09T01:20:00+00:00",
+      "summary": "【12/18(金)11時開催ウェビナー】 データは「蓄積」から「AIで動かす」フェーズへ！ ～生成AI-OCR×AIエージェントによる業務効率化・自動化の最前線 &nbsp;&nbsp; Newscast.jp",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "6708f31738512ebf",
+      "topic": "Google News / AI automation",
+      "title": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる - Forbes JAPAN",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kOE5aUnBYWGU1ZEJZcnFLaGtwak0tbmh3bDVJbVdHdUxrNVo2NmJSZWo3b3dhU2xVZXFwWlRDanFvdmZKZHU3SWxqTlVYdmdsaTRkT0lKanMwZw?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "グーグル、GmailやGoogle ドライブへのAI接続を制限──企業の業務自動化はどう変わる &nbsp;&nbsp; Forbes JAPAN",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "f0add20a73ccc653",
+      "topic": "Google News / AI automation",
+      "title": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション - Fujifilm [Global]",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sMTJQVEFQbjRBOUhoLTBfQS1UbFg2NTRKSXkwWnFCWlc1aVJ1cmxONDY2LWV4MERCNGR0WmFfb3VGVzcweEpQTF9MbEdSZmV3MmhLRWFDaVlXalFPODl1Z3ducw?oc=5",
+      "published": "2026-10-21T07:00:00+00:00",
+      "summary": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション &nbsp;&nbsp; Fujifilm [Global]",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "cae3292284ac5f4b",
+      "topic": "Google News / digital products",
+      "title": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について - 墨田区",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YeG1nSmwtR2VwSTZpUzE5bW5UdnhtNWwwQWVpMTBGbTNVbDNNZnQ3MTRsNDhocVJHcXpfTmZPZUdGRi1BYjNQM0hucHdOdkRtVjRoWDAyWmdLYy1QUEZGakhSVGtUcERSVEtELS1iZzJvMWtaNjFoajF3NmM1Zw?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "【完売しました】令和8年度「すみだプレミアム付デジタル商品券」の発行について &nbsp;&nbsp; 墨田区",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "0e5f7b1eedb7a512",
+      "topic": "Google News / digital products",
+      "title": "《20%お得なデジタル商品券》事前申込受付が始まります｜［Web広報紙］2026年5月15日号 広報しながわ - www.city.shinagawa.tokyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWnI0X01JUFJHM01KR3NpN2tlR2szSUwtRlhUbnk4RFdJRG9IRVBFX0tDODYzcU5velA4NGo5MWdaLWZLajI0WGpwUy01NmZuY3VQU1JQSVRTdVZWdUZYYnd1bk9EWkVnNWdhaHdqQzFMa0RfMFdsVXFhNjhJU0lmOGEzcUdaTXYySmxvNjVZb2xSZnRWTTBkVUg1bDg?oc=5",
+      "published": "2026-10-23T11:47:56+00:00",
+      "summary": "《20%お得なデジタル商品券》事前申込受付が始まります｜［Web広報紙］2026年5月15日号 広報しながわ &nbsp;&nbsp; www.city.shinagawa.tokyo.jp",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "9762489c65f091ad",
+      "topic": "Google News / small business",
+      "title": "DXコンサルタント - J-Net21[中小企業ビジネス支援サイト]",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTRnc2RDJ6b0Q0N0xQS2VVb1FfT2JNUHNMUlkzU1RxUWUzcWJBTGlFTDYyNEhBMjlFLTNDSlVLdF9sTGhNcEt1WjZNZEgwUVpoQ2dQcjJMeEMzYWFzVkhRZHZPVlV2bllQYW50TTNiZw?oc=5",
+      "published": "2026-07-06T07:00:00+00:00",
+      "summary": "DXコンサルタント &nbsp;&nbsp; J-Net21[中小企業ビジネス支援サイト]",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "a691ee54d525a36f",
+      "topic": "Google News / small business",
+      "title": "2024年版「中小企業白書」 第7節 DX（デジタル・トランスフォーメーション） - 中小企業庁",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xdG9DM1JnVkw5UVRUeUVnUFdpZGZPU1V2S3VzY0hZMG5rbzY3QWcxMTZnd1J2cmFLX2kxOVFhcDJVVDFQeThpcm9jeFdvQ0syS19odWJJaFBRVjFZcG9USFpHZEZCd3BDNUNwaXotcjU5RkQxVVVjQQ?oc=5",
+      "published": "2024-10-10T06:00:02+00:00",
+      "summary": "2024年版「中小企業白書」 第7節 DX（デジタル・トランスフォーメーション） &nbsp;&nbsp; 中小企業庁",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "a35ba9a2f73fdd21",
+      "topic": "Google News / small business",
+      "title": "2030年問題とは？企業が抱えるリスクとDXによる解決策・導入事例 - NTTドコモビジネス",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YMHRaaEdxYW5DWTducl9pem15RGx0UnN1alA1Tng0N21WQTNCT2ZfVXUweVNfZ3VVa1BUSUVSSmFKR0Jzc3lidnM3Rm53aFcxZ0ZjbXpBUHlyMjRReEJ0WVl3?oc=5",
+      "published": "2026-01-30T12:56:24+00:00",
+      "summary": "2030年問題とは？企業が抱えるリスクとDXによる解決策・導入事例 &nbsp;&nbsp; NTTドコモビジネス",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
+    {
+      "id": "52e3bd6f42e2330e",
+      "topic": "Google News / small business",
+      "title": "中小企業の7割超「社内にIT人材いない」採用難でDX推進に壁【最新調査で判明】（THE GOLD ONLINE（ゴールドオンライン）） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wTzVjLTVjUEJiMVVmNEdKd0VVem14V0xna2VfQmlQX3FEVzlDVnViQmNKSnJ5VW5HNjktbERaeTZKVUthSmVTRHpvQWR2QnV0ZU43a3M2bmd0cG91aHczWmRjV0otR0RhbGZQWWtmV3BoT21lbmVCU0o5ODR1UzA?oc=5",
+      "published": "2025-12-22T08:00:00+00:00",
+      "summary": "中小企業の7割超「社内にIT人材いない」採用難でDX推進に壁【最新調査で判明】（THE GOLD ONLINE（ゴールドオンライン）） &nbsp;&nbsp; Yahoo!ニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-14T23:36:53.122751+00:00"
+    },
     {
       "id": "b21f5b5666fd045d",
       "topic": "Google News / AI automation",
@@ -1231,116 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
       "published": "2026-12-11T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "69bf9297d5d26a15",
-      "topic": "Google News / digital products",
-      "title": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ - 豊後大野市",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vT2NGbDdfWXVmQk1ZY3BtTUZEYW9PQnN0Tjl6N0VrMGFJTWdyZE03Tmk4ZTZ5ODg2MURveXM2NUt4Ml9fMUxaZFdxSXNEcVozcXMtZDVJT3A2dE42?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "summary": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ &nbsp;&nbsp; 豊後大野市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "d78cb00867829876",
-      "topic": "Google News / digital products",
-      "title": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81bXZSWnRlS1A5TjhSbFBCUjNiellJRVVUYWNmdF8wTDI4RW9ZN05yWGQ5eHpHcXp3cFpSRWJqYkdEN1I1Q0xsc1hEdG9SLUVTYTBCY0pnZEpTcGtJekd1MzRtZVdjQWlYdVBEdk5rWllBU3RnbnAwY1RIeDlXTDg?oc=5",
-      "published": "2026-11-16T09:31:27+00:00",
-      "summary": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売（みんなの経済新聞ネットワーク） &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "ceb4bd85a3099583",
-      "topic": "Google News / digital products",
-      "title": "ArtStation Marketplace が12月18日に終了！デジタル商品の販売は Gumroad に移行へ - CGinterest",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1POGpDdUpBSmNvVXl4WERTcEY5VlZTTURXZ0xLdHNLbkFxU2VlcEt3MEI5aFdGcnllbWEzVmx3bHF4UXVYQXkzMm15RkNfOGpmTnJDV1BBcVlWdjlqX2hjTXRaLXIzUXJKN1puN2pXYkVZQVE?oc=5",
-      "published": "2026-11-18T22:06:00+00:00",
-      "summary": "ArtStation Marketplace が12月18日に終了！デジタル商品の販売は Gumroad に移行へ &nbsp;&nbsp; CGinterest",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "a60582f43ee58e83",
-      "topic": "Google News / digital products",
-      "title": "最大8000円分お得…福井県の商品券「ふく＋（ふくたす）」最終販売スタート 先着順、県外在住者も購入可能 - 福井新聞社",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CM3djd0FFOFdReEptMk5RZWxMeng1Z1NQVEl5c0tjMDJIVkpETU4xbklmWDdJb0x5RzFpUDVWVjZNbkExanNHN0VrUW9WclJsbWpIZEVFQzFNS1haX2c?oc=5",
-      "published": "2026-11-16T01:00:00+00:00",
-      "summary": "最大8000円分お得…福井県の商品券「ふく＋（ふくたす）」最終販売スタート 先着順、県外在住者も購入可能 &nbsp;&nbsp; 福井新聞社",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "0c30b4040b325856",
-      "topic": "Google News / digital products",
-      "title": "門真市プレミアム付デジタル商品券 - 門真市",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUFRtRV9kOHVIZXNWWUliMDRqZ09CVE0tamZyRUxtX20wMDJ5eGtDMXVjd1pNWkxfY0k0bjZxRmRNdVZ6SWYyNE9RUG11WDMwTDlqeXhRbU82d0RxNjEtaHhHNVJWWW5Kb0xmbzV1M0I4ekN0MkZWR29zQQ?oc=5",
-      "published": "2026-10-26T07:00:00+00:00",
-      "summary": "門真市プレミアム付デジタル商品券 &nbsp;&nbsp; 門真市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "ae4e0587d18f84c3",
-      "topic": "Google News / digital products",
-      "title": "市制施行50周年 坂戸市プレミアム付デジタル商品券 - 坂戸市ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdUNMSm5MczZFRnZKYy02b2lkZVpYV0hhR2RNOVc4dURDMERqQWxDbkFaSjlNVFBaWmEycWNyYzZKSVlvZlBjLWxybkdCa19sOXpya2xfc2FyNFY0NkJINw?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "summary": "市制施行50周年 坂戸市プレミアム付デジタル商品券 &nbsp;&nbsp; 坂戸市ホームページ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "b0a3fbb924586e50",
-      "topic": "Google News / digital products",
-      "title": "スクラム高槻「地元のお店応援券」第8弾について - 高槻市ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQnZYQmRaYnlncmc3NEh0VW53Zzl0UEM0Y0NNdjhkbUVnajYwUy12WGVWamxfSXkxMEQ0VkV6M2gtMUY4dm5kSVdoWXU2QW5ibmZVZ29wdWR2ZWRaOGdQR2tueXlJd1FHSlE?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "summary": "スクラム高槻「地元のお店応援券」第8弾について &nbsp;&nbsp; 高槻市ホームページ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "027c313bae6964bc",
-      "topic": "Google News / digital products",
-      "title": "令和8年度品川区プレミアム付デジタル商品券｜品川区公式ウェブサイト - www.city.shinagawa.tokyo.jp",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01MWZNZTA4UDVqU2piaThoZDFDTE9VQUZpeTRCSG50YktmSVBxUVdTSW40UlFkeDZkTlVUeXRoNUNwU2JpOFl6bWtRTlkyNmtlU1VvSlhtcHNCY2lDT0ZWRHVoMVNYSVNXcG55N0lOekVqcVNsMlM1elZR?oc=5",
-      "published": "2026-10-22T04:47:20+00:00",
-      "summary": "令和8年度品川区プレミアム付デジタル商品券｜品川区公式ウェブサイト &nbsp;&nbsp; www.city.shinagawa.tokyo.jp",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "a1adfe823df9bc5f",
-      "topic": "Google News / digital products",
-      "title": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- - 飯能市",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkNTX3I3TUE0c0duM1ltQlJudTlzTEdkWFNKWGlzQV81SENCSlNDcU00OUFRZmIxa1lXaFhBVHF6OTdQcHZ4Tk1YbDNyaVo1Z2VhaUxtWEJmLWJ3VDBYN2pJUEgzWWRsUjhETXZPX3FUaDdkQWJFY0JaUFZpQjBHLUUxZExwOG5XdXRBZVQ1UGQ?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- &nbsp;&nbsp; 飯能市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "d5f61e22bc64b917",
-      "topic": "Google News / digital products",
-      "title": "新潟市デジタル商品券の発行について - 新潟市",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94aVdRazU1UjVrbDJlZEFsZk1RUDR4YWF0Szg2SHNSV3dPa0JJbjdnM3NMXzJtYjZaTTAtaWFMRnVXZHhmZ3BuemFSdDRKbUUteWliSTJ3dE1UMW5lV1MyYnMtR2FNU3JkU0E?oc=5",
-      "published": "2026-09-15T07:00:00+00:00",
-      "summary": "新潟市デジタル商品券の発行について &nbsp;&nbsp; 新潟市",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:13:08.067310+00:00"
