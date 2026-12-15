@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-14T23:36:53.122751+00:00",
+  "generated_at": "2026-12-15T23:32:27.943121+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,160 @@
     }
   ],
   "items": [
+    {
+      "id": "d3a9677fce06c1dc",
+      "topic": "Google News / AI automation",
+      "title": "アイスタンダードが現場起点のAI導入・業務自動化支援サービス「TEMA SHIFT」を提供開始 - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmNPQ1dwWjhaOFV1Nk9jaUZReXloSkkxRVJ5d1EtdnN6N0Q4UENiNS1vR2hXNnNMaHZDSmhtSGpncHhUckhhRVM5Sm94NmZzNnBxZTFXblY1eEY5dzluZmpSR3RfVkJxLTFGYnJYbmFGcGp2OVZpdXpHOXpESGVIS3ByV2VsUdIBiwFBVV95cUxQVDZsNXV4MXpQZVFIZHM0dUlmX3V6NzJTUHVkLXdvVkNGcWlLQ2tOU1RIa0tyZXNfaFZSNWZWSGp1MWZGT1BqTUdNWEJxejN1VU9Famg4YUxnTnJaTnNtNkM2aFctUUdld2oxQlNVSHNKOTFiM0RkRnVDUVNwOUxMOG83cy1fVVQ4aGE0?oc=5",
+      "published": "2026-12-15T03:13:00+00:00",
+      "summary": "アイスタンダードが現場起点のAI導入・業務自動化支援サービス「TEMA SHIFT」を提供開始 &nbsp;&nbsp; ｄメニューニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "8d1e7533909aa1ca",
+      "topic": "Google News / AI automation",
+      "title": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 - イザ！",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RRkpVVlQtc21yQW1LWkVvZ0VEeVhPVGpkeDRJc1h6X2MxWmtCdEUtZ2tpby02VXJJREhXYXhRdWpPblYxNGlhaVVOQXFEcGV3SEUxcnYyQW5WZldjRDJjNnREVFp2eDF1ZEFaOG1kMnVhOExWa2tjX013?oc=5",
+      "published": "2026-12-15T02:35:54+00:00",
+      "summary": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 &nbsp;&nbsp; イザ！",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "6f5308c08fa79af5",
+      "topic": "Google News / AI automation",
+      "title": "セールスフォースとグーグル、AI連携拡大 業務自動化を支援 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nU0hlU2ZYaU1YR01pMUdQOHF6SEt4c0RjZzFtSHozTmdGSmprcGtuV1V2eEZfblh3U0FyaUpXNTlmNHZyWW9uVTA3SVVVV1BsYWpTMjcwbURZblB2VVhKNW50TGhhSHJ6NndOa2M4S1pLUXN3TlNSeGJ30gGOAUFVX3lxTFBpMVRGcDk3ZUJyZDdIVHZoNHV1ZEhlVWI5aG1DeDF5d1R0aWhYWE1qSWwxZjdWM1ZlOUFQNUt2MlAwVlY0QzNaZTB3Q0ZKeWthbjFNdDlOSEp0QS1BTFlfX2d5UzRHTGlEdTduYkVzNHMtR2hwdTQwczBhUGVYdzBuVU54b3llVEFJX1lNcGc?oc=5",
+      "published": "2026-12-15T00:47:00+00:00",
+      "summary": "セールスフォースとグーグル、AI連携拡大 業務自動化を支援 &nbsp;&nbsp; Chosunbiz",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "3562f1d8e9d7fe78",
+      "topic": "Google News / AI automation",
+      "title": "「IBM Bobセミナー」開講！AIに指示するだけの開発・業務自動化を2日間で実践習得 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRWI3LXdjWEtqYlRIVDFReDdlVmR1NW5wM0M4LXp5amtpQzNLTEdtOG9Zak5aSU5pYXQ2ejVOUTQ4RlhxNkhhRFd2NUczMmVpQkpocTZ5ZDNadDJobUpqSldfRHlvYk5hOWc?oc=5",
+      "published": "2026-12-14T00:00:01+00:00",
+      "summary": "「IBM Bobセミナー」開講！AIに指示するだけの開発・業務自動化を2日間で実践習得 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "baf1684968e94fb6",
+      "topic": "Google News / AI automation",
+      "title": "マルチエージェントAIプラットフォーム市場、2035年までに1,293億8,000万米ドルに拡大予測｜生成AI・自律型 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UNENtdTZkTU5tek5aV2VscHVzUmtmRGFfTjdCbWEyYTZWekZqa3R2c3o5SHhkWjhxbHlJWmZUUDRWVWRzN1RnRGRMVU9wVEdOdGpBcDlPcmFXMnZJSjNsUXU0Um1XNnY1OWlzS1BLdE9tekk?oc=5",
+      "published": "2026-12-15T00:15:15+00:00",
+      "summary": "マルチエージェントAIプラットフォーム市場、2035年までに1,293億8,000万米ドルに拡大予測｜生成AI・自律型 &nbsp;&nbsp; ニコニコニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "69bf9297d5d26a15",
+      "topic": "Google News / digital products",
+      "title": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ - 豊後大野市",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vT2NGbDdfWXVmQk1ZY3BtTUZEYW9PQnN0Tjl6N0VrMGFJTWdyZE03Tmk4ZTZ5ODg2MURveXM2NUt4Ml9fMUxaZFdxSXNEcVozcXMtZDVJT3A2dE42?oc=5",
+      "published": "2026-11-12T08:00:00+00:00",
+      "summary": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ &nbsp;&nbsp; 豊後大野市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "a1adfe823df9bc5f",
+      "topic": "Google News / digital products",
+      "title": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- - 飯能市",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWkNTX3I3TUE0c0duM1ltQlJudTlzTEdkWFNKWGlzQV81SENCSlNDcU00OUFRZmIxa1lXaFhBVHF6OTdQcHZ4Tk1YbDNyaVo1Z2VhaUxtWEJmLWJ3VDBYN2pJUEgzWWRsUjhETXZPX3FUaDdkQWJFY0JaUFZpQjBHLUUxZExwOG5XdXRBZVQ1UGQ?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "飯能市プレミアム付デジタル商品券事業について／飯能市-Hanno City- &nbsp;&nbsp; 飯能市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "b0a3fbb924586e50",
+      "topic": "Google News / digital products",
+      "title": "スクラム高槻「地元のお店応援券」第8弾について - 高槻市ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQnZYQmRaYnlncmc3NEh0VW53Zzl0UEM0Y0NNdjhkbUVnajYwUy12WGVWamxfSXkxMEQ0VkV6M2gtMUY4dm5kSVdoWXU2QW5ibmZVZ29wdWR2ZWRaOGdQR2tueXlJd1FHSlE?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "スクラム高槻「地元のお店応援券」第8弾について &nbsp;&nbsp; 高槻市ホームページ",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "0c30b4040b325856",
+      "topic": "Google News / digital products",
+      "title": "門真市プレミアム付デジタル商品券 - 門真市",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUFRtRV9kOHVIZXNWWUliMDRqZ09CVE0tamZyRUxtX20wMDJ5eGtDMXVjd1pNWkxfY0k0bjZxRmRNdVZ6SWYyNE9RUG11WDMwTDlqeXhRbU82d0RxNjEtaHhHNVJWWW5Kb0xmbzV1M0I4ekN0MkZWR29zQQ?oc=5",
+      "published": "2026-10-26T07:00:00+00:00",
+      "summary": "門真市プレミアム付デジタル商品券 &nbsp;&nbsp; 門真市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "d5f61e22bc64b917",
+      "topic": "Google News / digital products",
+      "title": "新潟市デジタル商品券の発行について - 新潟市",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94aVdRazU1UjVrbDJlZEFsZk1RUDR4YWF0Szg2SHNSV3dPa0JJbjdnM3NMXzJtYjZaTTAtaWFMRnVXZHhmZ3BuemFSdDRKbUUteWliSTJ3dE1UMW5lV1MyYnMtR2FNU3JkU0E?oc=5",
+      "published": "2026-09-15T07:00:00+00:00",
+      "summary": "新潟市デジタル商品券の発行について &nbsp;&nbsp; 新潟市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "ae4e0587d18f84c3",
+      "topic": "Google News / digital products",
+      "title": "市制施行50周年 坂戸市プレミアム付デジタル商品券 - 坂戸市ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdUNMSm5MczZFRnZKYy02b2lkZVpYV0hhR2RNOVc4dURDMERqQWxDbkFaSjlNVFBaWmEycWNyYzZKSVlvZlBjLWxybkdCa19sOXpya2xfc2FyNFY0NkJINw?oc=5",
+      "published": "2026-11-09T08:00:00+00:00",
+      "summary": "市制施行50周年 坂戸市プレミアム付デジタル商品券 &nbsp;&nbsp; 坂戸市ホームページ",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "451620cc71d17926",
+      "topic": "Google News / small business",
+      "title": "PCからクラウドまで一貫支援、レノボが中堅／中小企業のDXを後押し：製造マネジメントニュース - MONOist",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTlFWSU5QLUpydGItQzk2QWQwZlBoVnA4VUNtWHZKQ2xSQkx1RU9XYzAtSmJDMmxyX2psTEd3bUU5SlQxT1lHYWVHS1VqRXRWMTQxVGxTZm5icERQZ3k4aXQyZUlZa1h3TDk5VXIyYw?oc=5",
+      "published": "2026-12-11T06:00:00+00:00",
+      "summary": "PCからクラウドまで一貫支援、レノボが中堅／中小企業のDXを後押し：製造マネジメントニュース &nbsp;&nbsp; MONOist",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "218db68f932d48a7",
+      "topic": "Google News / creator economy",
+      "title": "完全解説：X「Original Content Rewards Program」｜参加条件・収益対象インプレッション・オリジナルコンテンツの基準を整理 - note",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IMU5UZ1RGNHpRTHVWYzYxSU5kZExSVnFVSGJyNDBMaENLUklLdklSU2p4aUIwY3hrRHZucFVRRWVPcWtoc21kMEZ5U2g1TUxnc2tN?oc=5",
+      "published": "2026-08-08T07:00:00+00:00",
+      "summary": "完全解説：X「Original Content Rewards Program」｜参加条件・収益対象インプレッション・オリジナルコンテンツの基準を整理 &nbsp;&nbsp; note",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
+    {
+      "id": "f7f171f3593bedf7",
+      "topic": "Google News / creator economy",
+      "title": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUzd3elk2VWRUV3FlZmd1a0VFaGJybXdjVTNuNjhLRjlfQkt1VUZvWjQ5LU9aaE5RZ1lJV3hsMGdVLWRhd1NJU2l0RVlHTllKVzJ4dlN5b2pLOW01R0EyZVhXbnBjNnNCbUE?oc=5",
+      "published": "2026-11-02T08:00:00+00:00",
+      "summary": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-15T23:32:27.943121+00:00"
+    },
     {
       "id": "c0e18b656b29d866",
       "topic": "Google News / AI automation",
@@ -1190,160 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-18T22:50:11.303287+00:00"
-    },
-    {
-      "id": "a2375b6d3fa89839",
-      "topic": "Google News / small business",
-      "title": "DX事業のさらなる価値創出に向けて「BluStellar」をグループ会社へ展開 - NEC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZzItUmhBX3phXzR6ZjdORllpazR0d0JLWWktTmtDOWh4X2tZZ3o0UndBRnEyYjJPT0JQVU9zeGFkbEVDUG5TQVdMbTY4VjdUd2E5bEpCUkxDZERvQ0E?oc=5",
-      "published": "2026-04-01T07:00:00+00:00",
-      "summary": "DX事業のさらなる価値創出に向けて「BluStellar」をグループ会社へ展開 &nbsp;&nbsp; NEC",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:50:11.303287+00:00"
-    },
-    {
-      "id": "3ab6ef4b89b4576f",
-      "topic": "Google News / AI automation",
-      "title": "AIに任せない意思決定の重要性、一流CIOが明かす「業務自動化の落とし穴」 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DbGp2REdpRXpKSmdSNmpXOWltVGJNR1loanM5RGphdUxpYlpmVFZueFA0N3pWeHJBNnJMZmQtSWZHd0ltb2NCeG1JZGxkMDlJWW5Vci1TZS1kdmZyTDVkTkFZTlhOZ0lfQ29JU2JWMFFUeTFSZC1XcmIwVDkzVDA?oc=5",
-      "published": "2026-11-16T05:00:00+00:00",
-      "summary": "AIに任せない意思決定の重要性、一流CIOが明かす「業務自動化の落とし穴」 &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "661200377cd03010",
-      "topic": "Google News / AI automation",
-      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - ログミーFinance",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TmZrVVQ0MGZ6eDZwTFhvb3VnMXFBV1VPQUw5aU9kRXYtM3VvUGJRRGlmcFRzM1ZWeG1qOThzT3VRc1BvOXFnRllHZjlKNVBuY3c?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; ログミーFinance",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "f854fd3303fe9b82",
-      "topic": "Google News / AI automation",
-      "title": "NEC、業務自動化AIを販売 8月からマイクロソフト通じ - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jemNNZVpVQVFWcnJ2eU84VDVSM19wZ0ZFaE5KOTMwZ0gwY1NKOTIyZjBvZDdDQ2R4bk1kV3UzU1l6UzJuaGFjZEx6ZG5CSjBjcmVoRnJBXzUzX2pnYTlyUHdlZV9aMXNXV3BLbA?oc=5",
-      "published": "2026-08-18T07:00:00+00:00",
-      "summary": "NEC、業務自動化AIを販売 8月からマイクロソフト通じ &nbsp;&nbsp; 日本経済新聞",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "e309a374c97ca59c",
-      "topic": "Google News / AI automation",
-      "title": "生成AI 業務変革カオスマップを公開！～実務を再定義する「自律・自動化・専門特化」、200製品以上の最新ソリューションを集約～ - AIsmiley",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR0RBalpBQ1lwLXJkLUh6V09IQzRXeHMtTDN3VmVDc05TWjdSYlFfSmhaQXo3TkU1Z0Z0RlZiTTUxcDhRaF9rS3RENUNKcWkyZlNZQXFac2ZFejRhaXJuWmtZaU1mODBFNnNBUGk4N0t0ZkdoblRLQXVpcFhKMFV4X1YwOA?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "summary": "生成AI 業務変革カオスマップを公開！～実務を再定義する「自律・自動化・専門特化」、200製品以上の最新ソリューションを集約～ &nbsp;&nbsp; AIsmiley",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "98121c9c291555e3",
-      "topic": "Google News / AI automation",
-      "title": "自治体DXの現場で高まるAI活用ニーズを確認 - アットプレス",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qSktlLWF1WVRnSGp0UnR4V0RWeEROMkUtSWE4b2hJRTNYTUlXMUhsT3diLXctbUl4ZWRwMDRTMVJsRTUzT1daa1BJQ0twdw?oc=5",
-      "published": "2026-11-16T06:40:00+00:00",
-      "summary": "自治体DXの現場で高まるAI活用ニーズを確認 &nbsp;&nbsp; アットプレス",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "93f08fb168959120",
-      "topic": "Google News / AI automation",
-      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - みんかぶ",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAyX2JlZzVmRGY0dnRoMkJHM2RzdTlKTlM4QU5QbmdPSzF3eW1OdFBXa3AyeU4wY180VXViQlpBcXAwQlBTd0E?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; みんかぶ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "47fe54c397e39043",
-      "topic": "Google News / AI automation",
-      "title": "第1回AI・業務自動化展を取材。RPA製品、OCR機能、チャットボットなどの最先端に迫る。 - ウイングアーク１ｓｔ",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53TUN4bW9ubkNSdld1MjBLZjdMRDl4ZTJpVnBwX0V5TGw1Wm1zOElQYkZaNDFBNHdGUkh4MkxuMzlTWmFRdGo5TXlKc0tDV3JzanNfT2I2a3Y0Rkg1aWtwSC1oRVZnMzRPQkJSUTRRdw?oc=5",
-      "published": "2026-07-17T07:00:00+00:00",
-      "summary": "第1回AI・業務自動化展を取材。RPA製品、OCR機能、チャットボットなどの最先端に迫る。 &nbsp;&nbsp; ウイングアーク１ｓｔ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "56da8a41e63fd792",
-      "topic": "Google News / AI automation",
-      "title": "NEC、Microsoft Marketplaceで業務自動化AIエージェント「NEC cotomi Agent」を販売開始 (2026年8月18日): プレスリリース - NEC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMVJMeEE0dHU3Rm0wMDJzamxsVm8yYkVPV0UyNzFySURZQ1V2WXZaTzVfTHF3UHV5Vkprenhfa0RRNHFvSTBOeVlLYW9jaHBJeVNSV2puMUxHUF9XaGc?oc=5",
-      "published": "2026-08-18T07:00:00+00:00",
-      "summary": "NEC、Microsoft Marketplaceで業務自動化AIエージェント「NEC cotomi Agent」を販売開始 (2026年8月18日): プレスリリース &nbsp;&nbsp; NEC",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "caa367fb11e3c5f0",
-      "topic": "Google News / AI automation",
-      "title": "【オンライン】AI・業務自動化・RPA 2026 冬 チャットGPTの衝撃、DXのドライバーとなる インテリジェント・オートメーションの実現 - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qQ3V0a3dmTk5MX25KUDd5OEp6aFd0S0xTdVhIR3FUSkhqMUdmZ0lubjVBNndJeWJNdlkxTmtDYUl4OGxKZlZOVnBONHQ?oc=5",
-      "published": "2026-02-05T08:00:00+00:00",
-      "summary": "【オンライン】AI・業務自動化・RPA 2026 冬 チャットGPTの衝撃、DXのドライバーとなる インテリジェント・オートメーションの実現 &nbsp;&nbsp; ビジネス+IT",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "d49186fdc1cee1d3",
-      "topic": "Google News / AI automation",
-      "title": "12/10開催 非エンジニアのための業務自動化入門 ～AI×プリザンター×RPAを使いこなす～ - 公立大学法人 岩手県立大学",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSSi00QkQzdzVsQnF6SGtLN3M0cl9lbU5YSGpsRlFzY1h3SEN2QlgtNDhzLVhORFhKcDFldjNmdDhCV1hzakVQN1BRc2hQeE9Fd0toSDhMVVBSdGpWeEVFMm9ydk1zRjdkbFBJ?oc=5",
-      "published": "2026-09-01T07:00:00+00:00",
-      "summary": "12/10開催 非エンジニアのための業務自動化入門 ～AI×プリザンター×RPAを使いこなす～ &nbsp;&nbsp; 公立大学法人 岩手県立大学",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "b0d1f519667c799d",
-      "topic": "Google News / AI automation",
-      "title": "日経クロステックNEXT 東京 2026「AIによるバックオフィス自動化ツール続々、ユーザーの受け入れ準備が急務に」 - 日経BPイベント＆セミナー",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRdlhxVlhJQVl6WnpkQmJLdjlJNXV3am1NSnBBekxDWV9Jc0tJRmxjOUt5UFduaF9QOUJJZzVnTGg1eHVNUWprcUIweFdQVEZrZmdSc01YSW1rNThkenh6ZlEwa3dlYnlw?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
-      "summary": "日経クロステックNEXT 東京 2026「AIによるバックオフィス自動化ツール続々、ユーザーの受け入れ準備が急務に」 &nbsp;&nbsp; 日経BPイベント＆セミナー",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "b2633882a4b7b236",
-      "topic": "Google News / AI automation",
-      "title": "n8n活用事例20選｜部門別の業務自動化ワークフローを紹介 - AI新聞 - 株式会社エクサウィザーズ",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93aVh2SWFDcnFkdUVHSGtEQXBNMUdPQmxLZ1lFMHlwRjk4ZEJ0U18wNmZwQ0UyOFFVWm5ybGFOWG5IeXAwMWNkWTBOX1dRSXVSWkZaVTJPY2RhTzNuTFFZR21n?oc=5",
-      "published": "2026-07-31T07:00:00+00:00",
-      "summary": "n8n活用事例20選｜部門別の業務自動化ワークフローを紹介 - AI新聞 &nbsp;&nbsp; 株式会社エクサウィザーズ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
-    },
-    {
-      "id": "9560cfb9c18871f7",
-      "topic": "Google News / digital products",
-      "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:13:08.067310+00:00"
     }
   ]
 }
