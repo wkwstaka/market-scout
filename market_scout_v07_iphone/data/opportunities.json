@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-15T23:32:27.943121+00:00",
+  "collected_at": "2026-12-16T22:47:36.377906+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -25,8 +25,8 @@
   ],
   "counts": {
     "total": 120,
-    "matched": 27,
-    "excluded": 91,
+    "matched": 25,
+    "excluded": 93,
     "duplicates": 2
   },
   "top_five": [
@@ -178,6 +178,85 @@
       ]
     },
     {
+      "id": "automation",
+      "name": "バックオフィスの業務自動化",
+      "research_priority": 2,
+      "evidence": [
+        {
+          "title": "NEC、Microsoft Marketplaceで業務自動化AIエージェント「NEC cotomi Agent」を販売開始 (2026年8月18日): プレスリリース - NEC",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMVJMeEE0dHU3Rm0wMDJzamxsVm8yYkVPV0UyNzFySURZQ1V2WXZaTzVfTHF3UHV5Vkprenhfa0RRNHFvSTBOeVlLYW9jaHBJeVNSV2puMUxHUF9XaGc?oc=5",
+          "published": "2026-08-18T07:00:00+00:00",
+          "relevance": [
+            "業務自動化",
+            "販売"
+          ],
+          "score": 2,
+          "reason": "導入事例・提供・制度変更への言及"
+        },
+        {
+          "title": "NEC、業務自動化AIを販売 8月からマイクロソフト通じ - 日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jemNNZVpVQVFWcnJ2eU84VDVSM19wZ0ZFaE5KOTMwZ0gwY1NKOTIyZjBvZDdDQ2R4bk1kV3UzU1l6UzJuaGFjZEx6ZG5CSjBjcmVoRnJBXzUzX2pnYTlyUHdlZV9aMXNXV3BLbA?oc=5",
+          "published": "2026-08-18T07:00:00+00:00",
+          "relevance": [
+            "業務自動化",
+            "販売"
+          ],
+          "score": 1,
+          "reason": "関連する見出し"
+        },
+        {
+          "title": "アイスタンダードが現場起点のAI導入・業務自動化支援サービス「TEMA SHIFT」を提供開始 - ｄメニューニュース",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmNPQ1dwWjhaOFV1Nk9jaUZReXloSkkxRVJ5d1EtdnN6N0Q4UENiNS1vR2hXNnNMaHZDSmhtSGpncHhUckhhRVM5Sm94NmZzNnBxZTFXblY1eEY5dzluZmpSR3RfVkJxLTFGYnJYbmFGcGp2OVZpdXpHOXpESGVIS3ByV2VsUdIBiwFBVV95cUxQVDZsNXV4MXpQZVFIZHM0dUlmX3V6NzJTUHVkLXdvVkNGcWlLQ2tOU1RIa0tyZXNfaFZSNWZWSGp1MWZGT1BqTUdNWEJxejN1VU9Famg4YUxnTnJaTnNtNkM2aFctUUdld2oxQlNVSHNKOTFiM0RkRnVDUVNwOUxMOG83cy1fVVQ4aGE0?oc=5",
+          "published": "2026-12-15T03:13:00+00:00",
+          "relevance": [
+            "業務自動化",
+            "導入"
+          ],
+          "score": 1,
+          "reason": "関連する見出し"
+        }
+      ],
+      "opportunity_score": null,
+      "dimensions": [
+        {
+          "name": "需要",
+          "max_points": 30,
+          "points": null,
+          "needed": "対象顧客への聞き取りと有償申込"
+        },
+        {
+          "name": "収益性",
+          "max_points": 25,
+          "points": null,
+          "needed": "提示価格と提供にかかる原価・工数"
+        },
+        {
+          "name": "自動化適性",
+          "max_points": 20,
+          "points": null,
+          "needed": "対象作業の再現性・例外・手動確認の工数"
+        },
+        {
+          "name": "初期費用",
+          "max_points": 15,
+          "points": null,
+          "needed": "試作と導入に必要な費用・時間"
+        },
+        {
+          "name": "継続性",
+          "max_points": 10,
+          "points": null,
+          "needed": "利用頻度と再購入・継続利用の記録"
+        }
+      ],
+      "experiment": [
+        "1–2日目：バックオフィス担当者に現状の作業、頻度、代替手段を聞く。",
+        "3–4日目：手作業1件を自動化する試作を下書きし、試作時間と提供原価を見積もる。",
+        "5–6日目：承認後、聞き取り協力者に試案と仮価格を提示し、回答と有償申込数を記録する。",
+        "7日目：提示人数、回答、申込、実費、作業時間を集計し、継続判断を記録する。"
+      ]
+    },
+    {
       "id": "creators",
       "name": "クリエイターの収益導線の見直し",
       "research_priority": 2,
@@ -252,63 +331,6 @@
       "experiment": [
         "1–2日目：動画やSNSの制作者に現状の作業、頻度、代替手段を聞く。",
         "3–4日目：既存の収益導線を見直す診断シートを下書きし、試作時間と提供原価を見積もる。",
-        "5–6日目：承認後、聞き取り協力者に試案と仮価格を提示し、回答と有償申込数を記録する。",
-        "7日目：提示人数、回答、申込、実費、作業時間を集計し、継続判断を記録する。"
-      ]
-    },
-    {
-      "id": "automation",
-      "name": "バックオフィスの業務自動化",
-      "research_priority": 1,
-      "evidence": [
-        {
-          "title": "アイスタンダードが現場起点のAI導入・業務自動化支援サービス「TEMA SHIFT」を提供開始 - ｄメニューニュース",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmNPQ1dwWjhaOFV1Nk9jaUZReXloSkkxRVJ5d1EtdnN6N0Q4UENiNS1vR2hXNnNMaHZDSmhtSGpncHhUckhhRVM5Sm94NmZzNnBxZTFXblY1eEY5dzluZmpSR3RfVkJxLTFGYnJYbmFGcGp2OVZpdXpHOXpESGVIS3ByV2VsUdIBiwFBVV95cUxQVDZsNXV4MXpQZVFIZHM0dUlmX3V6NzJTUHVkLXdvVkNGcWlLQ2tOU1RIa0tyZXNfaFZSNWZWSGp1MWZGT1BqTUdNWEJxejN1VU9Famg4YUxnTnJaTnNtNkM2aFctUUdld2oxQlNVSHNKOTFiM0RkRnVDUVNwOUxMOG83cy1fVVQ4aGE0?oc=5",
-          "published": "2026-12-15T03:13:00+00:00",
-          "relevance": [
-            "業務自動化",
-            "導入"
-          ],
-          "score": 1,
-          "reason": "関連する見出し"
-        }
-      ],
-      "opportunity_score": null,
-      "dimensions": [
-        {
-          "name": "需要",
-          "max_points": 30,
-          "points": null,
-          "needed": "対象顧客への聞き取りと有償申込"
-        },
-        {
-          "name": "収益性",
-          "max_points": 25,
-          "points": null,
-          "needed": "提示価格と提供にかかる原価・工数"
-        },
-        {
-          "name": "自動化適性",
-          "max_points": 20,
-          "points": null,
-          "needed": "対象作業の再現性・例外・手動確認の工数"
-        },
-        {
-          "name": "初期費用",
-          "max_points": 15,
-          "points": null,
-          "needed": "試作と導入に必要な費用・時間"
-        },
-        {
-          "name": "継続性",
-          "max_points": 10,
-          "points": null,
-          "needed": "利用頻度と再購入・継続利用の記録"
-        }
-      ],
-      "experiment": [
-        "1–2日目：バックオフィス担当者に現状の作業、頻度、代替手段を聞く。",
-        "3–4日目：手作業1件を自動化する試作を下書きし、試作時間と提供原価を見積もる。",
         "5–6日目：承認後、聞き取り協力者に試案と仮価格を提示し、回答と有償申込数を記録する。",
         "7日目：提示人数、回答、申込、実費、作業時間を集計し、継続判断を記録する。"
       ]

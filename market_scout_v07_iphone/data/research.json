@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-15T23:32:27.943121+00:00",
+  "generated_at": "2026-12-16T22:47:36.377906+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,83 @@
     }
   ],
   "items": [
+    {
+      "id": "3013625d4ed966e2",
+      "topic": "Google News / AI automation",
+      "title": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83dXJzUFFUU2JzR2ZVeEUwVWc4ME9RY2JRdEJzVW1LMGdQUDFaaS1rTmlmem5UY241ZFJZd0RvTmtuMUljWWRFUGx1dEs3RWFUb2Q4ZUZYZ0RNTUx2SElGVzZCQVBnSDJn?oc=5",
+      "published": "2026-12-15T11:18:32+00:00",
+      "summary": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 &nbsp;&nbsp; ニコニコニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "86d357503d0d2a04",
+      "topic": "Google News / AI automation",
+      "title": "クラウドBOT、ワークフロー機能「Flow」を正式提供。RPA・API連携・AIを統合した業務自動化プラットフォームへ - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pbDR1ZXhjQW9hWlQ4dTNrTlNoNW95VjRuRjgycVdnb243R1lwT19aNHRTM3VqUEVQMlU2Qm5lN2ZZal8zSUJmZlNrYmdvUlFvX01wVXhJQzZUamJaS3ZuU2NsMEtVamJZelFMVzBOZzc1cjg?oc=5",
+      "published": "2026-12-16T17:10:00+00:00",
+      "summary": "クラウドBOT、ワークフロー機能「Flow」を正式提供。RPA・API連携・AIを統合した業務自動化プラットフォームへ &nbsp;&nbsp; Excite エキサイト",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "661200377cd03010",
+      "topic": "Google News / AI automation",
+      "title": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み - ログミーFinance",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TmZrVVQ0MGZ6eDZwTFhvb3VnMXFBV1VPQUw5aU9kRXYtM3VvUGJRRGlmcFRzM1ZWeG1qOThzT3VRc1BvOXFnRllHZjlKNVBuY3c?oc=5",
+      "published": "2026-11-05T08:00:00+00:00",
+      "summary": "Allganize Holdings上場会見、AI業務自動化を日米韓で展開 SaaSとオンプレミスの同時提供が強み &nbsp;&nbsp; ログミーFinance",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "f854fd3303fe9b82",
+      "topic": "Google News / AI automation",
+      "title": "NEC、業務自動化AIを販売 8月からマイクロソフト通じ - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jemNNZVpVQVFWcnJ2eU84VDVSM19wZ0ZFaE5KOTMwZ0gwY1NKOTIyZjBvZDdDQ2R4bk1kV3UzU1l6UzJuaGFjZEx6ZG5CSjBjcmVoRnJBXzUzX2pnYTlyUHdlZV9aMXNXV3BLbA?oc=5",
+      "published": "2026-08-18T07:00:00+00:00",
+      "summary": "NEC、業務自動化AIを販売 8月からマイクロソフト通じ &nbsp;&nbsp; 日本経済新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "56da8a41e63fd792",
+      "topic": "Google News / AI automation",
+      "title": "NEC、Microsoft Marketplaceで業務自動化AIエージェント「NEC cotomi Agent」を販売開始 (2026年8月18日): プレスリリース - NEC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NMVJMeEE0dHU3Rm0wMDJzamxsVm8yYkVPV0UyNzFySURZQ1V2WXZaTzVfTHF3UHV5Vkprenhfa0RRNHFvSTBOeVlLYW9jaHBJeVNSV2puMUxHUF9XaGc?oc=5",
+      "published": "2026-08-18T07:00:00+00:00",
+      "summary": "NEC、Microsoft Marketplaceで業務自動化AIエージェント「NEC cotomi Agent」を販売開始 (2026年8月18日): プレスリリース &nbsp;&nbsp; NEC",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "9560cfb9c18871f7",
+      "topic": "Google News / digital products",
+      "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
+    {
+      "id": "2e6fc28d8463c2f8",
+      "topic": "Google News / small business",
+      "title": "令和４年度北九州市内中小製造業におけるDX人材需要調査レポートの公開について - 北九州学術研究都市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84M1JMamVDV25oaWdfS09OM3E5bUZQeXA4RURxVlhiSi1FZTdNNEVTX2JpRUJfSXMxbk9SRGVEMGdKemR1dzI1M01DQlNiZVk2MUdaRHFidFh6dl8tOW1WSHVkeF84TjY5OXdZaG5R?oc=5",
+      "published": "2023-05-09T07:00:00+00:00",
+      "summary": "令和４年度北九州市内中小製造業におけるDX人材需要調査レポートの公開について &nbsp;&nbsp; 北九州学術研究都市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-16T22:47:36.377906+00:00"
+    },
     {
       "id": "d3a9677fce06c1dc",
       "topic": "Google News / AI automation",
@@ -83,10 +160,10 @@
     {
       "id": "69bf9297d5d26a15",
       "topic": "Google News / digital products",
-      "title": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ - 豊後大野市",
+      "title": "豊後大野市プレミアム付デジタル商品券の２次販売実施中！ - 豊後大野市",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vT2NGbDdfWXVmQk1ZY3BtTUZEYW9PQnN0Tjl6N0VrMGFJTWdyZE03Tmk4ZTZ5ODg2MURveXM2NUt4Ml9fMUxaZFdxSXNEcVozcXMtZDVJT3A2dE42?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "summary": "豊後大野市プレミアム付デジタル商品券の２次販売を行います！ &nbsp;&nbsp; 豊後大野市",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "豊後大野市プレミアム付デジタル商品券の２次販売実施中！ &nbsp;&nbsp; 豊後大野市",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-12-15T23:32:27.943121+00:00"
@@ -536,7 +613,7 @@
       "topic": "Google News / AI automation",
       "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iYTBRZEZwSXVrM3ZDWjF1SThlbEphWUpUWkF0alRDU0xPMUxYYjVYcHlOblJweEdwOUlWeXgzbF9IM1BubzBFNWV0Vm44dm15U3F4YnV2NDlyRE9pT1lXMkhRdHlNU19NSXc?oc=5",
-      "published": "2026-12-07T01:00:02+00:00",
+      "published": "2026-12-07T08:00:00+00:00",
       "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 &nbsp;&nbsp; PR TIMES",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1267,83 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "d61a6005012a65e1",
-      "topic": "Google News / creator economy",
-      "title": "SNSでニュースを知る時代、 ニュース系クリエイター が収益化に苦戦する理由 - DIGIDAY［日本版］",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObFpLNDlka2E1LVUwOWpfLWlpajQ5NkFHamdfOVJmOE9iaHFQUGVUU2dWYmo4cXk5TGdUM1NqUjRTSVpLODVRMEx0dWxsU0Y4M1ZFVUc2MzBqdjkwc2ZGRDRMRTZKdWVrNlpsUk92SmxiVjdOVmVqN190UzFQNWZ1Q1JfbEVkRk5RMFN2V1RxNFNYMGJCcVlmZ1g0VExNaUY1endmLThpcF9oQjA0eVhvSnk4ZlBjUzFURzgya0xR?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "summary": "SNSでニュースを知る時代、 ニュース系クリエイター が収益化に苦戦する理由 &nbsp;&nbsp; DIGIDAY［日本版］",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "c73954ee1d8f80b3",
-      "topic": "Google News / creator economy",
-      "title": "SNSでニュースを知る時代、 ニュース系クリエイター が収益化に苦戦する理由 (DIGIDAY［日本版］) - NewsPicks",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BOXRxSHEtQWREU0U0ZHQ0S21XVmVVcUNDODRqUlRPTE9vUXZjcVo2QVNGUDFXVnExc01QMWFGNThrdDg0N1BLaVpfQ2VUYTFSNGN5cG9aSnZUTWJxUVBtYVlpcXBURGc?oc=5",
-      "published": "2026-11-10T00:00:54+00:00",
-      "summary": "SNSでニュースを知る時代、 ニュース系クリエイター が収益化に苦戦する理由 (DIGIDAY［日本版］) &nbsp;&nbsp; NewsPicks",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "3bd9e94e9c12f72e",
-      "topic": "Google News / creator economy",
-      "title": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xd3dKVnVybjZIMXBwM0JDWlB6MmRCVEtnaEVOUExNajFJdGt4dFNzMk1rRFJoc0llZEIyQk9VeWVLRVJpbklES2FlTmFRSE43WC1Qdm9qb0N6N1J0d25kYUpDWWgyR01WMHE1Uk01b2l3WlJUdTdMc1hjVTlEX00?oc=5",
-      "published": "2026-08-09T07:00:00+00:00",
-      "summary": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "68cc9a22b1016b1b",
-      "topic": "Google News / creator economy",
-      "title": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 - 愛媛新聞",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWFhFVlVWODR1WXNnX2xvUW9uU2pzTW9sVk43cHpFeFBrZlg0TC1qRnlIZVh0eFJ5QVBFbnpJejNDdlAtVEVlN1FtRDdWaDhmRFRuQnZtVm1sbXht?oc=5",
-      "published": "2026-11-02T08:00:00+00:00",
-      "summary": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 &nbsp;&nbsp; 愛媛新聞",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "52343247c229aa62",
-      "topic": "Google News / creator economy",
-      "title": "Anara：2026年に収益化を目指すクリエイターのための洗練されたデジタルストア - quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeVhIaGJRLWFqT3BQMWdkUmdkdUp4ZjFiSWZYajZ3bmFlR1BrZmhkaVRnX2VibDBQYnp5Q0VaSmFxTUxfSk81eTVfUEtiM2JzWDlPWHJ5VGgzanBDMnNQWmczcUJwV3dnRTU1c2tleFBqemZLbnBkazJPQVpxUlhlSjBIQnRaWC04aVNVcTFIc214RDNRdHh4ZTZJRktZek9lS2xMNVVOZ3RjNHU2bVE?oc=5",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "Anara：2026年に収益化を目指すクリエイターのための洗練されたデジタルストア &nbsp;&nbsp; quasa.io",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "1893db6f16d91e8c",
-      "topic": "Google News / creator economy",
-      "title": "YouTube、収益化参加基準を引き上げ 365日間で8000時間再生など - Impress Watch",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GOTlkM3FvcE5UT3BJWnhXUnl2a1RrdGVWN0hTZVh3b0VfU2JsMk5vWVBMNlZBX0tYenVON0JYN2VqNk9LelRLQVAyYmlVYnhfMUxpaG9JZmttX3gwSlhqT0JOZzk?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube、収益化参加基準を引き上げ 365日間で8000時間再生など &nbsp;&nbsp; Impress Watch",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
-    },
-    {
-      "id": "32e8bec59cf8cd85",
-      "topic": "Google News / AI automation",
-      "title": "「Google Apps Script」のコードをGeminiで開発する機能が一般提供開始／専門知識なしで業務自動化が可能に - 窓の杜",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ueFJWcTNzZlM1YWhXRF9pdHZLQjluNGdPQTRIeGJLbHVuVWJNWDR2SXBjQlY2MTVPQ0lJVzlsVnpzSUg3RUlzQ2pReFZFTk9fSzUzdXBGd3o0bm5qajNtbDhtNmRiMkJX?oc=5",
-      "published": "2026-11-18T09:45:00+00:00",
-      "summary": "「Google Apps Script」のコードをGeminiで開発する機能が一般提供開始／専門知識なしで業務自動化が可能に &nbsp;&nbsp; 窓の杜",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-18T22:50:11.303287+00:00"
     }
   ]
 }
