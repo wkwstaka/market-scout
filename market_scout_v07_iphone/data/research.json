@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-17T22:47:11.407341+00:00",
+  "generated_at": "2026-12-18T22:47:27.162132+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "19578fe74c8b7195",
+      "topic": "Google News / AI automation",
+      "title": "AIを「使う」から、AIと「働く」へ。自社で動かすAIエージェントによる業務自動化の実践セミナー - 北九州学術研究都市",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41V1lnV1p0N21TOG95ODlva3lELWVtRDluMHhsZ2IycXRCdWxrclZxTTdvSG5IbDEtRFU4dmJaWU54TDZ1ZC14dVQ5N1BuMExzb3VjN3pDdVJLNVJs?oc=5",
+      "published": "2026-10-05T07:00:00+00:00",
+      "summary": "AIを「使う」から、AIと「働く」へ。自社で動かすAIエージェントによる業務自動化の実践セミナー &nbsp;&nbsp; 北九州学術研究都市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-18T22:47:27.162132+00:00"
+    },
+    {
+      "id": "15363202334befb6",
+      "topic": "Google News / digital products",
+      "title": "【燦坤實業 FY2026 Q3 決算説明会】デジタル商品の構成比上昇で粗利益率が希薄化 営業利益は前年比31.2%減、EPS 0.21台湾ドル - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12NWFRSENMMHE4c0o1bzZ0dnpEaW1vUGFIVWF6MTVLU2REaEhTUTR2d1dqalktQmxfUVJJZWtLQ3pMSFJscHNpbUVsblVfRGVVck9qNi10Y2FnaWJkMk5ieQ?oc=5",
+      "published": "2026-12-17T08:24:28+00:00",
+      "summary": "【燦坤實業 FY2026 Q3 決算説明会】デジタル商品の構成比上昇で粗利益率が希薄化 営業利益は前年比31.2%減、EPS 0.21台湾ドル &nbsp;&nbsp; BigGo ファイナンス",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-18T22:47:27.162132+00:00"
+    },
+    {
+      "id": "73eed44c4d9ed65e",
+      "topic": "Google News / digital products",
+      "title": "一関のデジタル商品券、お得なのに販売低調 なぜ？ - 岩手日報",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lN0RaYjZQZ3dYOVNYUXc4dGlGWUhaVkJwQUdnRHFEcV9SakMtdElHVXBoYTJkSUVJbjJaREVMOEhzYnJqZTZiQkN3bmpNaUhFRVBYajNhQ3JPVWVQbE91UjJR?oc=5",
+      "published": "2026-10-28T07:00:00+00:00",
+      "summary": "一関のデジタル商品券、お得なのに販売低調 なぜ？ &nbsp;&nbsp; 岩手日報",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-18T22:47:27.162132+00:00"
+    },
+    {
+      "id": "8874bac759c6ff50",
+      "topic": "Google News / digital products",
+      "title": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 - すみだ経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPcWZyQS02bTVOUEJXRjhXM24zcWZVYW4yX1ZyYWNweFgyaTlLNUJ5RExBLVJIR3dPXzFGd1I3QmYyTWtoelIzcVQtTm0za2RLUlE?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 &nbsp;&nbsp; すみだ経済新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-18T22:47:27.162132+00:00"
+    },
     {
       "id": "d8777b929dc23606",
       "topic": "Google News / AI automation",
@@ -129,7 +173,7 @@
       "topic": "Google News / creator economy",
       "title": "YouTubeでAI動画チャンネル収益化停止相次ぐ、クリエイターに打撃 - X",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBISWJSa3Y5X0ZaRFhjMHJRMmN4YWk0UkxScHNfX1E2WWRHWTJFZVFsbkVDbUdzbVE5N2tLUTlKQVBDZUgyb1pzYXBYaklfSjJ6bkk1WThlaw?oc=5",
-      "published": "2026-12-17T08:24:31+00:00",
+      "published": "2026-12-17T14:10:40+00:00",
       "summary": "YouTubeでAI動画チャンネル収益化停止相次ぐ、クリエイターに打撃 &nbsp;&nbsp; X",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1300,50 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-20T22:59:57.030298+00:00"
-    },
-    {
-      "id": "0af98196b891fadb",
-      "topic": "Google News / AI automation",
-      "title": "中国銀行が単純業務自動化からリサーチ加速化、複雑な課題遂行のためのシステム構築まで人工知能(AI)を業務に本格的に活用している。 ただ、莫大な費用と破片化されたデータ、サイバーセキュリティの脅威が変数.. - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83M1o4NmFyaVRGek00S0djR2NOeUFGMXNwS3NaeTc5T2JrdlhqM01GUWZ1WGZkMkZXZlJKa1E1ZUxwQmJvZVpTMDVudm9VNEk?oc=5",
-      "published": "2026-11-12T01:40:46+00:00",
-      "summary": "中国銀行が単純業務自動化からリサーチ加速化、複雑な課題遂行のためのシステム構築まで人工知能(AI)を業務に本格的に活用している。 ただ、莫大な費用と破片化されたデータ、サイバーセキュリティの脅威が変数.. &nbsp;&nbsp; 매일경제",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-20T22:59:57.030298+00:00"
-    },
-    {
-      "id": "f9184b10b83325f8",
-      "topic": "Google News / digital products",
-      "title": "デジタルコンテンツから価値を生み出す - パート1：デジタルコンテンツから生計を立てる - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2NpTmk3LXZZc2RKaFpPbWZVaVBhNUxSM0VqVUp4V2l3blpnYzBMODBha045TFZXSXhHS1V5QlRWdU1IajNFUmpfRHFvRHdSaklCZlp6eTdBZy1OazZxWGptRC1rcGg5Z1JvX3JjMWNLQTdzN09tM1ZmTjlqcXdPVW95SUF4aHdRdkxuclBR?oc=5",
-      "published": "2026-11-18T02:21:13+00:00",
-      "summary": "デジタルコンテンツから価値を生み出す - パート1：デジタルコンテンツから生計を立てる &nbsp;&nbsp; Vietnam.vn",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-20T22:59:57.030298+00:00"
-    },
-    {
-      "id": "972e7f8a177df133",
-      "topic": "Google News / digital products",
-      "title": "新潟市デジタル商品券 残り60万口の「3次販売」は丸1日で上限到達 15日に受付終了 - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wTWV0U3dxTzBxU1Q2YmlpMlRjbWhLU016NFZrQUFDLVlOTm1lUjBiV0htcy1MbmR6UEJDc2ZQWVlsZVdUTC10SkhYQjA4T0VRTklwbDY3dUthczgyekVqX3NaaklOME0?oc=5",
-      "published": "2026-09-15T07:00:00+00:00",
-      "summary": "新潟市デジタル商品券 残り60万口の「3次販売」は丸1日で上限到達 15日に受付終了 &nbsp;&nbsp; TBS NEWS DIG",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-20T22:59:57.030298+00:00"
-    },
-    {
-      "id": "3904cdde18c87036",
-      "topic": "Google News / AI automation",
-      "title": "新規事業・営業支援を展開する株式会社NSJAPANとAI・業務自動化支援を提供するCREATREE合同会社が資本提携を締結 - STARTUP LOG",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LTmZGOGUxelM5bktlQ2RRZW01ZXR6anhJZ1JYeDI2MnBTZkpjcjltNmNUOEFya0NEMTlGdVlhS2RRRW9RZnBiSmNvcTE2QWs?oc=5",
-      "published": "2026-11-19T02:28:20+00:00",
-      "summary": "新規事業・営業支援を展開する株式会社NSJAPANとAI・業務自動化支援を提供するCREATREE合同会社が資本提携を締結 &nbsp;&nbsp; STARTUP LOG",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-19T23:00:01.600557+00:00"
     }
   ]
 }
