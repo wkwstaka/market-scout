@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-18T22:47:27.162132+00:00",
+  "generated_at": "2026-12-20T01:00:33.931930+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "ba9dfa0dab766e9c",
+      "topic": "Google News / AI automation",
+      "title": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Bc01UYkcwZTQyQWdkQmU1MFR3QVZzc3ZVRDFNUGl1TFp0M1dnZ3pVNHkybUcydGNXWFdldG9IU3M1c0NmeVVVbW1TQzhTNUhCbU9kQ1dtU0tTdlEzeTl4SXVBLTNEQTYzZGc?oc=5",
+      "published": "2026-12-15T02:35:54+00:00",
+      "summary": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-20T01:00:33.931930+00:00"
+    },
+    {
+      "id": "c90fd56611c3fb81",
+      "topic": "Google News / AI automation",
+      "title": "『AIエージェント活用に必要な業務フロー、もっと簡単に作成・活用できないか？』というテーマのウェビナーを開催 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oZTZhZ3dZVFlILXh3TFgtb2lsUW1JNEVvM3Y2RDVBYXdWam5fbGw3UGNoVGdCQ1VsSmFqbjkzNXlyR0F3ZWtSaHg0WEFnWU1qUnNEZ01jZGhxWDVLUmNXamRaSHV4UmpUR2ZHVEtNUHpzV0tGNXhrMnYyRQ?oc=5",
+      "published": "2026-12-17T01:51:28+00:00",
+      "summary": "『AIエージェント活用に必要な業務フロー、もっと簡単に作成・活用できないか？』というテーマのウェビナーを開催 &nbsp;&nbsp; ニコニコニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-20T01:00:33.931930+00:00"
+    },
     {
       "id": "19578fe74c8b7195",
       "topic": "Google News / AI automation",
@@ -239,7 +261,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-17T18:14:00+00:00",
+      "published": "2026-12-17T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -349,7 +371,7 @@
       "topic": "Google News / digital products",
       "title": "門真市プレミアム付デジタル商品券 - 門真市",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUFRtRV9kOHVIZXNWWUliMDRqZ09CVE0tamZyRUxtX20wMDJ5eGtDMXVjd1pNWkxfY0k0bjZxRmRNdVZ6SWYyNE9RUG11WDMwTDlqeXhRbU82d0RxNjEtaHhHNVJWWW5Kb0xmbzV1M0I4ekN0MkZWR29zQQ?oc=5",
-      "published": "2026-10-26T07:00:00+00:00",
+      "published": "2026-12-17T08:00:00+00:00",
       "summary": "門真市プレミアム付デジタル商品券 &nbsp;&nbsp; 門真市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -382,7 +404,7 @@
       "topic": "Google News / small business",
       "title": "PCからクラウドまで一貫支援、レノボが中堅／中小企業のDXを後押し：製造マネジメントニュース - MONOist",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xTlFWSU5QLUpydGItQzk2QWQwZlBoVnA4VUNtWHZKQ2xSQkx1RU9XYzAtSmJDMmxyX2psTEd3bUU5SlQxT1lHYWVHS1VqRXRWMTQxVGxTZm5icERQZ3k4aXQyZUlZa1h3TDk5VXIyYw?oc=5",
-      "published": "2026-12-11T06:00:00+00:00",
+      "published": "2026-12-11T08:00:00+00:00",
       "summary": "PCからクラウドまで一貫支援、レノボが中堅／中小企業のDXを後押し：製造マネジメントニュース &nbsp;&nbsp; MONOist",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1322,28 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-21T22:54:49.576848+00:00"
-    },
-    {
-      "id": "7a9c449b9e0b8be3",
-      "topic": "Google News / AI automation",
-      "title": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート - 財経新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Und3NjQ2cjZMZWlEZTJEcVZfOFFIY3kyVmRkWTROYmM5b3k1dUM2YS1VOG16eVJSTmk2RkFyWmNvUjRnenRDRVVva0RyZmJTMHFIMg?oc=5",
-      "published": "2026-11-19T05:17:12+00:00",
-      "summary": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート &nbsp;&nbsp; 財経新聞",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-20T22:59:57.030298+00:00"
-    },
-    {
-      "id": "4f7932bbc5199cd9",
-      "topic": "Google News / AI automation",
-      "title": "Ｆｉｎａｔｅｘｔホールディングス[4419]：生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート 2026年11月4日(適時開示) ：日経会社情報DIGITAL - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JLW5tN0pqNXhIVWRJVmxmTXBTVlJnRzl6aWlIUGNXYTRxbkxkaWZZYkxRRW5jcGd6VnFBNWRka1dSYWN5OXFvMWc5bU1GQWpzcS1KY2N2eUFQMWlpcDVvaHdnMHdZVWdldFE?oc=5",
-      "published": "2026-11-04T08:00:00+00:00",
-      "summary": "Ｆｉｎａｔｅｘｔホールディングス[4419]：生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート 2026年11月4日(適時開示) ：日経会社情報DIGITAL &nbsp;&nbsp; 日本経済新聞",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-20T22:59:57.030298+00:00"
     }
   ]
 }
