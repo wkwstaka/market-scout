@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-20T01:00:33.931930+00:00",
+  "collected_at": "2026-12-21T01:17:49.196322+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -26,8 +26,8 @@
   "counts": {
     "total": 120,
     "matched": 30,
-    "excluded": 88,
-    "duplicates": 2
+    "excluded": 87,
+    "duplicates": 3
   },
   "top_five": [
     {
@@ -263,7 +263,7 @@
       "evidence": [
         {
           "title": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 - PR TIMES",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IUzd3elk2VWRUV3FlZmd1a0VFaGJybXdjVTNuNjhLRjlfQkt1VUZvWjQ5LU9aaE5RZ1lJV3hsMGdVLWRhd1NJU2l0RVlHTllKVzJ4dlN5b2pLOW01R0EyZVhXbnBjNnNCbUE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoa2RwNHNPR1dBSEpzQWl3eXBZRDZuUVZpT21Nc2RmT1J2XzlJZHRaV3Z4M3EyUXNESUVyUENOX2tfb0ZMRHJmbDE3OEdCd3JoVVlvRFBkMUc4NUIxdEYyUjJFLXp1aVV4X1pJ?oc=5",
           "published": "2026-11-02T08:00:00+00:00",
           "relevance": [
             "tiktok",

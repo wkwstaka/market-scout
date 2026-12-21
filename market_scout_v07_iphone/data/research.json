@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-20T01:00:33.931930+00:00",
+  "generated_at": "2026-12-21T01:17:49.196322+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "8214c0eebc05696d",
+      "topic": "Google News / AI automation",
+      "title": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TT1pUQmlpaWQ3bWl5N0xIekVDMzkxZjcwTUdQbGk4bkxYV1RJZ3ZBeFBSczZKNktRdkVPSUd6Zm44djQwaWx4anRORGlYbFVDakRQQXcwYS1VbWd5eEltbjQ1QjR0SEVkb2dB?oc=5",
+      "published": "2026-12-15T02:35:54+00:00",
+      "summary": "転記や集計を受け持つ「AI社員」をつくる。業務自動化支援「TEMA SHIFT」を提供開始 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-21T01:17:49.196322+00:00"
+    },
+    {
+      "id": "df8f9c5f62478959",
+      "topic": "Google News / AI automation",
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hWXNhYnJXYUY4TnF5Unp1dlliWUdDazlaakM4d3U5OGpiSGxvdGd1X3FLR28zYTM5RUNTdjdkczhDRDVwOXBMQjBNb2o5LW4wdGE1OXA0YVhNWVRxVHAtbktxX2V5c1ViZmJr?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-21T01:17:49.196322+00:00"
+    },
+    {
+      "id": "45002976c0adc0a2",
+      "topic": "Google News / AI automation",
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xNDhmel9wQmVaZ3dycEpCZHJQUHp2RGFhbVNDSHdEcGFzTkF0UXUyQjBndDdCVTQzTWNtaHdqZE4xclpOc0hTQkxvdUFndXBHVzF5OGc5OGM0SEYyalBBajE2T3RWRG9sVHNaSk1haWxYSUlDLXZWSnVZSQ?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークショップ」を12月17日（木）に無料で開催 &nbsp;&nbsp; 産経ニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-21T01:17:49.196322+00:00"
+    },
+    {
+      "id": "adea69a5401b249b",
+      "topic": "Google News / creator economy",
+      "title": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoa2RwNHNPR1dBSEpzQWl3eXBZRDZuUVZpT21Nc2RmT1J2XzlJZHRaV3Z4M3EyUXNESUVyUENOX2tfb0ZMRHJmbDE3OEdCd3JoVVlvRFBkMUc4NUIxdEYyUjJFLXp1aVV4X1pJ?oc=5",
+      "published": "2026-11-02T08:00:00+00:00",
+      "summary": "TikTok Shopクリエイターの成長と収益化を支援するコミュニティ「PLAN-B CAP」、2026年11月より新規参加者を募集 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-21T01:17:49.196322+00:00"
+    },
     {
       "id": "ba9dfa0dab766e9c",
       "topic": "Google News / AI automation",
@@ -63,7 +107,7 @@
       "topic": "Google News / digital products",
       "title": "【燦坤實業 FY2026 Q3 決算説明会】デジタル商品の構成比上昇で粗利益率が希薄化 営業利益は前年比31.2%減、EPS 0.21台湾ドル - BigGo ファイナンス",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12NWFRSENMMHE4c0o1bzZ0dnpEaW1vUGFIVWF6MTVLU2REaEhTUTR2d1dqalktQmxfUVJJZWtLQ3pMSFJscHNpbUVsblVfRGVVck9qNi10Y2FnaWJkMk5ieQ?oc=5",
-      "published": "2026-12-17T08:24:28+00:00",
+      "published": "2026-12-17T07:34:00+00:00",
       "summary": "【燦坤實業 FY2026 Q3 決算説明会】デジタル商品の構成比上昇で粗利益率が希薄化 営業利益は前年比31.2%減、EPS 0.21台湾ドル &nbsp;&nbsp; BigGo ファイナンス",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1300,50 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "2d00853de1939d8a",
-      "topic": "Google News / AI automation",
-      "title": "【生成AI業務調査】92.3%が自動化したい業務あり／80.0%がAI処理後の人の確認・承認を希望 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nRGswOFZPNjZVeHlQNVdhUU84R0c5SlpqTlNUSXdvOFNCZ3E5OVNGNjY5WWNkLUtGazdLTXIwaER3d01yTXlLNHRyck1FZmdacWY1cWp1d2IzV09JbFphdW5FcndwNGRsTGc?oc=5",
-      "published": "2026-08-31T07:00:00+00:00",
-      "summary": "【生成AI業務調査】92.3%が自動化したい業務あり／80.0%がAI処理後の人の確認・承認を希望 &nbsp;&nbsp; PR TIMES",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-22T22:56:54.652687+00:00"
-    },
-    {
-      "id": "dc690d654d557821",
-      "topic": "Google News / AI automation",
-      "title": "知財業務自動化SaaS提供の子会社Genzo AIを設立 当社知的財産部の独自開発プラットフォームを4月から社外へ提供 - 島津製作所",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UeTBRNkR6M0dLMnR6MkwxUC1SbTJfTHQ5c1BEX2lnYVJzdEdYQU4zMHd2ZFpFSm9KSS1relQ1UWpJdms0Qm1aOG83M20zVnR6bTdHTEl3djVRRjNPMUZtRGFmbDBLekFxYkE?oc=5",
-      "published": "2026-03-25T07:00:00+00:00",
-      "summary": "知財業務自動化SaaS提供の子会社Genzo AIを設立 当社知的財産部の独自開発プラットフォームを4月から社外へ提供 &nbsp;&nbsp; 島津製作所",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-21T22:54:49.576848+00:00"
-    },
-    {
-      "id": "33626e29dd9c799e",
-      "topic": "Google News / AI automation",
-      "title": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション - Fujifilm [Global]",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LVm9heWNWanFoOHIyX1hyT29OWjVPVmpsaTZQMW9NaF9zRjJtcEc2M2pucVI1MnJwc0JoSkRKclp5VTJQcHQwZE5salpzQWc4V1Y4?oc=5",
-      "published": "2026-10-06T07:00:00+00:00",
-      "summary": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション &nbsp;&nbsp; Fujifilm [Global]",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-21T22:54:49.576848+00:00"
-    },
-    {
-      "id": "2a482fc60640bb43",
-      "topic": "Google News / digital products",
-      "title": "【ご利用いただきありがとうございました】 あかしタコPay50（明石市プレミアム付きデジタル商品券）について - 明石市",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmMGNFVzZ0anpFM1VfUW5lVGppbXgwWFlGOE9RZW9sZ3VxVmtmOHlCc0oyelA5SV9EOGk2LVBQM2Q1cUZrNWlqNllGekVMNlI1Rms4YUpJdTFDelptcEdnRUlCeHR2b0xkWElMd3B6akw3cE9YQ2Nv?oc=5",
-      "published": "2026-07-02T07:00:00+00:00",
-      "summary": "【ご利用いただきありがとうございました】 あかしタコPay50（明石市プレミアム付きデジタル商品券）について &nbsp;&nbsp; 明石市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-21T22:54:49.576848+00:00"
     }
   ]
 }
