@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-21T01:17:49.196322+00:00",
+  "generated_at": "2026-12-22T03:21:05.325714+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "33626e29dd9c799e",
+      "topic": "Google News / AI automation",
+      "title": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション - Fujifilm [Global]",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LVm9heWNWanFoOHIyX1hyT29OWjVPVmpsaTZQMW9NaF9zRjJtcEc2M2pucVI1MnJwc0JoSkRKclp5VTJQcHQwZE5salpzQWc4V1Y4?oc=5",
+      "published": "2026-10-06T07:00:00+00:00",
+      "summary": "第10回 AI・業務自動化展 【秋】 出展情報 | 富士フイルムビジネスイノベーション &nbsp;&nbsp; Fujifilm [Global]",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-22T03:21:05.325714+00:00"
+    },
+    {
+      "id": "2a482fc60640bb43",
+      "topic": "Google News / digital products",
+      "title": "【ご利用いただきありがとうございました】 あかしタコPay50（明石市プレミアム付きデジタル商品券）について - 明石市",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmMGNFVzZ0anpFM1VfUW5lVGppbXgwWFlGOE9RZW9sZ3VxVmtmOHlCc0oyelA5SV9EOGk2LVBQM2Q1cUZrNWlqNllGekVMNlI1Rms4YUpJdTFDelptcEdnRUlCeHR2b0xkWElMd3B6akw3cE9YQ2Nv?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
+      "summary": "【ご利用いただきありがとうございました】 あかしタコPay50（明石市プレミアム付きデジタル商品券）について &nbsp;&nbsp; 明石市",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-22T03:21:05.325714+00:00"
+    },
+    {
+      "id": "5f872ac9597c01cb",
+      "topic": "Google News / creator economy",
+      "title": "AI動画制作で月5万円、30万円、100万円を稼ぐには？ 独学で月200万円超を売り上げるクリエイターの収益化ロードマップ - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jeWpsaFFkUjZoVHpwTzhaNEZDXzA1S1RoVjVNM0x6SXRKbHB1QkZFY0JoWkQyLXRjQUZSb0FYc0RsSUNwX3ZuTHJ5cjlHX1RwdmlRVHV5TGw0LXAyc1VF?oc=5",
+      "published": "2026-12-20T01:06:21+00:00",
+      "summary": "AI動画制作で月5万円、30万円、100万円を稼ぐには？ 独学で月200万円超を売り上げるクリエイターの収益化ロードマップ &nbsp;&nbsp; ライブドアニュース",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-22T03:21:05.325714+00:00"
+    },
     {
       "id": "8214c0eebc05696d",
       "topic": "Google News / AI automation",
@@ -1308,39 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1R2c5M1NETHNUd1hUazRxOUpUVFA3ZnhKdjUwalZBTU5zMU4zOFA2bjNPaEkyUnlfZFM0VDBSS1RRcERERnhiQnJjbGh6cVlVdlE?oc=5",
       "published": "2023-03-23T07:00:00+00:00",
       "summary": "DXに取り組んでいる中小・中堅企業は19.1% 業務デジタル化の“カギ”は人材・知識不足をサポートする「アナログな相談相手」 &nbsp;&nbsp; Ricoh",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "a722c4725b237a73",
-      "topic": "Google News / small business",
-      "title": "令和４年度北九州市内中小製造業におけるDX人材需要調査レポートの公開について - 北九州学術研究都市",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZ0xtNTZqZXRTbl9LY1pvcUpKNWYyRHRubllrRHJYWHl1ZkI4OERKcFRNT1BGT2puTmYxZHJWendERnZjTmpuWXdpUFVPdWZTVkxnNVRuNDYyLTVyaFBEbmR5LVhuY2VpTnY2MC1B?oc=5",
-      "published": "2023-05-09T07:00:00+00:00",
-      "summary": "令和４年度北九州市内中小製造業におけるDX人材需要調査レポートの公開について &nbsp;&nbsp; 北九州学術研究都市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "c8ae6868faa78a68",
-      "topic": "Google News / creator economy",
-      "title": "YouTube、収益化基準を2027年に大幅引き上げへ 新規参加条件が従来の2倍に - ITmedia",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fYVRUYURkc0twYkNaRWVqaFVOb0hMZjd2T1VXV1RfcHlzbS1PazJGRW1IRm1VY1pYaHYwRjBuR2tCaWhqd3ZoZlBnSkZfaUJQVmd6aGg3RW43VHhFcERkM05CMUtXZ3FGbmc?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube、収益化基準を2027年に大幅引き上げへ 新規参加条件が従来の2倍に &nbsp;&nbsp; ITmedia",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "04825841a8a561f1",
-      "topic": "Google News / creator economy",
-      "title": "58歳からRobloxでゲーム制作を開始→収益化まで達成したクリエイター「Robloxじいさん」に注目 - Mogura VR",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OOGo2UDlySVR0dkp2NmFHcGxrN29sZFZ1UnZsVU80Y1ZubXh5bEpHZ2Rpby1xZGhCSm4zOW41eVM3UmltVEREbmxaUzI?oc=5",
-      "published": "2026-08-28T09:00:09+00:00",
-      "summary": "58歳からRobloxでゲーム制作を開始→収益化まで達成したクリエイター「Robloxじいさん」に注目 &nbsp;&nbsp; Mogura VR",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-23T23:07:03.929238+00:00"
