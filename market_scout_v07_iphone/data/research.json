@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-22T03:21:05.325714+00:00",
+  "generated_at": "2026-12-23T02:26:19.056381+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,50 @@
     }
   ],
   "items": [
+    {
+      "id": "218c56b92ee8099e",
+      "topic": "Google News / AI automation",
+      "title": "2026年のAI産業、主役はAIエージェント 業務自動化から暗号資産決済へ拡大 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0xNdlkxYkY1ZHhncnBuNFg5VGt0NE9VNENoRmFITU1TMjB5bW5aWW1VY2IwSEZrS1NTQUIybVFwOU1LQ1RUUVhkd0E3Y2FYQjcxUDIyLWZycUctOVhkQVdQcE1tMDF4UWlvOVlZZG1JaXZMZ1lQV3NNZkJfUTR1bGVyblpYQVgxOHpxdHhRUFBpLXhKdms1UDQ5U0NBSTNRRVhMa3VIWFQycklJVGJxaFRUM0JxbWkyc1E?oc=5",
+      "published": "2026-12-23T00:20:36+00:00",
+      "summary": "2026年のAI産業、主役はAIエージェント 業務自動化から暗号資産決済へ拡大 &nbsp;&nbsp; 디지털투데이",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-23T02:26:19.056381+00:00"
+    },
+    {
+      "id": "8e6d05fcbed3b81e",
+      "topic": "Google News / AI automation",
+      "title": "コダワリ・ビジネス・コンサルティング、「第10回 AI・業務自動化 展【秋】」（Japan DX & AX Week【秋】内）に出展 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03QkJLM2ZKTUkyem9QcnJjb013MEpsVGZoMnF4Um5RdWhZclc0WUdQc0ZmUWVtQ09pc3JabjZCRVJzbkxwVDFWRzNKNkE5Q1g1dVFzbHJEa0c2bFRmMWt1MEFZbi1kOFhFcEh3?oc=5",
+      "published": "2026-10-06T07:00:00+00:00",
+      "summary": "コダワリ・ビジネス・コンサルティング、「第10回 AI・業務自動化 展【秋】」（Japan DX & AX Week【秋】内）に出展 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-23T02:26:19.056381+00:00"
+    },
+    {
+      "id": "916bd30bb76026c7",
+      "topic": "Google News / digital products",
+      "title": "【重要】商工会アプリのサービス再開予定および各種デジタル商品券の利用期間延長について - 淡路市商工会",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rNTJGM1JMeG4tajRCMU5PaWI0RTctR2VLU05iRHlUaWZuOW42R0s4ZEN0THBfeDg5a1lzVUNQUTAtOXcydjcwQjdlM3d6MTlkMWhQeS1MMVBxVnhfalhmUFVyWmI?oc=5",
+      "published": "2026-12-22T07:06:22+00:00",
+      "summary": "【重要】商工会アプリのサービス再開予定および各種デジタル商品券の利用期間延長について &nbsp;&nbsp; 淡路市商工会",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-23T02:26:19.056381+00:00"
+    },
+    {
+      "id": "c8ae6868faa78a68",
+      "topic": "Google News / creator economy",
+      "title": "YouTube、収益化基準を2027年に大幅引き上げへ 新規参加条件が従来の2倍に - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fYVRUYURkc0twYkNaRWVqaFVOb0hMZjd2T1VXV1RfcHlzbS1PazJGRW1IRm1VY1pYaHYwRjBuR2tCaWhqd3ZoZlBnSkZfaUJQVmd6aGg3RW43VHhFcERkM05CMUtXZ3FGbmc?oc=5",
+      "published": "2026-08-11T07:00:00+00:00",
+      "summary": "YouTube、収益化基準を2027年に大幅引き上げへ 新規参加条件が従来の2倍に &nbsp;&nbsp; ITmedia",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-23T02:26:19.056381+00:00"
+    },
     {
       "id": "33626e29dd9c799e",
       "topic": "Google News / AI automation",
@@ -1297,50 +1341,6 @@
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zVVd3RjBMMDJJMHc2aUpUY3BMMWgxMFZWWkxKZElhWDJoQUx5dDY3eXllZ1QwcEJjZEFFOEVVUnFyekdWS1c0?oc=5",
       "published": "2026-07-04T07:00:00+00:00",
       "summary": "「手が回らない」地方中小企業のデジタル化を救う。クウカンが自社DX実績（ゴエン・リクルーティブ）を武器に仕掛ける伴走型Web・システム支援 &nbsp;&nbsp; Newscast.jp",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "f2e1d64c5885ef63",
-      "topic": "Google News / small business",
-      "title": "【2026年最新】業種別に見るM&A市場動向と今後の傾向を徹底解説｜鈴木芳徳 - mbp-japan.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mOVFCSnZ1Z3QtVUU4MENwLUVBNmd1U2pUMUdOcnNuTmt1elM5dUpxalotNkFXdldCVlRfejRYcVFNYnlPR3JfNEZpbWFfaWNlcmo5dHFUR3FOMDVaOFBGVXV5Zw?oc=5",
-      "published": "2026-06-18T07:00:00+00:00",
-      "summary": "【2026年最新】業種別に見るM&A市場動向と今後の傾向を徹底解説｜鈴木芳徳 &nbsp;&nbsp; mbp-japan.com",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "c49d7382b9d32588",
-      "topic": "Google News / small business",
-      "title": "「中小企業DX」で本当に儲かるのはどこだ？──通信×ITサービスの恩恵を受ける厳選20銘柄 - note",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTm1XN2tLUGwyWXliNy01VzZScmZpMW9MQzRkVGpOeW4zNi1OZ0pQSXJqZ1k3OFJlZmU3SE9NZ0I2RWpBcThjd0FOd1U0TXljYWJFSXJ4eHlHRTg?oc=5",
-      "published": "2026-04-13T07:00:00+00:00",
-      "summary": "「中小企業DX」で本当に儲かるのはどこだ？──通信×ITサービスの恩恵を受ける厳選20銘柄 &nbsp;&nbsp; note",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "3713d0a73afdcbe9",
-      "topic": "Google News / small business",
-      "title": "事例から見る「DXを牽引するタスクと人材の姿」 - MRI 三菱総合研究所",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xZ3dhRmIyTWRwSEthY01qWDluc1lyRmU0c1psUW9NeG0wRVlXTUFaeEhla0FHVDg3RFNZNG8tQmExTzJNekkwOG9PWVViNjRZZnpfOEpFamEwNDI0cUVOSk1aQQ?oc=5",
-      "published": "2025-08-06T07:00:00+00:00",
-      "summary": "事例から見る「DXを牽引するタスクと人材の姿」 &nbsp;&nbsp; MRI 三菱総合研究所",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-23T23:07:03.929238+00:00"
-    },
-    {
-      "id": "5be1a2d1fbdbcda8",
-      "topic": "Google News / small business",
-      "title": "DXに取り組んでいる中小・中堅企業は19.1% 業務デジタル化の“カギ”は人材・知識不足をサポートする「アナログな相談相手」 - Ricoh",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1R2c5M1NETHNUd1hUazRxOUpUVFA3ZnhKdjUwalZBTU5zMU4zOFA2bjNPaEkyUnlfZFM0VDBSS1RRcERERnhiQnJjbGh6cVlVdlE?oc=5",
-      "published": "2023-03-23T07:00:00+00:00",
-      "summary": "DXに取り組んでいる中小・中堅企業は19.1% 業務デジタル化の“カギ”は人材・知識不足をサポートする「アナログな相談相手」 &nbsp;&nbsp; Ricoh",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-23T23:07:03.929238+00:00"
