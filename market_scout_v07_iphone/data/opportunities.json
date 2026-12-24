@@ -1,6 +1,6 @@
 {
   "schema_version": "0.8",
-  "collected_at": "2026-12-23T02:26:19.056381+00:00",
+  "collected_at": "2026-12-24T02:41:12.686951+00:00",
   "feed_status": [
     {
       "feed": "Google News / AI automation",
@@ -25,8 +25,8 @@
   ],
   "counts": {
     "total": 120,
-    "matched": 27,
-    "excluded": 90,
+    "matched": 29,
+    "excluded": 88,
     "duplicates": 3
   },
   "top_five": [
@@ -45,17 +45,6 @@
           ],
           "score": 3,
           "reason": "調査・公募への言及"
-        },
-        {
-          "title": "「手が回らない」地方中小企業のデジタル化を救う。クウカンが自社DX実績（ゴエン・リクルーティブ）を武器に仕掛ける伴走型Web・システム支援 - Newscast.jp",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zVVd3RjBMMDJJMHc2aUpUY3BMMWgxMFZWWkxKZElhWDJoQUx5dDY3eXllZ1QwcEJjZEFFOEVVUnFyekdWS1c0?oc=5",
-          "published": "2026-07-04T07:00:00+00:00",
-          "relevance": [
-            "中小企業",
-            "デジタル化"
-          ],
-          "score": 1,
-          "reason": "関連する見出し"
         }
       ],
       "opportunity_score": null,
@@ -115,20 +104,20 @@
           "reason": "調査・公募への言及"
         },
         {
-          "title": "令和４年度北九州市内中小製造業におけるDX人材需要調査レポートの公開について - 北九州学術研究都市",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84M1JMamVDV25oaWdfS09OM3E5bUZQeXA4RURxVlhiSi1FZTdNNEVTX2JpRUJfSXMxbk9SRGVEMGdKemR1dzI1M01DQlNiZVk2MUdaRHFidFh6dl8tOW1WSHVkeF84TjY5OXdZaG5R?oc=5",
-          "published": "2023-05-09T07:00:00+00:00",
+          "title": "事例から見る「DXを牽引するタスクと人材の姿」 - MRI 三菱総合研究所",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xZ3dhRmIyTWRwSEthY01qWDluc1lyRmU0c1psUW9NeG0wRVlXTUFaeEhla0FHVDg3RFNZNG8tQmExTzJNekkwOG9PWVViNjRZZnpfOEpFamEwNDI0cUVOSk1aQQ?oc=5",
+          "published": "2025-08-06T07:00:00+00:00",
           "relevance": [
             "dx",
             "人材"
           ],
-          "score": 1,
-          "reason": "関連する見出し"
+          "score": 2,
+          "reason": "導入事例・提供・制度変更への言及"
         },
         {
-          "title": "北海道のDX人材不足に挑む｜クウカンが札幌・富良野・ニセコで中小企業のデジタル化を支援 - Newscast.jp",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAycWRlMUxlWElYZy1aMU9YNldZR1ZNXzJOeHhZNFJSUHJUY2Q1aTFia2hEQTNrV09JSWpxNktMZVRvWmNmbm1N?oc=5",
-          "published": "2025-10-18T07:00:00+00:00",
+          "title": "DXに取り組んでいる中小・中堅企業は19.1% 業務デジタル化の“カギ”は人材・知識不足をサポートする「アナログな相談相手」 - Ricoh",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1R2c5M1NETHNUd1hUazRxOUpUVFA3ZnhKdjUwalZBTU5zMU4zOFA2bjNPaEkyUnlfZFM0VDBSS1RRcERERnhiQnJjbGh6cVlVdlE?oc=5",
+          "published": "2023-03-23T07:00:00+00:00",
           "relevance": [
             "dx",
             "人材"
