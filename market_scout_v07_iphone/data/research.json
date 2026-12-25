@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-24T02:41:12.686951+00:00",
+  "generated_at": "2026-12-25T02:36:55.081566+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,61 @@
     }
   ],
   "items": [
+    {
+      "id": "5d511b20910e6bff",
+      "topic": "Google News / AI automation",
+      "title": "京都のAI企業がfreeeに参画、中小企業向けの個別最適化された業務自動化を拡大 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSU43T3E1ak1FWldKa1dRYVotYmFfMWlPNWFiTmd3MzB5NkJQNW41V1ZTWmNHd3lhXzNmVWp2X0ZyT01yelpFMVdUR1hWYkVjQVkxR0RnSEUxMzFYdzVXc0UzX0M0Y1U4aVV2cVp5blNzYnk2elZPN3B5NFBxNGQ3YU4xNmFlbW5vakZkMg?oc=5",
+      "published": "2026-12-22T06:00:07+00:00",
+      "summary": "京都のAI企業がfreeeに参画、中小企業向けの個別最適化された業務自動化を拡大 &nbsp;&nbsp; Unite.AI",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-25T02:36:55.081566+00:00"
+    },
+    {
+      "id": "4dd4d3d9d3958097",
+      "topic": "Google News / AI automation",
+      "title": "韓国で教員業務のAI自動化拡大、教育部が情報流出対策 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXdRNWFIM3JpWU41RGxyY3FVQWVJU0lCYzhLRjBrYnh2RFZ2eEs0ejVoMDJsWjBZYXpycmJwS29na19IaFRJdmx2M0taWk9tbUlaZ3BobUdJVVg5Tnh2NEtXVFFuZjZhNG15WnVQMFZmU3N5X3owSmFCNEppVjV3atIBlAFBVV95cUxNdGhSdnZQeUI2dnlubVhmN1FkYkZHMncyeWwwTWFlbzVyYzQwbEdMdWNDWl8tR2swU3N5QUNSTFlrdW9LUHpaLWdDUUZyWnkxejk4SGt5a25NT3JhdnhHczhqa21JWlEyeS15VUFyekNPc04za3dzaG9ZaEtBTDlqbGg4akdjVXBSOTZVZk9Ld05KNFhY?oc=5",
+      "published": "2026-12-24T06:23:00+00:00",
+      "summary": "韓国で教員業務のAI自動化拡大、教育部が情報流出対策 &nbsp;&nbsp; Chosunbiz",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-25T02:36:55.081566+00:00"
+    },
+    {
+      "id": "d412a3463b4d507d",
+      "topic": "Google News / digital products",
+      "title": "川崎市プレミアムデジタル商品券の2次販売を実施 - 政治の村",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcXlQU195bS1IeW1zZF9fZlBQdW1fMjVobWp1WGp2UjFlSlZDRVo1c2ZlVGY2dHVSMDhzQnZEaEZoSm5pLVUzeXZmdkYzX3h0Z0ZYUXBKUVkwVEY3bjVBX3d5bUxGT1QxQjQzWEFnTWJxcFF0d0FyRlcyRGM1OUFfcFI3NUdyQnJVaHNlcEh0dWx4anpmdi1ObjlfQQ?oc=5",
+      "published": "2026-08-28T07:00:00+00:00",
+      "summary": "川崎市プレミアムデジタル商品券の2次販売を実施 &nbsp;&nbsp; 政治の村",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-25T02:36:55.081566+00:00"
+    },
+    {
+      "id": "c49d7382b9d32588",
+      "topic": "Google News / small business",
+      "title": "「中小企業DX」で本当に儲かるのはどこだ？──通信×ITサービスの恩恵を受ける厳選20銘柄 - note",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GTm1XN2tLUGwyWXliNy01VzZScmZpMW9MQzRkVGpOeW4zNi1OZ0pQSXJqZ1k3OFJlZmU3SE9NZ0I2RWpBcThjd0FOd1U0TXljYWJFSXJ4eHlHRTg?oc=5",
+      "published": "2026-04-13T07:00:00+00:00",
+      "summary": "「中小企業DX」で本当に儲かるのはどこだ？──通信×ITサービスの恩恵を受ける厳選20銘柄 &nbsp;&nbsp; note",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-25T02:36:55.081566+00:00"
+    },
+    {
+      "id": "f2e1d64c5885ef63",
+      "topic": "Google News / small business",
+      "title": "【2026年最新】業種別に見るM&A市場動向と今後の傾向を徹底解説｜鈴木芳徳 - mbp-japan.com",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mOVFCSnZ1Z3QtVUU4MENwLUVBNmd1U2pUMUdOcnNuTmt1elM5dUpxalotNkFXdldCVlRfejRYcVFNYnlPR3JfNEZpbWFfaWNlcmo5dHFUR3FOMDVaOFBGVXV5Zw?oc=5",
+      "published": "2026-06-18T07:00:00+00:00",
+      "summary": "【2026年最新】業種別に見るM&A市場動向と今後の傾向を徹底解説｜鈴木芳徳 &nbsp;&nbsp; mbp-japan.com",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-25T02:36:55.081566+00:00"
+    },
     {
       "id": "a186d9d0f8e77162",
       "topic": "Google News / AI automation",
@@ -105,10 +160,10 @@
     {
       "id": "916bd30bb76026c7",
       "topic": "Google News / digital products",
-      "title": "【重要】商工会アプリのサービス再開予定および各種デジタル商品券の利用期間延長について - 淡路市商工会",
+      "title": "【重要】商工会アプリのサービス再開および各種デジタル商品券の利用期間延長について - 淡路市商工会",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rNTJGM1JMeG4tajRCMU5PaWI0RTctR2VLU05iRHlUaWZuOW42R0s4ZEN0THBfeDg5a1lzVUNQUTAtOXcydjcwQjdlM3d6MTlkMWhQeS1MMVBxVnhfalhmUFVyWmI?oc=5",
-      "published": "2026-12-22T07:06:22+00:00",
-      "summary": "【重要】商工会アプリのサービス再開予定および各種デジタル商品券の利用期間延長について &nbsp;&nbsp; 淡路市商工会",
+      "published": "2026-12-24T12:11:40+00:00",
+      "summary": "【重要】商工会アプリのサービス再開および各種デジタル商品券の利用期間延長について &nbsp;&nbsp; 淡路市商工会",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-12-23T02:26:19.056381+00:00"
@@ -1289,61 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-25T23:08:45.106028+00:00"
-    },
-    {
-      "id": "c3eae669f8627903",
-      "topic": "Google News / small business",
-      "title": "中小企業のデジタル投資急増、1〜6月最大に 人手不足で｢生産性革命｣ - 日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMzNZdnJISEFQSnFBMU9qMUJ3YjB6WVFZYTBkc0hzRENvYWlrX2tKS2Q0RURhOS1FVzdzOUo4QjlIVEdFcjN6TXlEYUFuU0xSWjh1U0c0dnplSUJGREkwbzMxejZiQnZKZHRsYg?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "summary": "中小企業のデジタル投資急増、1〜6月最大に 人手不足で｢生産性革命｣ &nbsp;&nbsp; 日本経済新聞",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-25T23:08:45.106028+00:00"
-    },
-    {
-      "id": "fa0ffcb17a6c89d8",
-      "topic": "Google News / AI automation",
-      "title": "Claude Codeに実験機能「Code Mode」、AIがJavaScriptでツール連携し作業自動化（ビジネス＋IT） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80eTRNc3F2R1d5aHRhb2hFQWtEcFRQTy00MUNRd2dQR3ZZVHJPQ3MyaDc5NjgyVUwtWlgtUzNGMmtreWFtdVZ3N3RYcFMyajljUDYxcVFHdUdoOXpyQ1pvRW1GY0VELWV4RHQtMFVva1VJcGlpNFU5UFUwRnJ5Vzg?oc=5",
-      "published": "2026-11-19T14:10:06+00:00",
-      "summary": "Claude Codeに実験機能「Code Mode」、AIがJavaScriptでツール連携し作業自動化（ビジネス＋IT） &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-24T23:10:09.728706+00:00"
-    },
-    {
-      "id": "a930f82cc6709d30",
-      "topic": "Google News / AI automation",
-      "title": "生成AIを活用し、Power Automateで案件管理業務を改善した新入社員のDX実践 - NTTPCコミュニケーションズ",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1clNNUnUtVm15ay14b1ZYdWZHQmF0WVBHV1FFUUFPeW1DRHM5VF9OaXFwWU5SNVJZczJwUWtGeUJHUllPNkZEaUVwMzRRMl8tNTB2YXZoYlBZMk1nVkFhSm8tRVViOHhFVDBaYTdRcw?oc=5",
-      "published": "2026-09-11T00:53:11+00:00",
-      "summary": "生成AIを活用し、Power Automateで案件管理業務を改善した新入社員のDX実践 &nbsp;&nbsp; NTTPCコミュニケーションズ",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-24T23:10:09.728706+00:00"
-    },
-    {
-      "id": "374b382b1bef236b",
-      "topic": "Google News / AI automation",
-      "title": "GMO、生成AIの「答えるだけ問題」を解消へ 社内ナレッジを業務フローにつなぐ - キーマンズネット",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaUxtYU1zT2ktTkU1VVJKMXpULVZxLWlKSUkyUllySUticUk0Qy1INUFaS2FmTU5SWmN4UVp6SlZCUXlsTTdFdXlZRmVjZjFFMC1RZjRpM2lhTTZNVFFrZW9uS3VIUQ?oc=5",
-      "published": "2026-10-21T07:00:00+00:00",
-      "summary": "GMO、生成AIの「答えるだけ問題」を解消へ 社内ナレッジを業務フローにつなぐ &nbsp;&nbsp; キーマンズネット",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-24T23:10:09.728706+00:00"
-    },
-    {
-      "id": "2831dbb25204c337",
-      "topic": "Google News / AI automation",
-      "title": "Oracle Integrationでエージェント型AIを活用し、企業の業務自動化を加速 | oracle4engineer - Oracle Blogs",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGVBTmRKQVdmZzVPcHc4MG8xU0llV2k3cTNNNzZGdkRXdmd6c0VXZnEzMG4zcC1EdEIyd0NuQWNyQUtTbFAyclVTOURXV2dxS0g5OHA5X2RsX0liaXQ5WkU1NzhTT1ZWZmhHMmN3XzJPV05MRkJIM1lYSUJXbEs0RjdDQnlGM3V2RURYUVhaTDh2ZE1sZGg1NHJfRmF4eF9EOC0wSThfbHZVNFBveVgxdjdNNGhZWmdC?oc=5",
-      "published": "2026-08-24T07:00:00+00:00",
-      "summary": "Oracle Integrationでエージェント型AIを活用し、企業の業務自動化を加速 | oracle4engineer &nbsp;&nbsp; Oracle Blogs",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-24T23:10:09.728706+00:00"
     }
   ]
 }
