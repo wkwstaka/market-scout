@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-25T02:36:55.081566+00:00",
+  "generated_at": "2026-12-26T02:21:59.739407+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "90d451ccf7a6b416",
+      "topic": "Google News / AI automation",
+      "title": "トプコン、経営管理業務に自動化とAIエージェントを組み合わせた仕組みを約2ヶ月で構築 - IoTNEWS AI+",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9qVWdnX2laZ2VPZDZacWp4dnM4UnZhaTNma0ViYmFPdDMwSm0xZXVFWnFJaVFnOWxfaXRjOFZQclNrTUnSAUhBVV95cUxQMjNoOWNTRXhFU2IzaERVeEtndGVKaWt0dEZTcUtuWmtGbEVKMWV1MnJEYTZsdnVPWU5KUXVkbElubTRZd09jRHI?oc=5",
+      "published": "2026-12-25T07:37:15+00:00",
+      "summary": "トプコン、経営管理業務に自動化とAIエージェントを組み合わせた仕組みを約2ヶ月で構築 &nbsp;&nbsp; IoTNEWS AI+",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-26T02:21:59.739407+00:00"
+    },
+    {
+      "id": "c3eae669f8627903",
+      "topic": "Google News / small business",
+      "title": "中小企業のデジタル投資急増、1〜6月最大に 人手不足で｢生産性革命｣ - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMzNZdnJISEFQSnFBMU9qMUJ3YjB6WVFZYTBkc0hzRENvYWlrX2tKS2Q0RURhOS1FVzdzOUo4QjlIVEdFcjN6TXlEYUFuU0xSWjh1U0c0dnplSUJGREkwbzMxejZiQnZKZHRsYg?oc=5",
+      "published": "2026-11-10T08:00:00+00:00",
+      "summary": "中小企業のデジタル投資急増、1〜6月最大に 人手不足で｢生産性革命｣ &nbsp;&nbsp; 日本経済新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-26T02:21:59.739407+00:00"
+    },
     {
       "id": "5d511b20910e6bff",
       "topic": "Google News / AI automation",
@@ -492,7 +514,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
+      "published": "2026-12-25T15:35:20+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -589,10 +611,10 @@
     {
       "id": "b0a3fbb924586e50",
       "topic": "Google News / digital products",
-      "title": "スクラム高槻「地元のお店応援券」第8弾について - 高槻市ホームページ",
+      "title": "スクラム高槻「地元のお店応援券」第8弾について※商品券の販売は終了いたしました - 高槻市ホームページ",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CQnZYQmRaYnlncmc3NEh0VW53Zzl0UEM0Y0NNdjhkbUVnajYwUy12WGVWamxfSXkxMEQ0VkV6M2gtMUY4dm5kSVdoWXU2QW5ibmZVZ29wdWR2ZWRaOGdQR2tueXlJd1FHSlE?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "summary": "スクラム高槻「地元のお店応援券」第8弾について &nbsp;&nbsp; 高槻市ホームページ",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "スクラム高槻「地元のお店応援券」第8弾について※商品券の販売は終了いたしました &nbsp;&nbsp; 高槻市ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-12-15T23:32:27.943121+00:00"
@@ -1322,28 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-26T23:12:09.634450+00:00"
-    },
-    {
-      "id": "dacead5b07e800ac",
-      "topic": "Google News / digital products",
-      "title": "くらよしデジタル商品券について - 倉吉市",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zSkZtd1JnWnNEWFRQTEdtTGoxa3JaalhlUnhvUUp6U00zRVh6b2t6YXZLNTZOU3VkaThHLXpvUjVHYV9GTGhDb09HLTU0b0hUZmxhMQ?oc=5",
-      "published": "2026-03-25T05:19:38+00:00",
-      "summary": "くらよしデジタル商品券について &nbsp;&nbsp; 倉吉市",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-26T23:12:09.634450+00:00"
-    },
-    {
-      "id": "c32f57a12d5d252e",
-      "topic": "Google News / AI automation",
-      "title": "株式会社ifが提供する生成AI×業務効率化 実践コースで業務自動化を実現する研修 - ニュースメディアVOIX",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ycW1iS0JmbUQxZjc1MUpWaFZYNDd2NERYLXU0U1dEaWRQYmJEbEFEbmE2bk1iLUtjdzNfbHVERVBnQWpXRXVaSHpVNm0tX0RLQ3A1OVV1aHNDVWFjbkRjWThhaUEwQzVIZ2Uw?oc=5",
-      "published": "2026-11-25T08:16:50+00:00",
-      "summary": "株式会社ifが提供する生成AI×業務効率化 実践コースで業務自動化を実現する研修 &nbsp;&nbsp; ニュースメディアVOIX",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-25T23:08:45.106028+00:00"
     }
   ]
 }
