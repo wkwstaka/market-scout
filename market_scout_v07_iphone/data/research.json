@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-26T02:21:59.739407+00:00",
+  "generated_at": "2026-12-27T01:33:15.510824+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "c7262acbf31ba1eb",
+      "topic": "Google News / AI automation",
+      "title": "【業務自動化】Claudeを極限まで使い倒し寝ている間もAIを働かせる4つの設定 - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fWjlGam9KX0JBTllweW9pTHRkNXlBM0VraWNMZ2lBWlFZb2JzanY2WG9EeE5RZEE1YTlN?oc=5",
+      "published": "2026-12-26T03:00:10+00:00",
+      "summary": "【業務自動化】Claudeを極限まで使い倒し寝ている間もAIを働かせる4つの設定 &nbsp;&nbsp; Howl.link",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-27T01:33:15.510824+00:00"
+    },
+    {
+      "id": "9ef7605038f86905",
+      "topic": "Google News / digital products",
+      "title": "プレミアム付き荒川区内共通デジタルお買い物券を販売いたしました - 荒川区公式サイト",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xSnZtR0xERm1qWGRMcG1ScnN1UXdlX3dKT0VsYkd1QTYxXzBxOF9FdGp6WTRDTDh2MlJ2Z01GVmZ2RTNabTYwV3J4dEJ5RFplZUFNckd1Y3F2Mi1UU295dk5kd1NQYlZlMjRZajlSenRvUjI4emF0YjRmOA?oc=5",
+      "published": "2026-12-23T08:00:00+00:00",
+      "summary": "プレミアム付き荒川区内共通デジタルお買い物券を販売いたしました &nbsp;&nbsp; 荒川区公式サイト",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-27T01:33:15.510824+00:00"
+    },
     {
       "id": "90d451ccf7a6b416",
       "topic": "Google News / AI automation",
@@ -1322,28 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-27T23:11:11.709199+00:00"
-    },
-    {
-      "id": "50a315968c395a5d",
-      "topic": "Google News / creator economy",
-      "title": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ - note株式会社",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tOWppNV9lTlFsazhFLVlJVVVqTnotQWpWcjd0WHhTb1J0NTEzNkZGWGhmb2o5THhUeU1pRHNvY281bFBkZFE?oc=5",
-      "published": "2026-01-30T08:00:00+00:00",
-      "summary": "クリエイターの収益化を支える仕事。noteディレクターが語る、この仕事の面白さ &nbsp;&nbsp; note株式会社",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-27T23:11:11.709199+00:00"
-    },
-    {
-      "id": "2937308ae6de6499",
-      "topic": "Google News / AI automation",
-      "title": "業務工数を最大83%削減！ファクタリング会社向け業務自動化システム「Factoring OS」を11/26(木)より提供開始。申込〜AI与信審査、契約、督促から回収までワンストップで - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zNG5DRlVkS2kwX1pOZm03VF9EeUxpVVVWODYwb1VHSE8xMW9hN0pYR0lDZklVU3BPT2NiREJVMlhleHB4Mjh1ZTRtQ01RaEw0NmxBakhmNXlkY3JLVTNWOWp6SXdiRElYOEE?oc=5",
-      "published": "2026-11-26T04:03:10+00:00",
-      "summary": "業務工数を最大83%削減！ファクタリング会社向け業務自動化システム「Factoring OS」を11/26(木)より提供開始。申込〜AI与信審査、契約、督促から回収までワンストップで &nbsp;&nbsp; PR TIMES",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-26T23:12:09.634450+00:00"
     }
   ]
 }
