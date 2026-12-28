@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-27T01:33:15.510824+00:00",
+  "generated_at": "2026-12-28T02:10:55.554320+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "5c1fccf29985d2a0",
+      "topic": "Google News / AI automation",
+      "title": "AGENTIC STARがMicrosoft Ignite 2026 へ出展～AIエージェントによる業務自動化とガバナンスの両立～｜ビジネスブログ - ソフトバンク",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd2VsT3ZMcnVlc3JaNW9UbEpWOE1rWU9taWZ2SVk5TnA5Qk9DVjN1ZExLV0ZsWXlZcG5SX28tR29BbDdUczh1WDFQRUo1czFNUzRjd3gyM1QweThnMkp6bldhNGd2c2VJZkpXRllzNXVsWFVSUTJNS18wOEc0MjZDd1JuSQ?oc=5",
+      "published": "2026-12-25T04:09:02+00:00",
+      "summary": "AGENTIC STARがMicrosoft Ignite 2026 へ出展～AIエージェントによる業務自動化とガバナンスの両立～｜ビジネスブログ &nbsp;&nbsp; ソフトバンク",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-28T02:10:55.554320+00:00"
+    },
+    {
+      "id": "241f357f8bfd9173",
+      "topic": "Google News / creator economy",
+      "title": "フォロワー数に依存しない収益化へ。「KIVO TALK」が目指す新しいクリエイター経済圏 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYN1Y3Qm1RNkdkOUs2WUdzWTNqMTFZUmVqNnFrTE9KMm55Mm9mdHdncE16eTJNbDViRVV1T2EyU0lENUx5LW5ZeDFtOExSY1ZFMFpTNHNzWV9VY0Q1bmxJME9fT2N6TWxxN3Rr?oc=5",
+      "published": "2026-12-27T08:52:07+00:00",
+      "summary": "フォロワー数に依存しない収益化へ。「KIVO TALK」が目指す新しいクリエイター経済圏 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-28T02:10:55.554320+00:00"
+    },
     {
       "id": "c7262acbf31ba1eb",
       "topic": "Google News / AI automation",
@@ -536,7 +558,7 @@
       "topic": "Google News / digital products",
       "title": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ - 昭島市公式ホームページ",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CREZ2TjY4V3ktblFiTHNqRzRKbjE3aVk1UTJQTDZPLV9uemZOLU1PaE1ERDFuQmtoSjZtSWYyZUVqUEJjbWNDUW10b01TemxmekJwTHZCaFRxLUJPeFFHNVk2LTUzdUZRcmxkbUIzZmI?oc=5",
-      "published": "2026-12-25T15:35:20+00:00",
+      "published": "2026-12-25T08:00:00+00:00",
       "summary": "【令和8年12月1日販売開始】昭島市プレミアム付デジタル商品券を販売｜昭島市公式ホームページ &nbsp;&nbsp; 昭島市公式ホームページ",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -646,7 +668,7 @@
       "topic": "Google News / digital products",
       "title": "門真市プレミアム付デジタル商品券 - 門真市",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUFRtRV9kOHVIZXNWWUliMDRqZ09CVE0tamZyRUxtX20wMDJ5eGtDMXVjd1pNWkxfY0k0bjZxRmRNdVZ6SWYyNE9RUG11WDMwTDlqeXhRbU82d0RxNjEtaHhHNVJWWW5Kb0xmbzV1M0I4ekN0MkZWR29zQQ?oc=5",
-      "published": "2026-12-17T08:00:00+00:00",
+      "published": "2026-12-24T08:00:00+00:00",
       "summary": "門真市プレミアム付デジタル商品券 &nbsp;&nbsp; 門真市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1152,7 +1174,7 @@
       "topic": "Google News / AI automation",
       "title": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 - ビジネス+IT",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5",
-      "published": "2026-12-03T18:41:41+00:00",
+      "published": "2026-12-23T08:00:00+00:00",
       "summary": "【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座 &nbsp;&nbsp; ビジネス+IT",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1322,28 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-28T22:57:31.064504+00:00"
-    },
-    {
-      "id": "f5f79553079d81a3",
-      "topic": "Google News / AI automation",
-      "title": "ソフトブレーンが国産CRM「esm」を出展。「社内業務の効率化・自動化」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】 - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DZzBmc3h6WFNMalQyTWtPOXhMTXBzZTNhYVphWHo5RzdZb0pFRWRSajNXNDh5YnFLY25SNjRjOHZkaURyTzE4VHEzY2c0ZUlSVnR6OUtDczBydkNCaVlvdGxJU2dOMG12Ui12YlhLUE85dw?oc=5",
-      "published": "2026-11-27T19:45:23+00:00",
-      "summary": "ソフトブレーンが国産CRM「esm」を出展。「社内業務の効率化・自動化」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】 &nbsp;&nbsp; Infoseek",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-27T23:11:11.709199+00:00"
-    },
-    {
-      "id": "0bec6ae4d1ec8642",
-      "topic": "Google News / digital products",
-      "title": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 (みんなの経済新聞ネットワーク) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXpORWQxNHZTYXFXNXZFeWZwUVJ1dkJqN2poUHVBUHROU1hQOGNmQWYwN2RqX29Xa3IyZjZqVVM1b1BJVndDY1lmb0JZSGJRZTJOcFNOdkdrU2J3OFA5VW0yOVJnOWt4MmhVaE8wTGxDMUgwc1ZxN04xUTRIWFFnUWlsaTV6VXBrc2p3cDlB?oc=5",
-      "published": "2026-11-16T09:31:27+00:00",
-      "summary": "墨田区内で使えるデジタル商品券 年末ニーズに合わせて2次販売 (みんなの経済新聞ネットワーク) &nbsp;&nbsp; Yahoo!ニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-27T23:11:11.709199+00:00"
     }
   ]
 }
