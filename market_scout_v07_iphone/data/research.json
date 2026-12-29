@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-28T02:10:55.554320+00:00",
+  "generated_at": "2026-12-29T04:14:10.597682+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,39 @@
     }
   ],
   "items": [
+    {
+      "id": "a1c97ad3f3221883",
+      "topic": "Google News / AI automation",
+      "title": "「LegalOn」、法務の業務を自動化する新機能「エージェントビルダー」β版を提供開始〜設定に応じてAIエージェントが自動で実行・法務担当者は思考と判断に集中できる環境へ〜 - 株式会社LegalOn Technologies",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBPSzFhWVM2UjVCelVVVXBaUm5xSExDOGx6REJnVkZMNWtxMUtTeXNBaWlTRFNGTU5oSzNsZ1dSVTNwMU0?oc=5",
+      "published": "2026-10-19T07:00:00+00:00",
+      "summary": "「LegalOn」、法務の業務を自動化する新機能「エージェントビルダー」β版を提供開始〜設定に応じてAIエージェントが自動で実行・法務担当者は思考と判断に集中できる環境へ〜 &nbsp;&nbsp; 株式会社LegalOn Technologies",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-29T04:14:10.597682+00:00"
+    },
+    {
+      "id": "fda8406be4d070d8",
+      "topic": "Google News / AI automation",
+      "title": "NEC、AIエージェント「17人」で新部署 無人組織が業務自動化を推進 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsbTVkdFR0NVdZQmhpazdoSXNnYjRZVDlIR1pySHVPcDdOVGdLYkowOTdUcm5iaERJeEI5YmZkdXFTVEpabzN6UEF3dVVRZ1hLeVdHZlBCMy1URXhHcVJsLUlVT3o3R1NwbmxrYw?oc=5",
+      "published": "2026-08-10T07:00:00+00:00",
+      "summary": "NEC、AIエージェント「17人」で新部署 無人組織が業務自動化を推進 &nbsp;&nbsp; 日本経済新聞",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-29T04:14:10.597682+00:00"
+    },
+    {
+      "id": "83641a141d4b244e",
+      "topic": "Google News / creator economy",
+      "title": "TikTok収益化のハードルは高い？審査基準とリアルな再生単価を公開 - abvmucet25.co.in",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHY1B6VXRmekZLSkN0UjAxVEpMTVQzU25KRWJ4akhhX3F6djE1amNRQlo1eG4wTExBYXBVX3F4WDM2TlZNYkRwTV85bXBLaDV4bkV6X1dGU1dvUW95S21JYXZiTUhVRDczRUpUZ1hOQjNFM3huQkE?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "TikTok収益化のハードルは高い？審査基準とリアルな再生単価を公開 &nbsp;&nbsp; abvmucet25.co.in",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2026-12-29T04:14:10.597682+00:00"
+    },
     {
       "id": "5c1fccf29985d2a0",
       "topic": "Google News / AI automation",
@@ -228,7 +261,7 @@
       "topic": "Google News / digital products",
       "title": "【重要】商工会アプリのサービス再開および各種デジタル商品券の利用期間延長について - 淡路市商工会",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rNTJGM1JMeG4tajRCMU5PaWI0RTctR2VLU05iRHlUaWZuOW42R0s4ZEN0THBfeDg5a1lzVUNQUTAtOXcydjcwQjdlM3d6MTlkMWhQeS1MMVBxVnhfalhmUFVyWmI?oc=5",
-      "published": "2026-12-24T12:11:40+00:00",
+      "published": "2026-12-24T08:00:00+00:00",
       "summary": "【重要】商工会アプリのサービス再開および各種デジタル商品券の利用期間延長について &nbsp;&nbsp; 淡路市商工会",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -481,7 +514,7 @@
       "topic": "Google News / creator economy",
       "title": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xd3dKVnVybjZIMXBwM0JDWlB6MmRCVEtnaEVOUExNajFJdGt4dFNzMk1rRFJoc0llZEIyQk9VeWVLRVJpbklES2FlTmFRSE43WC1Qdm9qb0N6N1J0d25kYUpDWWgyR01WMHE1Uk01b2l3WlJUdTdMc1hjVTlEX00?oc=5",
-      "published": "2026-08-09T07:00:00+00:00",
+      "published": "2026-08-08T07:00:00+00:00",
       "summary": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 &nbsp;&nbsp; Yahoo!ニュース",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -679,7 +712,7 @@
       "topic": "Google News / digital products",
       "title": "新潟市デジタル商品券の発行について - 新潟市",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94aVdRazU1UjVrbDJlZEFsZk1RUDR4YWF0Szg2SHNSV3dPa0JJbjdnM3NMXzJtYjZaTTAtaWFMRnVXZHhmZ3BuemFSdDRKbUUteWliSTJ3dE1UMW5lV1MyYnMtR2FNU3JkU0E?oc=5",
-      "published": "2026-09-15T07:00:00+00:00",
+      "published": "2026-12-26T08:00:00+00:00",
       "summary": "新潟市デジタル商品券の発行について &nbsp;&nbsp; 新潟市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -866,7 +899,7 @@
       "topic": "Google News / small business",
       "title": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ - リセマム",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4weDZTMjVGX2sxX3E4ME9qeklSTkxqZllIelQ5R29EdUJsX2FWc21GLTVKYU1zV0lhbzJYZVh0N3NvaDZUREN5cTZRa2hsNENDbVZPSDZ2Y2VBUW1TcW80bG5nV0ZMcVhzQWRQRVVB?oc=5",
-      "published": "2026-08-06T07:00:00+00:00",
+      "published": "2026-12-25T08:00:00+00:00",
       "summary": "中小企業診断士のダブルライセンスおすすめ資格4選！最強の組み合わせは？本当に必須？ &nbsp;&nbsp; リセマム",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1311,39 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-11-30T23:24:45.426626+00:00"
-    },
-    {
-      "id": "40e20627faecefcc",
-      "topic": "Google News / small business",
-      "title": "北海道のDX人材不足に挑む｜クウカンが札幌・富良野・ニセコで中小企業のデジタル化を支援 - Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAycWRlMUxlWElYZy1aMU9YNldZR1ZNXzJOeHhZNFJSUHJUY2Q1aTFia2hEQTNrV09JSWpxNktMZVRvWmNmbm1N?oc=5",
-      "published": "2025-10-18T07:00:00+00:00",
-      "summary": "北海道のDX人材不足に挑む｜クウカンが札幌・富良野・ニセコで中小企業のデジタル化を支援 &nbsp;&nbsp; Newscast.jp",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-29T23:00:42.241149+00:00"
-    },
-    {
-      "id": "65eeb894dc06b468",
-      "topic": "Google News / small business",
-      "title": "デジタルガレージと建設DXのWIREBASEが連携、潜在需要の大きい建設B2B決済市場へ参入 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Nckk0RTFBV04xTlNOWlJIQzR5bEhQQXlOS0hodUFYYXdpdHJUaENWYU9KOFpPV05QeTZ1c1VqT2NPNUpzSWlZdk1xWEFOTThCMHJqV1gtc0dkVzRzVlFuS1NtTlYzMUFzZFE?oc=5",
-      "published": "2026-10-08T07:00:00+00:00",
-      "summary": "デジタルガレージと建設DXのWIREBASEが連携、潜在需要の大きい建設B2B決済市場へ参入 &nbsp;&nbsp; PR TIMES",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-29T23:00:42.241149+00:00"
-    },
-    {
-      "id": "e219b9e7141fb3cb",
-      "topic": "Google News / creator economy",
-      "title": "YouTube、広告収益化の条件を大幅引き上げ 視聴時間8000時間、ショートは2000万回に - マイナビニュース",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HUTdKTzlhMEx1TTFnNEYxVnkwY0FLZFc1cUdIVmp4UlFZTzJ0dDlsZHJsanhPajlKTlJCTGNNYzhtYUJ6WlFZLUctTkJsdlEyYU1XYzRUT3J2Znk1?oc=5",
-      "published": "2026-08-11T07:00:00+00:00",
-      "summary": "YouTube、広告収益化の条件を大幅引き上げ 視聴時間8000時間、ショートは2000万回に &nbsp;&nbsp; マイナビニュース",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-11-28T22:57:31.064504+00:00"
     }
   ]
 }
