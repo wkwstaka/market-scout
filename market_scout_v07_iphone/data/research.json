@@ -1,6 +1,6 @@
 {
   "schema_version": "0.7",
-  "generated_at": "2026-12-31T02:45:55.906980+00:00",
+  "generated_at": "2027-01-01T02:45:57.742865+00:00",
   "disclaimer": "News headlines are discovery leads, not validated customer demand or verified primary sources. No AI analysis or revenue automation has run.",
   "feed_status": [
     {
@@ -25,6 +25,28 @@
     }
   ],
   "items": [
+    {
+      "id": "dba3eea9e614ebfc",
+      "topic": "Google News / AI automation",
+      "title": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYzAwY2hiNEFrd1JPNURlN0thb0pzcXFqM0RqSkZqNUNhYmk3SG9WLU8tUUhmNFNHSWZGV0dOQ19kbWtna2ljVndXVlBxV2JLdzJOQ0ZLNUI5QVo5Tm9QQUpkdDBoZ0RZWFFv?oc=5",
+      "published": "2026-11-04T08:00:00+00:00",
+      "summary": "生成AIを活用した査定業務自動化システム、ニッセイプラス少短が引受査定への業務適用をスタート &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2027-01-01T02:45:57.742865+00:00"
+    },
+    {
+      "id": "fcdef6c15a9eefba",
+      "topic": "Google News / AI automation",
+      "title": "「IBM Bobセミナー」開講！AIに指示するだけの開発・業務自動化を2日間で実践習得 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RLXpOWTZvRDd6ci00ek5GNHdhVWxKeUQ2NXZaYUZSWE5YV3RWMEFBRGlWeXJYYkhBR0xBZUVvV2lKTTFzck1FUXk0NWVQcmw1amg5Q2ZfdGNGTk92c3RCQXZ0UGlzVFdPTjlJ?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "「IBM Bobセミナー」開講！AIに指示するだけの開発・業務自動化を2日間で実践習得 &nbsp;&nbsp; PR TIMES",
+      "source_type": "news_aggregation",
+      "verification": "unverified",
+      "first_seen": "2027-01-01T02:45:57.742865+00:00"
+    },
     {
       "id": "26cb8efaf06e0dbb",
       "topic": "Google News / AI automation",
@@ -569,7 +591,7 @@
       "topic": "Google News / creator economy",
       "title": "AI動画制作で月5万円、30万円、100万円を稼ぐには？ 独学で月200万円超を売り上げるクリエイターの収益化ロードマップ - みんかぶ（マガジン）",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5aTG85VjVlVTRLeHVtSElYMk5MT1B2Um5PMzJMZ1dFTExtUF94TjcxeEdrNTZCYXhkeGhNQjh3TExDT1BFbGZZMnUtUQ?oc=5",
-      "published": "2026-12-17T10:00:00+00:00",
+      "published": "2026-12-17T08:00:00+00:00",
       "summary": "AI動画制作で月5万円、30万円、100万円を稼ぐには？ 独学で月200万円超を売り上げるクリエイターの収益化ロードマップ &nbsp;&nbsp; みんかぶ（マガジン）",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -602,7 +624,7 @@
       "topic": "Google News / creator economy",
       "title": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 - Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xd3dKVnVybjZIMXBwM0JDWlB6MmRCVEtnaEVOUExNajFJdGt4dFNzMk1rRFJoc0llZEIyQk9VeWVLRVJpbklES2FlTmFRSE43WC1Qdm9qb0N6N1J0d25kYUpDWWgyR01WMHE1Uk01b2l3WlJUdTdMc1hjVTlEX00?oc=5",
-      "published": "2026-08-08T07:00:00+00:00",
+      "published": "2026-08-09T07:00:00+00:00",
       "summary": "Xの収益分配プログラムが9月7日をもって終了へ。新たな収益化制度「Original Content Rewards Program」を発表 &nbsp;&nbsp; Yahoo!ニュース",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -789,7 +811,7 @@
       "topic": "Google News / digital products",
       "title": "門真市プレミアム付デジタル商品券 - 門真市",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yUFRtRV9kOHVIZXNWWUliMDRqZ09CVE0tamZyRUxtX20wMDJ5eGtDMXVjd1pNWkxfY0k0bjZxRmRNdVZ6SWYyNE9RUG11WDMwTDlqeXhRbU82d0RxNjEtaHhHNVJWWW5Kb0xmbzV1M0I4ekN0MkZWR29zQQ?oc=5",
-      "published": "2026-12-24T08:00:00+00:00",
+      "published": "2026-12-28T08:00:00+00:00",
       "summary": "門真市プレミアム付デジタル商品券 &nbsp;&nbsp; 門真市",
       "source_type": "news_aggregation",
       "verification": "unverified",
@@ -1322,28 +1344,6 @@
       "source_type": "news_aggregation",
       "verification": "unverified",
       "first_seen": "2026-12-03T23:59:05.130105+00:00"
-    },
-    {
-      "id": "1153b2942d25f463",
-      "topic": "Google News / small business",
-      "title": "【単独】DXは禁句、紙も残す…福岡の運送会社が見つけた、中小企業DXの「意外な正解」 - ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VZmhScWdfQ0dmOTRmNUd3WWlMUTc0OF9TLUxMYXY5TWppQ2dqNklOTjMwN1NWXy14RklHRU1YTVc5VWo1d3Y5d3Iza05HNjQ?oc=5",
-      "published": "2026-09-04T07:00:00+00:00",
-      "summary": "【単独】DXは禁句、紙も残す…福岡の運送会社が見つけた、中小企業DXの「意外な正解」 &nbsp;&nbsp; ビジネス+IT",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-12-03T23:59:05.130105+00:00"
-    },
-    {
-      "id": "cfe0a48fcbf6b5e3",
-      "topic": "Google News / AI automation",
-      "title": "NTTデータGSL、AIエージェントによる基幹業務自動化を伴走支援 - IT Leaders",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53NXlhV2Jqb0tUWXNXdEIxc0FKLWhJd2oySy1wOVpLZWsxNzZPanAta21ScXVjMkg5cFlCMkFPa0c5dnhxTzVTWk55V3ctbC1fUXJn?oc=5",
-      "published": "2026-07-23T07:00:00+00:00",
-      "summary": "NTTデータGSL、AIエージェントによる基幹業務自動化を伴走支援 &nbsp;&nbsp; IT Leaders",
-      "source_type": "news_aggregation",
-      "verification": "unverified",
-      "first_seen": "2026-12-03T00:11:24.495930+00:00"
     }
   ]
 }
